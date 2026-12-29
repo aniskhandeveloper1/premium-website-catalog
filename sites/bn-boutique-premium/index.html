@@ -1238,4 +1238,19 @@ header.site .burger{background:linear-gradient(135deg,var(--brand),#111827)!impo
  new MutationObserver(function(){dedupe(document)}).observe(document.body,{childList:true,subtree:true});
 })();
 </script>
+
+<style id="moslin-fix5-css">
+.pano360-btn.pano360-fs{background:rgba(10,10,12,.75)!important;color:#fff!important;font-size:19px!important;width:42px!important;height:42px!important;border-radius:50%!important;padding:0!important}
+@media(max-width:860px){
+ #sizeguide .wrap.split{display:block!important;width:100%!important;max-width:100%!important;padding-left:16px!important;padding-right:16px!important;box-sizing:border-box;text-align:center}
+ #sizeguide .reveal{width:100%!important;max-width:100%!important;margin:0 auto!important}
+ #sizeguide h2,#sizeguide p{text-align:center!important}
+ #sizeguide table.size{width:100%!important;max-width:100%!important;border-collapse:collapse!important;table-layout:fixed!important;margin:0 auto!important;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 28px rgba(0,0,0,.08)}
+ #sizeguide table.size th,#sizeguide table.size td{width:33.33%;text-align:center!important;padding:12px 6px!important}
+ #sizeguide img.big{width:100%!important;max-width:100%!important;margin:18px auto 0!important;border-radius:16px;display:block}
+}
+</style>
+<script id="moslin-fix5-js">
+(function(){var fs=document.querySelector('.pano360-fs');if(fs){fs.textContent='\u26F6';fs.setAttribute('aria-label','Fullscreen');}})();
+</script>
 </body></html>
