@@ -1254,4 +1254,13 @@ a();setInterval(a,800)})();
  clean();setInterval(clean,800);
 })();
 </script>
-</body></html>
+<style id="burger-menu-fix-v1">
+@media(max-width:900px){
+header.site nav.main.open{display:flex!important;position:absolute!important;top:calc(100% + 10px)!important;left:12px!important;right:12px!important;background:#073f49!important;flex-direction:column!important;gap:2px!important;padding:10px!important;border:1px solid rgba(232,200,122,.28)!important;border-radius:18px!important;box-shadow:0 24px 50px rgba(0,0,0,.28)!important;z-index:999!important;animation:bmfIn .25s ease}
+header.site nav.main.open a{display:flex!important;align-items:center!important;justify-content:space-between!important;color:#f7f3ea!important;padding:14px 16px!important;border-radius:12px!important;font-size:1.05rem!important;font-weight:700!important;text-decoration:none!important;border-bottom:1px solid rgba(232,200,122,.28)!important}
+header.site nav.main.open a:last-child{border-bottom:0!important}
+header.site nav.main.open a::after{content:"›";color:#e8c87a;font-size:1.3rem;line-height:1;opacity:.85}
+header.site nav.main.open a:hover,header.site nav.main.open a:active{background:rgba(232,200,122,.16)!important;color:#f7f3ea!important}
+}
+@keyframes bmfIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+</style></body></html>

@@ -1204,4 +1204,13 @@ header .cartbtn{display:none!important}
  clean();setInterval(clean,800);
 })();
 </script>
-</body></html>
+<style id="burger-menu-fix-v1">
+@media(max-width:900px){
+header .drawer.open{display:block!important;background:#111!important;padding:10px!important;margin:10px 12px 0!important;border:1px solid rgba(255,255,255,.14)!important;border-radius:18px!important;box-shadow:0 24px 50px rgba(0,0,0,.45)!important;animation:bmfIn .25s ease}
+header .drawer.open a{display:flex!important;align-items:center!important;justify-content:space-between!important;color:#fff!important;padding:14px 16px!important;border-radius:12px!important;font-size:1.05rem!important;font-weight:700!important;text-decoration:none!important;border-bottom:1px solid rgba(255,255,255,.12)!important}
+header .drawer.open a:last-child{border-bottom:0!important}
+header .drawer.open a::after{content:"›";color:#e10600;font-size:1.3rem;line-height:1}
+header .drawer.open a:hover,header .drawer.open a:active{background:rgba(225,6,0,.18)!important}
+}
+@keyframes bmfIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+</style></body></html>
