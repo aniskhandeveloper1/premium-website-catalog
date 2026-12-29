@@ -1154,4 +1154,14 @@ document.addEventListener('click',function(e){var a=e.target.closest('#mainNav a
  }
 })();
 </script>
+<style id="rong-fix-css">
+.btns5{display:flex!important;flex-direction:row!important;gap:8px!important}
+.btns5 .add5,.btns5 .qv5{flex:1 1 0!important;min-height:44px!important;font-size:.88rem!important}
+#qv.open{position:fixed!important;inset:0!important;width:100%!important;max-width:100%!important;height:100dvh!important;max-height:100dvh!important;border-radius:0!important;overflow-y:auto!important;z-index:10000!important;transform:none!important;left:0!important;top:0!important}
+</style>
+<script id="rong-fix-js">(function(){function a(){
+ document.querySelectorAll('.qv5').forEach(function(b){if(b.dataset.rf)return;b.dataset.rf=1;var m=(b.getAttribute('onclick')||'').match(/quickView\('([^']+)'\)/);b.textContent='এখনই কিনুন';if(m)b.setAttribute('onclick',"addCart('"+m[1]+"');openCart()")});
+ document.querySelectorAll('.add5').forEach(function(b){b.textContent='কার্টে যোগ করুন'});
+ document.querySelectorAll('.card5 h3,.card5 .im5 img').forEach(function(el){if(el.dataset.rf)return;el.dataset.rf=1;el.style.cursor='pointer';el.onclick=function(){var c=el.closest('.card5');if(c&&window.quickView)quickView(c.dataset.name)}});
+}a();setInterval(a,700)})();</script>
 </body></html>

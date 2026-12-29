@@ -1232,4 +1232,18 @@ header.site .burger{background:linear-gradient(135deg,var(--brand),#111827)!impo
 function a(){['nokshiChatBtn','moslinChatBtn'].forEach(function(id){var b=document.getElementById(id);if(b&&b.innerHTML!==s)b.innerHTML=s});}
 a();setInterval(a,800)})();
 </script>
+<style id="boutique-fix11-css">
+.rw-cartbtn,.rw-addbtn:not(#rwOrder){display:none!important;visibility:hidden!important}
+@media(max-width:860px){
+ .card .ph img{aspect-ratio:1/1!important}
+ .card .bd{padding:8px!important}
+ .card .cat{font-size:.68rem!important}
+ .card h3{font-size:.88rem!important}
+ .card .price{font-size:.92rem!important;margin:2px 0!important}
+ .card .sizes button,.card .sz{min-width:30px!important;min-height:28px!important;padding:3px 6px!important;font-size:.75rem!important}
+ .card .sw{width:18px!important;height:18px!important}
+ .card .acts .btn{min-height:38px!important;font-size:.8rem!important}
+}
+</style>
+<script id="boutique-fix11-js">(function(){function a(){document.querySelectorAll('.rw-cartbtn').forEach(function(e){e.remove()});document.querySelectorAll('button,a').forEach(function(b){if(b.textContent.trim()==='কার্টে যুক্ত করুন')b.remove()})}a();setInterval(a,700)})();</script>
 </body></html>
