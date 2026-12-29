@@ -1180,4 +1180,15 @@ a();setInterval(a,800)})();
 }
 </style>
 <script id="boutique-fix11-js">(function(){function a(){document.querySelectorAll('.rw-cartbtn').forEach(function(e){e.remove()});document.querySelectorAll('button,a').forEach(function(b){if(b.textContent.trim()==='কার্টে যুক্ত করুন')b.remove()})}a();setInterval(a,700)})();</script>
-</body></html>
+<style id="card-align-fix">
+.grid{align-items:stretch!important}
+.grid>.card{height:100%!important;display:flex!important;flex-direction:column!important}
+.card .bd{display:flex!important;flex-direction:column!important;flex:1 1 auto!important}
+.card .cat{min-height:1.25em!important;line-height:1.25!important}
+.card h3{min-height:2.7em!important;line-height:1.35!important;margin:0!important}
+.card .price{min-height:1.45em!important;line-height:1.45!important;display:flex!important;align-items:baseline!important;flex-wrap:wrap!important}
+.card .sizes{min-height:34px!important;align-content:flex-start!important}
+.card .swatches{min-height:30px!important;align-content:flex-start!important}
+.card .acts{margin-top:auto!important}
+@media(max-width:640px){.card h3{font-size:.98rem!important;min-height:2.7em!important}.card .bd{gap:7px!important}}
+</style></body></html>
