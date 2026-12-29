@@ -1090,4 +1090,34 @@ header.site .burger{background:linear-gradient(135deg,var(--brand),#111827)!impo
  }
 })();
 </script>
-<style id='alpona-fix7'>:root{--bg:#dff0ec!important}body{background:#dff0ec!important}header.site .burger{background:#fff!important;color:#0b5563!important;box-shadow:0 6px 16px rgba(11,85,99,.25)}</style></body></html>
+<style id='alpona-fix7'>:root{--bg:#dff0ec!important}body{background:#dff0ec!important}header.site .burger{background:#fff!important;color:#0b5563!important;box-shadow:0 6px 16px rgba(11,85,99,.25)}</style><style id="boutique-fix8-css">
+.rw-cartbtn{display:none!important}
+.rw-addbtn:not(#rwOrder){display:none!important}
+#bf6Cart svg{width:28px;height:28px;fill:#fff}
+#nokshiChatBtn svg,#moslinChatBtn svg,[id$="ChatBtn"] svg{width:28px;height:28px;fill:#fff}
+@media(max-width:860px){
+ #sizeguide{padding-left:0!important;padding-right:0!important;overflow:hidden}
+ #sizeguide .wrap.split{display:block!important;width:100%!important;max-width:100%!important;margin:0!important;padding:0 16px!important;box-sizing:border-box!important}
+ #sizeguide .reveal{width:100%!important;max-width:100%!important;margin:0 auto!important;transform:none!important;opacity:1!important}
+ #sizeguide table.size{display:table!important;width:100%!important;max-width:100%!important;min-width:100%!important;margin:0 auto!important;border-collapse:separate!important;border-spacing:0!important;table-layout:fixed!important;background:#fff!important;border-radius:14px!important;overflow:hidden!important;box-shadow:0 10px 28px rgba(0,0,0,.10)!important}
+ #sizeguide table.size th,#sizeguide table.size td{width:33.33%!important;text-align:center!important;padding:13px 4px!important;box-sizing:border-box!important}
+ #sizeguide h2,#sizeguide p,#sizeguide .eyebrow{text-align:center!important}
+ #sizeguide img.big{width:100%!important;max-width:100%!important;margin-top:18px!important}
+}
+</style>
+<script id="boutique-fix8-js">
+(function(){
+ var chatSvg='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg>';
+ var cartSvg='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45C4.52 15.37 5.48 17 7 17h12v-2H7l1.1-2h9.45c.75 0 1.41-.41 1.75-1.03L21 4H5.21L4.27 2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>';
+ function apply(){
+  document.querySelectorAll('.rw-cartbtn,.rw-addbtn:not(#rwOrder)').forEach(function(e){e.style.display='none'});
+  document.querySelectorAll('button,a').forEach(function(b){if(b.textContent.trim()==='কার্টে যুক্ত করুন')b.style.display='none'});
+  ['nokshiChatBtn','moslinChatBtn'].forEach(function(id){var b=document.getElementById(id);if(b&&!b.querySelector('svg'))b.innerHTML=chatSvg});
+  var c=document.getElementById('bf6Cart');
+  if(c&&!c.querySelector('svg')){var n=document.getElementById('bf6CartN');var v=n?n.textContent:'0';c.innerHTML=cartSvg+'<b id="bf6CartN">'+v+'</b>'}
+  if(c){c.onclick=function(){var r=document.querySelector('.rw-cartbtn');if(r)r.click();else if(window.openCart)openCart();}}
+ }
+ apply();setInterval(apply,800);
+})();
+</script>
+</body></html>
