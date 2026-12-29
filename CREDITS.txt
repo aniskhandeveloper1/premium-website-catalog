@@ -1,0 +1,430 @@
+BATCH A CREDITS — catalog-45 (01 Perfume, 02 Watch, 03 Drink)
+Demo brands/prices/forms are fictional. Check licences before any commercial/client use.
+
+PHOTOS: reused from v2 catalog assets (dist-v2). Original source URLs per slot:
+01-perfume-premium assets/card1.webp <- v2 01-luxury-perfume-experience | query: black perfume bottle product photo | source: https://i.pinimg.com/originals/ac/2b/04/ac2b040d047776d2266c4c32b5f3780f.jpg | page: https://www.pinterest.jp/ideas/minimalist-black-perfume/951837473280/
+01-perfume-premium assets/card2.webp <- v2 01-luxury-perfume-experience | query: perfume bottle rose flowers pexels | source: https://img-s-msn-com.akamaized.net/tenant/amp/entityid/BB1mTkkI.img | page: None
+01-perfume-premium assets/card3.webp <- v2 01-luxury-perfume-experience | query: amber perfume bottle photography | source: https://sugarcube.art/blog/assets/product-640.webp | page: https://sugarcube.art/blog/es/product-images-with-intent/
+01-perfume-premium assets/card4.webp <- v2 01-luxury-perfume-experience | query: iris flower perfume bottle purple | source: https://fiole.co.uk/cdn/shop/files/IRIS_COLOGNE.jpg?v=1749022557 | page: https://fiole.co.uk/collections/best-selling-products?page=2
+01-perfume-premium assets/hero.webp <- v2 01-luxury-perfume-experience | query: black perfume bottle product photo | source: https://i.pinimg.com/originals/1d/0b/b5/1d0bb56d1940850888f3318af0601ed0.jpg | page: None
+01-perfume-basic assets/card1.webp <- v2 02-floral-fragrance-studio | query: pink perfume bottle peony flowers close | source: https://parizian.ro/wp-content/uploads/2-10.png | page: https://parizian.ro/b-parfumuri-chypre-ce-inseamna-si-ce-mirosuri-apartin-acestei-familii
+01-perfume-basic assets/card2.webp <- v2 02-floral-fragrance-studio | query: perfume bottle jasmine flowers | source: https://irfe.com/wp-content/uploads/2026/08/jasmine-perfume-featured-2026.jpg | page: https://irfe.com/jasmine-perfume/
+01-perfume-basic assets/card3.webp <- v2 02-floral-fragrance-studio | query: perfume bottle orange blossom neroli | source: https://kosmetiikkanetista.com/modeqaf/product_images/neroli_oranger_eau_de_par_SKUr1TjGQAOfR_3.webp | page: https://kosmetiikkanetista.com/product/neroli-oranger-eau-de-parfum-tuoksu/
+01-perfume-basic assets/card4.webp <- v2 02-floral-fragrance-studio | query: perfume bottle rose flowers pexels | source: https://cdn.clipkit.co/tenants/776/item_images/images/000/088/854/large/b52f75b3-ca85-4409-95ca-ac929fa1bfda.jpg | page: http://sml.com.kh/shopdetail/8559995030
+01-perfume-basic assets/hero.webp <- v2 02-floral-fragrance-studio | query: site pexels perfume bottle flowers peony | source: http://carcologne.co.uk/cdn/shop/articles/pexels-valeria-boltneva-965731.jpg?v=1677779496&width=2048 | page: https://carcologne.co.uk/blogs/news/top-10-perfumes-colognes-of-the-decade
+01-perfume-standard assets/card1.webp <- v2 03-arabian-oud-collection | query: oud oil bottle attar perfume | source: https://alhimyan.com/cdn/shop/files/5-2_b81b0b7d-8330-4e26-a040-9d5d7719807e.png?format=webp&v=1779704766 | page: http://alhimyan.com/en-gb/collections/oud-oils
+01-perfume-standard assets/card2.webp <- v2 03-arabian-oud-collection | query: rose attar perfume bottle arabic | source: https://i.etsystatic.com/63153706/r/il/579e0a/7876989802/il_800x800.7876989802_p326.jpg | page: https://www.etsy.com/pt/market/miskis
+01-perfume-standard assets/card3.webp <- v2 03-arabian-oud-collection | query: oud oil bottle attar perfume | source: https://el-musc.shop/cdn/shop/files/1000140494.png?v=1755652634&width=1024 | page: https://www.el-musc.de/
+01-perfume-standard assets/card4.webp <- v2 03-arabian-oud-collection | query: white musk perfume oil bottle | source: https://media.centrepointstores.com/i/centrepoint/167018032-167018032-LS18050924_02-2100.jpg?v=3?fmt=auto&$quality-standard$&sm=c&$prodimg-d-prt-pdp-2x$ | page: https://www.centrepointstores.com/sa/ar/p/167018032
+01-perfume-standard assets/hero.webp <- v2 03-arabian-oud-collection | query: oud perfume bottle gold ornate dark | source: https://n11scdn.akamaized.net/a1/1000_1426/12/59/28/73/IMG-1453654542834148940.png | page: None
+02-watch-premium assets/card1.webp <- v2 05-luxury-mechanical-watch | query: tourbillon watch macro photography | source: https://www.esquire.tw/uploads/e0f3b35b8eee984256351205e65d127e2adb1010.jpg | page: https://www.esquire.tw/tab/524/id/34112
+02-watch-premium assets/card2.webp <- v2 05-luxury-mechanical-watch | query: chronograph watch closeup product | source: https://billionarewatches.com/wp-content/uploads/2026/12/chronograph-watch-feature-2.webp | page: https://billionarewatches.com/blog/blog-what-is-a-chronograph-watch/
+02-watch-premium assets/card3.webp <- v2 05-luxury-mechanical-watch | query: gmt watch dual time closeup | source: https://www.gearpatrol.com/wp-content/uploads/sites/2/2022/04/10-Best-Mechanical-Watches-For-Travel-gear-patrol-lead-full-jpg.webp?w=1920 | page: https://www.gearpatrol.com/watches/a123354/how-gmt-watches-work/
+02-watch-premium assets/card4.webp <- v2 05-luxury-mechanical-watch | query: small luxury gold watch women wrist | source: https://i.etsystatic.com/63531810/r/il/3c694f/7719065981/il_1080xN.7719065981_l7t1.jpg | page: https://www.etsy.com/listing/4451754062/gold-bracelet-watch-for-women-luxury
+02-watch-premium assets/hero.webp <- v2 05-luxury-mechanical-watch | query: skeleton mechanical watch dark background | source: https://aurelwrist.com/wp-content/themes/aurelwrist-midnight/assets/images/collection-watches.jpg | page: http://aurelwrist.com
+02-watch-basic assets/card1.webp <- v2 06-minimalist-watch-studio | query: minimalist watch white dial product photography | source: https://en.arageek.com/_next/image?url=https%3A%2F%2Fcdn.arageek.com%2Fen-magazine%2F2863d84d-e33d-4be8-a7c9-3f01a678537a-1-1024x683.png&w=1200&q=75 | page: https://en.arageek.com/4-factors-influencing-investment-in-luxury-watches
+02-watch-basic assets/card2.webp <- v2 06-minimalist-watch-studio | query: black minimalist watch wrist closeup | source: https://i.etsystatic.com/46069825/r/il/969588/5566663720/il_1588xN.5566663720_31hb.jpg | page: https://www.etsy.com/listing/1549952432/secanti-black-shade-limited-edition
+02-watch-basic assets/card3.webp <- v2 06-minimalist-watch-studio | query: silver minimalist wristwatch | source: https://i.pinimg.com/736x/0d/85/4a/0d854ad0448c52ea40578f566b0087bb.jpg | page: https://www.pinterest.com/pin/274015958571871095/
+02-watch-basic assets/card4.webp <- v2 06-minimalist-watch-studio | query: automatic minimalist watch movement back | source: https://cdn.shopify.com/s/files/1/1542/1129/products/auto_caseback_58e4ec83-cc95-4cb0-8832-70c32a7aea99_1024x1024.jpg?v=1495586070 | page: None
+02-watch-basic assets/hero.webp <- v2 06-minimalist-watch-studio | query: minimalist watch beige leather strap | source: https://thetreasurebox.me/cdn/shop/products/1636988563b1bf9d5aabb39c8a7f847870ab2fefa9.jpg?v=1745028239 | page: https://thetreasurebox.me/products/round-pointer-quartz-watch-2?utm_content=Interests&utm_source=ig&variant=41991237599407&media_type=image&utm_medium=Instagram_Reels&utm_campaign=All+Product+Conversions&tw_source=ig&tw_adid=23844271026480341&campaign_id=23844271026340341&ad_id=23844271026480341
+02-watch-standard assets/card1.webp <- v2 07-smartwatch-innovation | query: titanium smartwatch metal band | source: https://www.apexloops.com/cdn/shop/files/PulsarLinkBracelet_NaturalTitanium.png?v=1770961582&width=3840 | page: https://www.apexloops.com/collections/titanium
+02-watch-standard assets/card2.webp <- v2 07-smartwatch-innovation | query: smartwatch on wrist pexels | source: https://images.pexels.com/photos/5081420/pexels-photo-5081420.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 | page: https://aykurtnakliyat.com/a/Apr-2026
+02-watch-standard assets/card3.webp <- v2 07-smartwatch-innovation | query: smartwatch colorful bands straps | source: https://www.blusharkstraps.com/cdn/shop/collections/apple-watch-bands-9439345.jpg?v=1775513359&width=832 | page: https://www.blusharkstraps.com/collections/nylon-collections/blue
+02-watch-standard assets/card4.webp <- v2 07-smartwatch-innovation | query: smart watch charging dock | source: https://m.media-amazon.com/images/I/51Ob+qRFoKL.SS700.jpg | page: https://www.desertcart.in/products/78447456-simpeak-charger-station-compatible-with-apple-watch-charger-charging-dock-stand-build-in-usb-charging-cable-replacement-for-apple-watch-series-1-series-2-series-3-3-3-ft
+02-watch-standard assets/hero.webp <- v2 07-smartwatch-innovation | query: smartwatch product photography dark | source: http://nenow.io/template-previews/obsidian-tech/showcase-1.webp | page: http://nenow.io/templates/obsidian-tech
+03-drink-premium assets/card1.webp <- v2 09-premium-energy-drink | query: colorful soda cans ice unbranded | source: https://www.fiyahbyrd.co.uk/_next/image?url=%2Fmenu%2Freal%2Fdrink-can.jpg&w=1200&q=75 | page: None
+03-drink-premium assets/card2.webp <- v2 09-premium-energy-drink | query: strawberry drink can berries splash | source: https://cdn.prod.website-files.com/610a30126da9fe77198b50e9/69f026b79978c91cf8928d94_LowSize_03-p-500.jpg | page: https://www.saraiya.studio/visualization/soda-can---ai
+03-drink-premium assets/card3.webp <- v2 09-premium-energy-drink | query: matte black beverage can minimal | source: https://marcos-falcao.com/wp-content/uploads/2015/10/002GAblack2FULL.jpg | page: http://marcos-falcao.com/work/guarana-black-in/
+03-drink-premium assets/card4.webp <- v2 09-premium-energy-drink | query: hydration electrolyte drink bottle sport | source: https://competeperformance.com/wp-content/uploads/Compete-Dry-Land-Training-1900-%C3%97-1009-px-Instagram-Post-Portrait-Instagram-Post-Facebook-Post-Landscape-2-2-940x675.png | page: https://competeperformance.com/blog/
+03-drink-premium assets/hero.webp <- v2 09-premium-energy-drink | query: energy drink can splash photography | source: https://www.mashed.com/img/gallery/the-unhealthiest-energy-drinks-you-can-find-at-the-grocery-store/methodology-1723727372.jpg | page: https://www.mashed.com/1643476/unhealthiest-energy-drinks-at-grocery-store/
+03-drink-basic assets/card1.webp <- v2 10-luxury-mineral-water | query: glass mineral water bottle pexels | source: https://images.pexels.com/photos/6612380/pexels-photo-6612380.jpeg?w=600 | page: https://www.pexels.com/fr-fr/chercher/transparent/
+03-drink-basic assets/card2.webp <- v2 10-luxury-mineral-water | query: sparkling water bottle glass | source: https://retourenking.de/media/82/fd/99/1782995209/17fa46a8-002b-4151-af79-b7bd9f22035c-png.png?ts=1782995211 | page: https://retourenking.de/haushalt/
+03-drink-basic assets/card3.webp <- v2 10-luxury-mineral-water | query: glass water bottles table restaurant | source: https://menu.hungryhub.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBakhnIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--fd7afb07785278ebecde50ffaabee6f98105c2d1/ai_166526_1767639170.png | page: https://web.hungryhub.com/ja/restaurants/sri-kamin-rama-9-bangkok/package/43923/view-menu/web
+03-drink-basic assets/card4.webp <- v2 10-luxury-mineral-water | query: pouring water into glass pexels | source: https://images.pexels.com/photos/3500006/pexels-photo-3500006.jpeg?cs=srgb&dl=clear-glass-pitcher-pouring-water-on-clear-drinking-glass-3500006.jpg&fm=jpg | page: https://collab.whiteboard.fi/water-surface-pond-covered-green-duckweed-stock-photo-2200083355/
+03-drink-basic assets/hero.webp <- v2 10-luxury-mineral-water | query: glass water bottle blue sky nature | source: https://www.o-i.com/wp-content/uploads/2023/05/clear-glass-water-bottle-sky-16x9-1-768x432.jpg | page: http://www.o-i.com/content-hub/filter/post-type:122/
+03-drink-standard assets/card1.webp <- v2 12-artisan-coffee-brand | query: pour over coffee brewing | source: https://cdn.shopify.com/s/files/1/0644/4243/3786/files/F-pour_over.png?v=1758788359 | page: https://www.femobook.com/blogs/coffee-knowledge/how-to-make-pour-over-coffee
+03-drink-standard assets/card2.webp <- v2 12-artisan-coffee-brand | query: coffee cup beans unsplash | source: https://heartofthecity.co.nz/sites/default/files/styles/ratio_1_x_1_medium/public/2020-01/Coffee%20Unsplash2_0.jpg?itok=XfDpn1sj | page: https://heartofthecity.co.nz/explore/lorne-street
+03-drink-standard assets/card3.webp <- v2 12-artisan-coffee-brand | query: espresso shot pouring cup | source: https://www.baristahustle.com/wp-content/uploads/2019/12/Fresh-Shot-Post-Update-1080x810.jpg | page: https://www.baristahustle.com/category/blog/page/15/
+03-drink-standard assets/card4.webp <- v2 12-artisan-coffee-brand | query: coffee cup beans unsplash | source: https://images.ctfassets.net/y0iwndse5ppo/17mrrT6QWxwYGoeFjkSDyh/acc8d9fba4b899c908cef1b9fd2f3e16/julia-florczak-Y6O6PHJRQms-unsplash.jpg?fm=webp&q=80 | page: http://favy.com/category/all
+03-drink-standard assets/hero.webp <- v2 12-artisan-coffee-brand | query: coffee beans roasting pexels | source: https://images.pexels.com/photos/20121334/pexels-photo-20121334.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | page: https://cozychristmascrafts2025.blogspot.com/2025/12/the-funhaus-paradox-why-your-2026-home.html
+
+STOCK VIDEO (Standard scenes, Pexels free licence — https://www.pexels.com/license/ ; trimmed/re-encoded H.264, no audio, -g 12, poster extracted):
+01-perfume-standard assets/scene.mp4 <- Pexels video 7311790 'A Smoke Trail from Burning Incense' by ROMAN ODINTSOV, https://www.pexels.com/video/a-smoke-trail-from-burning-incense-7311790/ (vertical 2160x3744 source, encoded 720 wide, 12s trim, brightness/contrast lifted)
+02-watch-standard assets/scene.mp4 <- Pexels video 4211107 'Close-Up Shot of a Person's Smart Watch' by Kaboompics, https://www.pexels.com/video/close-up-shot-of-a-person-s-smart-watch-4211107/ (960 wide, 12s trim)
+03-drink-standard assets/scene.mp4 <- Pexels video 2849960 'Pouring Hot Water On A Filter Filled With Ground Coffee' by K, https://www.pexels.com/video/pouring-hot-water-on-a-filter-filled-with-ground-coffee-to-make-brewed-coffee-2849960/ (960 wide, 12s trim)
+
+3D (Premium, procedural stylized Three.js, vendored three.min.js copied from first-batch-3d/05-watch):
+01-perfume-premium: bottle scene adapted from concept-videos/perfume.html, converted to scroll-driven empty-stage build.
+02-watch-premium: watch geometry adapted from first-batch-3d/05-watch, timeline changed to empty-stage gradual build (no exploded start).
+03-drink-premium: original procedural energy-drink can scene (canvas label texture, ice, arcs, fizz).
+Chatbot: local demo only, no webhook. WhatsApp button href https://wa.me/ is a placeholder (no real number).
+CREDITS — Catalog 45, Batch B (04 Real Estate / 05 Furniture / 06 Fashion)
+==========================================================================
+
+GENERAL
+- All brands, prices, specs and form data are DEMO / fictional, labelled demo on every site.
+- Photos are reused from the earlier v2 catalog assets (dist-v2). Their original
+  source pages/queries are listed below per site. Several v2 photos came from
+  general web sources — CHECK LICENCES before any commercial client use; replace
+  with licensed/client photography for live sites.
+- Premium 3D scenes are real-time Three.js (r128, MIT License, vendored locally
+  as assets/three.min.js) with procedural code-built geometry — stylized, not photoreal.
+  Building scene adapted from building-3d-pilot; sneaker adapted from first-batch-3d/22-sneaker
+  (restructured to start from an empty pedestal); sofa scene is new code for this batch.
+- WhatsApp buttons link to https://wa.me/ as a placeholder (noted on each premium site).
+
+STANDARD-TIER SCROLL VIDEOS (stock, re-encoded H.264, no audio, 960x540, keyframe every 12 frames)
+- 04-real-estate-standard/assets/scene.mp4 — 'Villa with a swimming pool' (Coverr).
+  Source file: https://cdn.coverr.co/videos/coverr-villa-with-a-swimming-pool-6618/720p.mp4
+  Licence: Coverr License — free for commercial/personal use, no attribution required.
+  Trimmed to 12s. Generic stock villa, not a client's property.
+- 05-furniture-standard/assets/scene.mp4 — 'Kitchen in a house' (Coverr).
+  Source file: https://cdn.coverr.co/videos/coverr-kitchen-in-a-house-6113/720p.mp4
+  Licence: Coverr License — free for commercial/personal use, no attribution required.
+  Trimmed to 12s. Generic stock kitchen, not a client's product.
+- 06-fashion-standard/assets/scene.mp4 — 'Man skateboarding down the road' (Coverr).
+  Source file: https://cdn.coverr.co/videos/coverr-man-skateboarding-down-the-road-6732/720p.mp4
+  Licence: Coverr License — free for commercial/personal use, no attribution required.
+  Trimmed 3s-15s (12s). Generic stock footage, not a client's product/model.
+  Note: a Mixkit kitchen clip and Coverr hoodie/skatepark clips were reviewed and not used.
+
+PHOTOS PER SITE (hero + card1-card4, reused v2 assets)
+
+04-real-estate-basic  <-  v2 13-luxury-apartment-showcase
+  hero.webp | query: luxury penthouse living room floor to ceiling windows city skyline
+      source page: https://novusblog.com/blog/40khz-distance-ultrasonic-sensors-precision-technology.html
+      media: https://img03.71360.com/w3/g6vx18/20260704/af17bf40441de175159bb95ebbaf6ad8.png
+  card1.webp | query: spacious luxury apartment living room dining interior sofa
+      source page: https://www.pexels.com/photo/luxury-living-room-interior-design-7546321/
+      media: https://images.pexels.com/photos/7546321/pexels-photo-7546321.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200
+  card2.webp | query: penthouse terrace luxury skyline view seating
+      source page: (none recorded)
+      media: https://images.squarespace-cdn.com/content/v1/67fedd2678fcff163276d06b/a2a40fa9-2115-489a-80a4-3a899c1d8486/unsplash-image-xQWLtlQb7L0.jpg
+  card3.webp | query: modern apartment living room interior sofa windows
+      source page: https://www.luxurychicagoapartments.com/blog/how-to-make-my-apartment-my-own/
+      media: https://www.luxurychicagoapartments.com/wp-content/uploads/2023/03/wes-hicks-jTFKo1p8ge0-unsplash.jpg
+  card4.webp | query: apartment terrace garden seating plants city
+      source page: https://kenya.hsmagazine.digital/apartment-balcony-garden-east-africa/
+      media: https://hsmagazinekenya.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/11/24225357/apartment-balcony-garden-east-africa-953x472.jpg
+
+04-real-estate-standard  <-  v2 15-modern-villa-experience
+  hero.webp | query: modern villa infinity pool exterior sunset architecture
+      source page: https://bestinbali.co/where-to-stay-in-bali-for-a-week/
+      media: https://images.pexels.com/photos/34790496/pexels-photo-34790496.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=940&h=529
+  card1.webp | query: luxury modern villa exterior pool architecture daytime
+      source page: https://portella.com/how-to-figure-out-the-architecture-style-of-a-home/
+      media: https://portella.com/wp-content/uploads/2021/04/webaliser-_TPTXZd9mOo-unsplash.jpg
+  card2.webp | query: villa pool house pavilion exterior lounge
+      source page: https://enfieldsod.com/
+      media: https://img1.wsimg.com/isteam/ip/8041ccd1-7466-4503-9c9a-c3bb4f0eb609/blob-8cae1d5.png/:/
+  card3.webp | query: luxury villa spa wellness interior pool
+      source page: https://ark-architects.com/projects/already-built/villa-white/
+      media: https://ark-architects.com/wp-content/uploads/2025/05/Villa-WHITE-by-Manuel-Ruiz-Moriche-ARK-Architects-Sotogrande-34-scaled-1.webp
+  card4.webp | query: luxury villa bedroom interior guest room
+      source page: https://www.videodrom.org/enjoy-the-best-of-both-worlds-at-boutique-hotel-gurnee/
+      media: https://images.pexels.com/photos/6438743/pexels-photo-6438743.jpeg
+
+04-real-estate-premium  <-  v2 14-house-construction-journey
+  hero.webp | query: house construction site timber framing workers building
+      source page: https://byggmester-tb.no/
+      media: https://img1.wsimg.com/isteam/ip/b1a94c25-4b62-456f-84fa-1fb7312a36c6/josh-olalde-X1P1_EDNnok-unsplash.jpg/:/cr=t:37.31%25,l:21.6%25,w:58.14%25,h:58.14%25/rs=w:1920,m
+  card1.webp | query: modern courtyard house architecture exterior courtyard
+      source page: https://www.trustycontent.com/shopping/creative-ways-to-repurpose-old-items-instead-of-buying-new/
+      media: https://www.trustycontent.com/wp-content/uploads/sites/73/2025/12/pexels-photo-8134820-scaled.jpeg
+  card2.webp | query: modern house hillside slope architecture exterior
+      source page: https://www.vagabondjourney.com/7-benefits-of-renting-a-villa-in-jamaica/
+      media: https://i0.wp.com/www.vagabondjourney.com/travelogue/wp-content/uploads/avantecture-0Vdrg5pR7NY-unsplash.jpg?w=1000&ssl=1
+  card3.webp | query: modern barn house exterior architecture
+      source page: http://onekindesign.com/modern-barn-like-house-michigan/
+      media: https://onekindesign.com/wp-content/uploads/2023/04/Modern-Barn-Style-Home-Michigan-Iannuzzi-Studio-02-1-Kindesign.jpg
+  card4.webp | query: house renovation construction worker interior
+      source page: https://www.goodgardn.co.uk/blogs/when-to-sow-grass-seed
+      media: https://www.goodgardn.co.uk/uploads/blog/milivoj-kuhar-te48tpzdcu8-unsplash.76f3f4.jpg
+
+05-furniture-basic  <-  v2 18-modern-chair-design
+  hero.webp | query: designer armchair studio photography colorful background
+      source page: https://interiordesign.net/tag/lounge-seating/page/2/
+      media: https://interiordesign.net/wp-content/uploads/2021/08/LARGEIDPHOTO-interior-design-october-launch-editorial.octet-stream
+  card1.webp | query: oak wooden armchair product photography interior
+      source page: https://yestate.kz/vitrine/cat/karimoku-n-dc01-oak-chair-with-armrests
+      media: https://yestate.kz/_next/image?url=https%3A%2F%2Fcdn.yestate.kz%2Fmedia%2Fuploads%2Fparser%2Fkarimoku-n-dc01-oak-chair-with-armrests-gallery-19-d732d0b3.jpg&w=1920&q=75
+  card2.webp | query: molded shell chair designer interior
+      source page: https://www.pexels.com/ko-kr/photo/6044923/
+      media: https://images.pexels.com/photos/36377087/pexels-photo-36377087.jpeg?auto=compress&cs=tinysrgb&w=600&loading=lazy
+  card3.webp | query: modern rocking chair interior design
+      source page: https://www.homestyle.cz/sedaci-soupravy-koinor/icky
+      media: https://www.homestyle.cz/storage/gallery/6e/f7011d/original/04-icky-koinor.jpg
+  card4.webp | query: stackable chair design product photography
+      source page: https://gaguroad.co.kr/product/헤이레이체어-pp미니멀-플라스틱-홈오피스-의자-g1189/19123/category/29/display/1/
+      media: https://gaguroad.co.kr/web/product/extra/small/202512/a48dace46887311fca29da84f2070ec3.jpg
+
+05-furniture-standard  <-  v2 19-smart-kitchen-design
+  hero.webp | query: modern luxury kitchen island interior design
+      source page: https://painting-and-decorating.com/kitchen-spraying/highbury/
+      media: https://images.pexels.com/photos/6587898/pexels-photo-6587898.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=760&h=520&fit=crop
+  card1.webp | query: complete modern kitchen cabinets interior design
+      source page: https://www.pexels.com/photo/photo-of-a-modern-kitchen-8089156/
+      media: https://images.pexels.com/photos/8089156/pexels-photo-8089156.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1
+  card2.webp | query: modern kitchen cabinets design interior light wood
+      source page: https://www.pexels.com/search/cucine/
+      media: https://images.pexels.com/photos/7535076/pexels-photo-7535076.jpeg?cs=srgb&dl=pexels-artbovich-7535076.jpg&fm=jpg
+  card3.webp | query: kitchen island stools pendant lights interior
+      source page: https://midcenturyfurniture.blog/2021/12/08/different-bar-stool-heights/
+      media: https://midcenturyfurniture.blog/wp-content/uploads/2021/12/sidekix-media-otjzoLhzB4o-unsplash.jpg
+  card4.webp | query: kitchen pantry jars shelves storage close up photography
+      source page: https://www.angi.com/articles/ideas-organize-your-kitchen-pantry-cabinet.htm
+      media: https://media.angi.com/s3fs-public/Pantry-organization-ideas-glass-jars-min.jpg?impolicy=leadImage
+
+05-furniture-premium  <-  v2 17-luxury-sofa-collection
+  hero.webp | query: luxury sofa living room interior premium design
+      source page: https://www.blogorama.com/blog/real-estate-furniture-solutions-enhancing-spaces-better-living
+      media: https://images.pexels.com/photos/6315809/pexels-photo-6315809.jpeg
+  card1.webp | query: white boucle cloud sofa living room interior
+      source page: https://modern-house.co.za/collections/all
+      media: https://modern-house.co.za/cdn/shop/files/IMG_1035.jpg?v=1740402024&width=1946
+  card2.webp | query: modular L shaped sectional sofa living room
+      source page: https://www.gossipinteriors.ca/blog/
+      media: https://www.gossipinteriors.ca/wp-content/uploads/bb-plugin/cache/pexels-edmond-elshani-2521534-31594915-1024x683-landscape-4e6070ae7d83f5855f2cbe06479272bd-.jpg
+  card3.webp | query: velvet loveseat sofa interior design
+      source page: https://modernteen.co/halloween-costume-ideas-for-teenage-guys/
+      media: https://pub-47c5c21e53814e8a8e1024b19488867f.r2.dev/2026/01/pexels-vladyslav-dukhin-30520758.jpg
+  card4.webp | query: brown leather chesterfield sofa interior
+      source page: http://www.tagouryshouse.com/
+      media: https://tagouryshouse.com/wp-content/uploads/2025/02/Vintage-Cigar-Color-Cow-Hide-Full-Real-English-Chesterfield-Leather-Sofa-Size-180-CM.png
+
+06-fashion-basic  <-  v2 23-luxury-handbag-collection
+  hero.webp | query: luxury leather handbag product photography elegant
+      source page: https://www.photta.app/no/tools/product-photos-for-walmart
+      media: https://d1a66n3120ol3x.cloudfront.net/landing/tools/product-photos-for-walmart/how-to-use-step3-d5679e72-1385-43b2-a542-b0e1c5ae1bfa.jpg
+  card1.webp | query: mini tote bag leather handbag product
+      source page: https://richwoman.co/article/rebag-clair-report-2026-hermes-bag-resale-value
+      media: https://cdn.nanimediahouse.com/pexels-trendy-brown-leather-handbag-held-by-a-woman-with-city-light-35270330.jpg
+  card2.webp | query: woman leather shoulder bag street style fashion
+      source page: https://cluci.com/
+      media: https://www.cluci.com/cdn/shop/files/3_169a58b0-fa3a-43b2-8b60-a015a34a01e4.jpg?v=1698738171&width=800
+  card3.webp | query: elegant evening clutch bag product photography
+      source page: https://ihremodewelt.de/2026/03/
+      media: https://ihremodewelt.de/wp-content/uploads/2026/03/pexels-aj-collins-artistry-1772576281-28387111.jpg
+  card4.webp | query: leather work tote bag woman office
+      source page: https://www.pexels.com/da-dk/sog/damekappe/
+      media: https://images.pexels.com/photos/5999943/pexels-photo-5999943.jpeg?auto=compress&cs=tinysrgb&w=1600
+
+06-fashion-standard  <-  v2 24-streetwear-culture
+  hero.webp | query: streetwear fashion model hoodie urban style
+      source page: https://osmostreet.com/sitemap_collections_1.xml?from=311505682612&to=325828051124
+      media: https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=800&h=800&fit=crop
+  card1.webp | query: man wearing hoodie studio portrait streetwear
+      source page: https://www.theillest.pl/editorial-mki-miyuki-zoku-superweight-jersey-fall-2024/
+      media: https://www.theillest.pl/wp-content/uploads/2024/10/Editorial-MKI-MIYUKI-ZOKU-Superweight-Jersey-Fall-2024-9.jpg
+  card2.webp | query: cargo pants outfit full body fashion model
+      source page: https://chicpeekglam.com/10-green-cargo-pants-outfit-ideas-for-2026/
+      media: https://chicpeekglam.com/wp-content/uploads/2026/11/cargo-04-white-tee.jpg
+  card3.webp | query: graphic t-shirt streetwear fashion model
+      source page: https://zymaniheem.com/
+      media: https://zymaniheem.com/cdn/shop/files/pexels-cottonbro-studio-10264891.jpg?v=1694507194&width=1300
+  card4.webp | query: utility work jacket streetwear fashion outfit
+      source page: https://pocketstylist.io/the-art-of-layering-field-jackets/
+      media: https://pocketstylist.io/wp-content/uploads/2020/11/lethicia-matos-CSh-hNHc3Y8-unsplash.jpg
+
+06-fashion-premium  <-  v2 22-sneaker-3d-studio
+  hero.webp | query: sneaker product photography studio colorful single shoe
+      source page: https://demo.artifythemes.com/blog-content/
+      media: https://demo.artifythemes.com/blog-content/wp-content/uploads/sites/34/2025/03/pexels-amar-9993176-1024x1536.jpg
+  card1.webp | query: running sneaker product photography side view
+      source page: https://ledafy.com/up-Boots-on-Area-Rug-Free-Stock-Photo-1395-151351.html
+      media: https://images.pexels.com/photos/12837963/pexels-photo-12837963.jpeg?cs=srgb&dl=pexels-antony-trivet-12837963.jpg&fm=jpg
+  card2.webp | query: white sneakers product photography minimal
+      source page: https://www.everydayobject.us/tag/issue/page/2/
+      media: https://assets.everydayobject.us/wp-content/uploads/2019/07/%E8%9E%A2%E5%B9%95%E5%BF%AB%E7%85%A7-2019-07-16-%E4%B8%8B%E5%8D%885.10.11_Easy-Resize.com_-1024x696.jpg
+  card3.webp | query: white court tennis sneakers product photography
+      source page: https://heirloombyjoshleong.com/collections/sneakers-classic-collection
+      media: https://cdn.shopify.com/s/files/1/0163/8527/8016/collections/Heirloom___Art._1274___Low_top_sneaker___Pegaso_bianco_112_Main_photo.jpg?v=1570422580
+  card4.webp | query: trail running shoes outdoor product photography
+      source page: https://www.bizzesports.com/blog/choosing-the-best-hiking-running-shoes-for-adventures
+      media: https://cdn.ai-zero.ai/public/img/2026-02-05/a4281dbee2e530e34d7d60bea4ac5e41.jpeg
+Batch D credits (categories 10 Travel/Hotel, 11 Beauty, 12 Jewelry) — 2026-12-23
+
+PHOTOS (all 9 sites): reused from v2 catalog assets
+(hidden_files/website-catalog-60/dist-v2/sites/<site>/assets/*.webp), copied locally:
+- 10-travel-basic    <- 39-adventure-travel-agency
+- 10-travel-standard <- 38-tropical-island-resort
+- 10-travel-premium  <- 40-private-jet-experience
+- 11-beauty-basic    <- 42-organic-beauty-studio
+- 11-beauty-standard <- 44-haircare-innovation
+- 11-beauty-premium  <- 41-luxury-skincare-brand
+- 12-jewelry-basic   <- 48-contemporary-silver-jewelry
+- 12-jewelry-standard<- 46-gold-jewelry-collection
+- 12-jewelry-premium <- 45-luxury-diamond-jewelry
+Original photo licences as recorded for v2; verify before commercial client use.
+
+STOCK VIDEOS (Standard tier, Pexels free licence — https://www.pexels.com/license/):
+- 10-travel-standard/assets/scene.mp4: "An Almost Empty Beach In Honolulu Hawaii"
+  by Jess Loiterton, https://www.pexels.com/video/beach-usa-empty-hawaii-4328362/
+  (aerial tropical beach/palms/turquoise water; trimmed 11s, 960x540, H.264, no audio, -g 12)
+- 11-beauty-standard/assets/scene.mp4: "Woman Getting Her Hair Done"
+  by ArtHouse Studio, https://www.pexels.com/video/woman-getting-her-hair-done-7575510/
+  (salon blow-dry; trimmed 11s from 0.5s, 960x540, H.264, no audio, -g 12)
+- 12-jewelry-standard/assets/scene.mp4: "Close Up Shot of a Person Making Jewelry"
+  by Tima Miroshnichenko, https://www.pexels.com/video/close-up-shot-of-a-person-making-jewelry-6262813/
+  (craftsman polishing gold ring; trimmed 12s from 1s, 960x540, H.264, no audio, -g 12)
+Poster jpgs extracted from the encoded clips.
+
+3D (Premium tier): procedural Three.js geometry written for this batch
+(private jet, serum bottle/dropper, diamond ring). three.min.js r128 (MIT)
+vendored locally in each premium site folder, copied from first-batch-3d/05-watch.
+No product photos were 3D-ified; scenes are stylized code-built 3D, not photoreal.
+
+All brands, prices, routes, services and forms are fictional demo data, labelled demo.
+WhatsApp buttons use placeholder https://wa.me/ links (no number).
+Chatbot is local-only, no webhook.
+CREDITS — Batch E (categories 13 Sports, 14 Education, 15 Industrial)
+======================================================================
+
+Demo brands, prices, specs and forms are fictional. Sites are catalogue demos, not live businesses.
+
+13-sports-basic — PULSEFUEL (basic)
+  photo card1.webp (reused from v2 52-sports-nutrition-brand): https://straighthealth.com/wp-content/uploads/2019/02/shakerbottle.jpeg | page: https://straighthealth.com/tag/bcaas/ | query: protein powder scoop shaker bottle
+  photo card2.webp (reused from v2 52-sports-nutrition-brand): https://herbalpriaao.info/images/Popular_Vitality_Products_Plant-based_1691cc29.webp | page: https://herbalpriaao.info/popular-products.php | query: plant protein powder bowl healthy ingredients
+  photo card3.webp (reused from v2 52-sports-nutrition-brand): https://www.zhuojingpackage.com/wp-content/uploads/2026/09/Clear-PET-and-white-HDPE-jars-with-supplement-powder-scoop-cap-and-foil-liner-705x392.png | page: https://www.zhuojingpackage.com/blog/ | query: supplement powder scoop container unbranded
+  photo card4.webp (reused from v2 52-sports-nutrition-brand): https://www.sensai.fit/img/hydration-electrolyte-strategy-training-hero.webp | page: https://www.sensai.fit/blog | query: athlete drinking water bottle electrolytes training
+  photo hero.webp (reused from v2 52-sports-nutrition-brand): https://divoranutrition.nl/wp-content/uploads/2025/07/Shake-halter2-min-1060x600.jpeg | page: https://divoranutrition.nl/ | query: athlete protein shake gym nutrition
+  NOTE: v2 photo licences were not verified as free stock — check/replace before commercial client use.
+
+13-sports-standard — VELOCE RIDES (standard)
+  photo card1.webp (reused from v2 51-cycling-performance-studio): https://images.cykelgear.dk/r/l/aa3f42ba675be8982c7ab09319b5efc8.webp | page: None | query: aero road bike studio product photo
+  photo card2.webp (reused from v2 51-cycling-performance-studio): http://wolph.co/cdn/shop/articles/pexels-pack2ride-85580365-8934524_28b72efd-5b66-4510-b221-423bafef6fe7_1200x1200.jpg?v=1765274124 | page: https://wolph.co/blogs/wolph360/mountain-biking-vs-road-cycling-pros-cons-and-which-is-right-for-you | query: gravel cycling dirt road cyclist
+  photo card3.webp (reused from v2 51-cycling-performance-studio): https://inspiredby.luxury/wp-content/uploads/2026/06/ibl-ki-4008-inarticle-260605-160114.jpg | page: https://inspiredby.luxury/ideen-alltag-nachhaltigkeit/ | query: city bicycle street step through bike
+  photo card4.webp (reused from v2 51-cycling-performance-studio): https://baroumobility.com/wp-content/uploads/2024/07/worker-repairing-bike.jpg | page: https://baroumobility.com/ | query: bicycle workshop mechanic repairing bike frame
+  photo hero.webp (reused from v2 51-cycling-performance-studio): https://ctyeh.com/media/articles/images/article-6374-kom--kom.png | page: None | query: cyclist road bike mountain road scenic
+  NOTE: v2 photo licences were not verified as free stock — check/replace before commercial client use.
+
+13-sports-premium — IRONFORGE (premium)
+  photo card1.webp (reused from v2 49-premium-fitness-equipment): https://cdn.prod.website-files.com/6997d4ef6c26f14af432341e/6ae834e4091c8a512c8c930d_membership-vs-subscription.jpg | page: https://go.kpay-group.com/blog/mobile-payment-advantages | query: person running treadmill modern gym photo
+  photo card2.webp (reused from v2 49-premium-fitness-equipment): https://weightliftingforpower.com/wp-content/uploads/2026/12/01a27468-0c6c-70d0-9737-ba3fbea963d1_source.webp | page: https://weightliftingforpower.com/gym-or-kettlebell-monster-at-home-decide-by-your-door-to/ | query: squat rack barbell strength training gym
+  photo card3.webp (reused from v2 49-premium-fitness-equipment): https://gymusastore.com/wp-content/uploads/2025/11/reviews-rowning-machines-1.jpg | page: https://gymusastore.com/blog/ | query: rowing machine erg gym workout
+  photo card4.webp (reused from v2 49-premium-fitness-equipment): https://blog.dynamofitness.com.au/wp-content/uploads/2024/02/Adjustable-Dumbbell-1024x683.jpg | page: https://blog.dynamofitness.com.au/page/19 | query: adjustable dumbbells rack gym close up
+  photo hero.webp (reused from v2 49-premium-fitness-equipment): https://turkystan.kz/uploads/resized-images/2026/03/177374698435027656.jpg | page: https://turkystan.kz/article/278237-elordada-zana-formattagy-studenttik-zataqxana-asyldy | query: empty modern gym interior wide angle equipment unsplash photo
+  NOTE: v2 photo licences were not verified as free stock — check/replace before commercial client use.
+
+14-education-basic — STUDIO PATHSHALA (basic)
+  photo card1.webp (reused from v2 53-creative-design-academy): https://libreriapapeleriamaster.com/wp-content/uploads/2025/01/Del-diseno-a-la-entrega-el-proceso-de-crear-vasos-promocionales-personalizados-02-1536x896.jpg | page: https://libreriapapeleriamaster.com/2025/01/del-diseno-a-la-entrega-el-proceso-de-crear-vasos-promocionales-personalizados/ | query: graphic designer branding sketches desk
+  photo card2.webp (reused from v2 53-creative-design-academy): https://hashigotechnologies.com/wp-content/uploads/2026/11/UX-designer-workspace-concept.jpg | page: https://hashigotechnologies.com/services/ui-ux-design/dubai/ | query: ui ux designer screen wireframe computer
+  photo card3.webp (reused from v2 53-creative-design-academy): https://kesy.jp/manus-storage/course-film_09383dd1.png | page: https://kesy.jp/ | query: video editor editing timeline computer monitors studio photograph
+  photo card4.webp (reused from v2 53-creative-design-academy): https://vidmage.ai/assets/marketing-refresh/use-cases/product-marketers/images/product-marketer-agency-pod.jpg?v=dev | page: https://vidmage.ai/use-cases/product-marketers | query: design portfolio review presentation meeting
+  photo hero.webp (reused from v2 53-creative-design-academy): https://images.unilist.in/thumb/msid-156633074,thumbsize-746226,width-1280,height-720,resizemode-3/156633074.jpg | page: https://www.unilist.in/news/nid-dat-prelims-2027-exam-date-pattern-details-article-156633074 | query: design students studio classroom working creative
+  NOTE: v2 photo licences were not verified as free stock — check/replace before commercial client use.
+
+14-education-standard — SHIKHA ONLINE (standard)
+  photo card1.webp (reused from v2 54-premium-online-learning-platform): https://www.serpwizard.com/wp-content/uploads/2025/01/Integrate-Your-Google-Analytics-in-Each-of-Your-Components-1536x768.png | page: https://www.serpwizard.com/how-to-integrate-google-analytics-in-react-js/ | query: data analytics charts laptop screen dashboard
+  photo card2.webp (reused from v2 54-premium-online-learning-platform): https://images.pexels.com/photos/39204845/pexels-photo-39204845/free-photo-of-team-brainstorming-session-with-sticky-notes.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | page: https://satyajeetsingh.in/product-manager-careers-usa-salary-skills-how-to-become-2026/ | query: product management team meeting sticky notes
+  photo card3.webp (reused from v2 54-premium-online-learning-platform): https://stematetech.com/wp-content/uploads/2026/06/c95e19f1-566c-490a-8de6-b38e88f1ca52-1024x768.webp | page: https://stematetech.com/programming-for-baccalaureate/ | query: student learning programming laptop code photograph
+  photo card4.webp (reused from v2 54-premium-online-learning-platform): https://www.rfwp.com/wp-content/uploads/2026/04/main-1-1024x666.png | page: https://www.rfwp.com/category/online-learning/page/2/ | query: student online learning headphones laptop notes
+  photo hero.webp (reused from v2 54-premium-online-learning-platform): https://knowledgedesk.net/assets/images/articles/online-learning-everything-you-need-to-navigate-self-directed-education/featured-image.webp | page: https://knowledgedesk.net/learning-and-education/ | query: person learning laptop online course home
+  NOTE: v2 photo licences were not verified as free stock — check/replace before commercial client use.
+
+14-education-premium — PIXELKARIGOR (premium)
+  photo card1.webp (reused from v2 56-creative-web-development-studio): https://images.pexels.com/photos/34225003/pexels-photo-34225003.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | page: https://easyauthor.ai/blog/index.php/2026/02/08/automation-workflows-reduce-churn-membership-site-wordpress/ | query: web designer working laptop desk sketches photograph pexels
+  photo card2.webp (reused from v2 56-creative-web-development-studio): http://webeasydesign.com/wp-content/uploads/2026/04/ecommerce-web-design-examples-4.jpg | page: https://webeasydesign.com/ecommerce-web-design-examples/ | query: ecommerce online shopping laptop website
+  photo card3.webp (reused from v2 56-creative-web-development-studio): https://www.keyes.eu/uploads/Secteurs/_solutionIntroDesktop/Protection-systems.jpg | page: https://www.keyes.eu/nl/oplossingen/data-ia | query: programmer coding interface multiple monitors
+  photo card4.webp (reused from v2 56-creative-web-development-studio): https://www.charisma-training-school.de/wp-content/uploads/go-x/u/ed9413f1-f999-41b1-a1b2-14b567bca317/image.png | page: https://www.charisma-training-school.de/charismatic-marketing/index.html | query: creative team brainstorming interactive campaign office
+  photo hero.webp (reused from v2 56-creative-web-development-studio): https://www.montdigital.com/admin/uploads/images/february23/281676530200.jpg | page: https://www.montdigital.com/news/how-to-get-web-design-clients.html | query: web developers modern office coding screens
+  NOTE: v2 photo licences were not verified as free stock — check/replace before commercial client use.
+
+15-industrial-basic — BOXCRAFT BD (basic)
+  photo card1.webp (reused from v2 59-premium-packaging-solutions): https://chinacustomboxes.com/wp-content/uploads/2025/12/How-to-Design-Luxury-Cosmetic-Boxes-3.jpg | page: https://chinacustomboxes.com/how-to-design-luxury-cosmetic-boxes-5-case-studies/ | query: luxury rigid gift box ribbon packaging
+  photo card2.webp (reused from v2 59-premium-packaging-solutions): https://static.tildacdn.com/tild3165-3365-4139-a432-316635306164/62EE4743-9D01-49A7-8.PNG | page: None | query: custom glass bottles product photography
+  photo card3.webp (reused from v2 59-premium-packaging-solutions): https://cmtp.com.au/wp-content/uploads/2026/09/cardboard-cartons-and-boxes-scaled.webp | page: https://cmtp.com.au/ | query: cardboard carton boxes packaging warehouse
+  photo card4.webp (reused from v2 59-premium-packaging-solutions): https://www.atlasmktg.us/blog/images/custom-repack-packaging-design-800.webp | page: https://www.atlasmktg.us/blog | query: packaging design samples designer desk boxes
+  photo hero.webp (reused from v2 59-premium-packaging-solutions): https://epackfactory.com/wp-content/uploads/2026/05/A-beautifully-arranged-display-of-custom-rigid-boxes-for-gift-packaging-showcasing-various-1024x585.jpeg | page: https://epackfactory.com/custom-rigid-boxes-for-gift-packaging/ | query: premium gift boxes packaging elegant product
+  NOTE: v2 photo licences were not verified as free stock — check/replace before commercial client use.
+
+15-industrial-standard — MECHATRON INDUSTRIES (standard)
+  photo card1.webp (reused from v2 58-industrial-machinery-showcase): https://metalworksplus.com/wp-content/uploads/2026/10/cnc-workshop-realistic-900.webp | page: https://metalworksplus.com/ | query: cnc machining center metal factory
+  photo card2.webp (reused from v2 58-industrial-machinery-showcase): https://www.uib-conveyor.com/assets/images/app-manufacturing.jpg | page: https://www.uib-conveyor.com/cs/ | query: factory automation conveyor production line packaging
+  photo card3.webp (reused from v2 58-industrial-machinery-showcase): https://www.equipsarental.net/wp-content/uploads/2026/05/renta-de-montacargas-electricos-para-interior.jpg | page: https://www.equipsarental.net/blog/2026/05/13/renta-montacargas-electricos-interior-almacen/ | query: electric forklift warehouse worker
+  photo card4.webp (reused from v2 58-industrial-machinery-showcase): https://waites.net/hubfs/Maintenance_Technician.jpg | page: http://waites.net/blog/why-predictive-maintenance-fails-without-execution-and-how-to-fix-it | query: engineer maintenance industrial machine factory
+  photo hero.webp (reused from v2 58-industrial-machinery-showcase): https://www.techniwaterjet.com/wp-content/uploads/2024/01/1.jpg | page: https://www.techniwaterjet.com/manufacturing-equipment-and-machinery/ | query: modern factory industrial machinery automation
+  NOTE: v2 photo licences were not verified as free stock — check/replace before commercial client use.
+
+15-industrial-premium — SURJOSHAKTI (premium)
+  photo card1.webp (reused from v2 60-solar-energy-technology): https://en.bcdn.biz/images/emails_source/f3c88b98-4a88-45be-8239-33a3a4e9ada9.jpg | page: https://www.ba-bamail.com/nature/how-can-solar-panels-increase-the-value-of-your-home/ | query: home solar panels roof installation house
+  photo card2.webp (reused from v2 60-solar-energy-technology): https://site.cdnfile.io/www.luzzsolar.com/e225693bd19fedee99c3c77ce1209f91.webp | page: https://www.luzzsolar.com/products/backup-lifepo4-lithium-solar-battery-256v-100ah-energy-storage/ | query: home battery storage solar energy wall
+  photo card3.webp (reused from v2 60-solar-energy-technology): https://coldwellenergy.com/wp-content/uploads/2022/03/solar-panels-on-warehouse.jpg | page: https://coldwellenergy.com/are-waire-points-transferable/ | query: commercial rooftop solar panels building aerial
+  photo card4.webp (reused from v2 60-solar-energy-technology): https://www.inverter.com/images/uploaded/blog/worker-cleaning-solar-panels.jpg | page: https://www.Inverter.com/how-to-increase-power-generation-in-photovoltaic-power-stations | query: worker installing cleaning solar panels
+  photo hero.webp (reused from v2 60-solar-energy-technology): https://www.spectrumsolar.in/assets/img/service/rooftop1.jpg | page: https://www.spectrumsolar.in/Rooftop-Solar-System.aspx | query: solar panels rooftop house sunset
+  NOTE: v2 photo licences were not verified as free stock — check/replace before commercial client use.
+
+STANDARD VIDEO SCENES (scroll-scrubbed stock video, re-encoded H.264 no audio, 960px, keyframe every 12 frames):
+13-sports-standard/assets/scene.mp4 — 'A group of cyclists' (Coverr), trimmed 3s–15s.
+  Source: https://cdn.coverr.co/videos/coverr-a-group-of-cyclists-4885/720p.mp4 (Coverr library, https://coverr.co/stock-video-footage/cyclist)
+  Licence: Coverr License — free for commercial/personal use, no attribution required (verify current terms before client use).
+  Note: green-hill road with a winding path, not alpine mountains — closest suitable free clip found; Pexels mountain-cycling pages were bot-blocked (403) and direct files not retrievable.
+14-education-standard/assets/scene.mp4 — 'A Woman Studying Alone Using a Laptop' by Pavel Danilyuk (Pexels), 8s.
+  Source: https://www.pexels.com/video/a-woman-studying-alone-using-a-laptop-4017060/
+  Licence: Pexels License — free to use, no attribution required (verify current terms before client use).
+15-industrial-standard/assets/scene.mp4 — 'Automated Car Factory' by Engin Altundağ (Pexels), 8s, robotic arms assembling a car frame.
+  Source: https://www.pexels.com/video/automated-car-factory-6450803/
+  Licence: Pexels License — free to use, no attribution required (verify current terms before client use).
+
+PREMIUM 3D SCENES: procedural Three.js (vendored three.min.js from first-batch-3d/05-watch), stylized low-poly, not photorealistic.
+WhatsApp buttons use placeholder https://wa.me/ — replace with the business number when live. Chatbot is demo-only, no webhook.
+CREDITS — Catalog 45, Batch C (categories 07 Automotive, 08 Electronics, 09 Food)
+==================================================================================
+
+All brands, models, prices, specs and forms are fictional DEMO data.
+Every site has an EN/বাংলা language toggle. Premium sites include a demo
+chatbot (no webhook) and a WhatsApp placeholder link (https://wa.me/ — add a
+real number before client use). 3D scenes are stylised code-built geometry
+rendered in real time (Three.js, vendored three.min.js) — not photographs and
+not photorealistic. Stock footage/photos show generic products, not a client's
+own product; replace with the client's own media for client work and re-check
+licences before commercial use.
+
+PHOTOS (Basic/Standard/Premium showcase cards)
+----------------------------------------------
+Reused from the v2 catalog assets (hidden_files/website-catalog-60/dist-v2),
+which were sourced as free stock in that build (see v2 credits there):
+  07-automotive-basic    <- 27-luxury-motorcycle-studio (hero, card1-card4)
+  07-automotive-standard <- 26-electric-vehicle-innovation (hero, card3, card4)
+  07-automotive-premium  <- 25-supercar-experience (card1, card2, card4)
+  08-electronics-basic   <- 32-smart-home-technology (hero, card1-card3)
+  08-electronics-standard<- 30-headphone-audio-experience (hero, card1, card2)
+  08-electronics-premium <- 29-premium-smartphone (hero, card2, card4)
+  09-food-basic          <- 34-artisan-bakery (hero, card1, card3, card4)
+  09-food-standard       <- 36-premium-chocolate-house (card1, card3, card4)
+  09-food-premium        <- 35-gourmet-burger-brand (hero, card2, card3)
+
+VIDEOS (Standard scroll-scrubbed scenes; re-encoded H.264, no audio,
+960px wide, keyframe every 12 frames, poster frame included)
+-----------------------------------------------------------------
+07-automotive-standard/assets/ev.mp4
+  "Electric car driving in the dark woods"
+  Source: https://coverr.co/videos/electric-car-driving-in-the-dark-woods-5ic0lgeuge
+  Licence: Coverr License — free for commercial and personal use, no attribution required.
+  Reused from scroll-video-pilots/car (see its CREDITS.txt), re-encoded to 960px.
+
+08-electronics-standard/assets/headphones.mp4
+  "Close-up of a young man putting on his headphones"
+  Source: https://coverr.co/videos/close-up-of-a-young-man-putting-on-his-headphones-1437
+  CDN file: https://cdn.coverr.co/videos/coverr-close-up-of-a-young-man-putting-on-his-headphones-1437/720p.mp4
+  Licence: Coverr License — free for commercial and personal use, no attribution required.
+  Full clip (8.3 s), re-encoded.
+
+09-food-standard/assets/chocolate.mp4
+  "Chocolate selection" (slow pan over truffles/chocolates)
+  Source: https://coverr.co/videos/chocolate-selection-7969
+  CDN file: https://cdn.coverr.co/videos/coverr-chocolate-selection-7969/720p.mp4
+  Licence: Coverr License — free for commercial and personal use, no attribution required.
+  Trimmed to 12 s (from 1 s), re-encoded.
+
+3D SCENES (Premium; start empty, build up on scroll; drag to orbit)
+-------------------------------------------------------------------
+07-automotive-premium  Supercar: adapted from concept-videos/supercar.html
+  (darkness -> light line traces silhouette -> body/wheels/glass/lights -> speeds off).
+08-electronics-premium Smartphone: new procedural build (empty pedestal ->
+  titanium frame -> battery -> logic board/chips -> camera module -> back
+  glass -> screen layers -> screen wakes, phone rotates).
+09-food-premium        Burger: geometry adapted from first-batch-3d/35-burger,
+  restructured to start from an EMPTY plate; bottom bun, patty, cheese,
+  tomato, lettuce and top bun drop in one by one (no pre-scattered layers).
+Three.js: three.min.js copied from first-batch-3d/05-watch (MIT licence).

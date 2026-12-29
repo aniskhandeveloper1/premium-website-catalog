@@ -1,0 +1,1267 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>PIXELKARIGOR</title><meta name="description" content="Scroll — an empty desk becomes a laptop, a wireframe becomes your colourful site.">
+<style>:root{--bg:#12081f;--ink:#f5efff;--acc:#a855f7;--acc2:#22d3ee;--card:#1e1033;--font:'Segoe UI',Tahoma,sans-serif;--rad:16px}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+html{overflow-x:clip}body{background:var(--bg);color:var(--ink);font-family:var(--font);overflow-x:clip;line-height:1.55}
+a{color:inherit}img{max-width:100%;display:block}
+header{position:fixed;inset:0 0 auto 0;z-index:60;display:flex;align-items:center;gap:14px;padding:14px clamp(16px,4vw,44px);background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}
+.logo{font-weight:900;letter-spacing:.14em;text-decoration:none;font-size:clamp(15px,2vw,20px);margin-right:auto;white-space:nowrap}
+.logo b{color:var(--acc)}
+nav.links{display:flex;gap:26px}nav.links a{text-decoration:none;font-size:13px;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+nav.links a:hover{opacity:1;color:var(--acc)}
+.lang{display:flex;border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:999px;overflow:hidden;flex:none}
+.lang button{border:0;background:transparent;color:var(--ink);padding:6px 12px;cursor:pointer;font:inherit;font-size:13px;font-weight:700}
+.lang button.on{background:var(--acc);color:#111}
+.burger{display:none;background:transparent;border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);color:var(--ink);border-radius:10px;width:42px;height:38px;font-size:20px;cursor:pointer;flex:none}
+.mobilemenu{display:none;position:fixed;top:64px;right:14px;z-index:59;background:var(--card);border:1px solid color-mix(in srgb,var(--ink) 18%,transparent);border-radius:14px;padding:14px;min-width:210px;box-shadow:0 18px 44px rgba(0,0,0,.35)}
+.mobilemenu.open{display:block}.mobilemenu a{display:block;padding:10px 8px;text-decoration:none;font-weight:700}
+@media(max-width:760px){nav.links{display:none}.burger{display:block}header{padding:12px 14px;gap:8px}.logo{font-size:13px;letter-spacing:.05em;min-width:0;overflow:hidden;text-overflow:ellipsis}.lang button{padding:6px 9px}}
+.hero{padding:120px clamp(18px,5vw,64px) 54px;position:relative}
+.kicker{letter-spacing:.3em;text-transform:uppercase;font-size:12px;color:var(--acc);font-weight:800}
+h1{font-size:clamp(40px,7.2vw,92px);line-height:1.02;margin:16px 0;letter-spacing:-.01em}
+.sub{font-size:clamp(16px,2vw,20px);max-width:620px;opacity:.88}
+.btnrow{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;background:var(--acc);color:#141414;font-weight:900;text-decoration:none;padding:15px 28px;border-radius:var(--rad);border:2px solid var(--acc)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:color-mix(in srgb,var(--ink) 45%,transparent)}
+.heroimg{border-radius:var(--rad);width:100%;height:min(62vh,560px);object-fit:cover;margin-top:36px}
+.arch-split .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.arch-split .heroimg{margin-top:0;height:100%;min-height:420px}
+.arch-centered .hero{text-align:center}.arch-centered .sub{margin:0 auto}.arch-centered .btnrow{justify-content:center}
+.arch-fullbleed .hero{padding-left:0;padding-right:0;padding-top:76px}.arch-fullbleed .hero .wrap{padding:0 clamp(18px,5vw,64px)}
+.arch-fullbleed .heroimg{border-radius:0;height:72vh}
+.arch-diag .heroimg{clip-path:polygon(0 6%,100% 0,100% 94%,0 100%)}
+.arch-bigtype h1{font-size:clamp(58px,11vw,150px);text-transform:uppercase}
+.arch-editorial h1{font-style:italic;font-weight:600}
+@media(max-width:760px){.arch-split .hero{grid-template-columns:1fr}.hero{padding-top:96px}.heroimg{height:46vh}.arch-split .heroimg{min-height:300px}}
+.marquee{overflow:hidden;background:var(--acc);color:#141414;padding:13px 0;transform:rotate(-.4deg) scale(1.02)}
+.mtrack{display:flex;gap:48px;width:max-content;animation:mq 22s linear infinite;font-weight:900;letter-spacing:.18em;white-space:nowrap}
+.marquee:hover .mtrack{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+section.block{padding:72px clamp(18px,5vw,64px)}
+h2{font-size:clamp(30px,4.4vw,52px);line-height:1.08;margin-bottom:14px}
+.lead{opacity:.85;max-width:640px;margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:var(--card);border-radius:var(--rad);overflow:hidden;border:1px solid color-mix(in srgb,var(--ink) 12%,transparent)}
+.card img{height:190px;width:100%;object-fit:cover}
+.card .pad{padding:20px}.card h3{font-size:20px;margin-bottom:6px}.spec{opacity:.8;font-size:14px}
+.price{color:var(--acc);font-weight:900;margin-top:12px}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.feat{border-top:3px solid var(--acc2);padding:18px 4px}.feat h3{margin-bottom:8px}
+details{background:var(--card);border-radius:var(--rad);padding:18px 20px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:800}details p{margin-top:10px;opacity:.88}
+form.demo{display:grid;gap:14px;max-width:560px}
+form.demo input,form.demo textarea,form.demo select{padding:14px 16px;border-radius:12px;border:1px solid color-mix(in srgb,var(--ink) 28%,transparent);background:var(--card);color:var(--ink);font:inherit;width:100%}
+form.demo button{background:var(--acc);color:#141414;border:0;padding:16px;border-radius:var(--rad);font:inherit;font-weight:900;cursor:pointer}
+.formmsg{font-weight:800;color:var(--acc2)}
+footer{padding:44px clamp(18px,5vw,64px);border-top:1px solid color-mix(in srgb,var(--ink) 15%,transparent);opacity:.9;font-size:14px}
+.scene{height:360vh;position:relative}
+.sticky{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#000}
+.sticky video,.sticky canvas{width:100%;height:100%;object-fit:cover;display:block}
+.chapter{position:absolute;left:clamp(18px,6vw,80px);bottom:12vh;max-width:min(560px,86vw);color:#fff;font-size:clamp(28px,4.6vw,54px);font-weight:900;line-height:1.12;text-shadow:0 4px 30px rgba(0,0,0,.65);opacity:0;transition:opacity .25s;pointer-events:none}
+.chapter.on{opacity:1}
+.scrollhint{position:absolute;top:86px;left:clamp(18px,6vw,80px);color:#fff;letter-spacing:.28em;font-size:11px;text-transform:uppercase;text-shadow:0 2px 14px rgba(0,0,0,.7)}
+.draghint{position:absolute;right:18px;bottom:18px;color:#fff;background:rgba(0,0,0,.45);padding:8px 14px;border-radius:999px;font-size:12px}
+.chatwrap{position:fixed;right:16px;bottom:16px;z-index:80;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.wabtn{background:#25d366;color:#08351b;font-weight:900;text-decoration:none;padding:12px 18px;border-radius:999px;box-shadow:0 10px 28px rgba(0,0,0,.35);font-size:14px}
+.chatbtn{background:var(--acc);color:#141414;border:0;font:inherit;font-weight:900;padding:14px 20px;border-radius:999px;cursor:pointer;box-shadow:0 10px 28px rgba(0,0,0,.35)}
+.chatbox{display:none;width:min(340px,calc(100vw - 32px));background:#fff;color:#17202a;border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.chatbox.open{display:block}
+.chathead{background:var(--acc);color:#141414;font-weight:900;padding:14px 16px}
+.chatlog{padding:14px;display:grid;gap:10px;max-height:300px;overflow:auto;font-size:14px}
+.msg{background:#eef2f5;border-radius:12px;padding:10px 12px}.msg.me{background:#d9f2e2;justify-self:end}
+.chatrow{display:flex;border-top:1px solid #e3e8ec}.chatrow input{flex:1;border:0;padding:13px;font:inherit;min-width:0}
+.chatrow button{border:0;background:var(--acc);font-weight:900;padding:0 18px;cursor:pointer}
+</style>
+<style id="unified-enhance-css">
+*{font-variant-numeric:tabular-nums}
+header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index:900!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.ue-cartbtn{position:fixed;top:14px;right:14px;z-index:950;background:#111;color:#fff;border:0;border-radius:3px;padding:10px 16px;font:600 14px system-ui;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.ue-cartbtn b{background:#e8b64c;color:#111;border-radius:50%;padding:1px 7px;margin-left:6px;display:inline-block}
+.ue-cartbtn.bump b{animation:uebump .45s}@keyframes uebump{40%{transform:scale(1.5)}}
+.ue-add{display:inline-block;margin:10px 0 4px;background:#111;color:#fff;border:0;border-radius:3px;padding:10px 18px;font:600 14px system-ui;cursor:pointer}
+.ue-add:hover{opacity:.85}
+.ue-drawer{position:fixed;top:0;right:-340px;width:320px;max-width:88vw;height:100dvh;background:#fff;color:#111;z-index:960;box-shadow:-12px 0 40px rgba(0,0,0,.3);transition:right .35s;padding:22px;font-family:system-ui;overflow:auto}
+.ue-drawer.open{right:0}.ue-drawer h3{margin:0 0 14px}.ue-drawer li{margin:8px 0}.ue-drawer .ue-x{float:right;border:0;background:none;font-size:20px;cursor:pointer}
+.ue-fly{position:fixed;z-index:970;border-radius:12px;pointer-events:none;object-fit:cover;transition:all .85s cubic-bezier(.5,-0.1,.3,1)}
+.ue-burger{position:fixed;top:14px;right:14px;z-index:950;width:46px;height:46px;border-radius:50%;border:0;background:rgba(17,17,17,.85);color:#fff;font-size:20px;cursor:pointer}
+.ue-menu{position:fixed;inset:0;background:rgba(10,10,10,.96);z-index:940;display:none;flex-direction:column;align-items:center;justify-content:center;gap:22px}
+.ue-menu.open{display:flex}.ue-menu a{color:#fff;font:600 26px system-ui;text-decoration:none}
+.ue-float{position:fixed;right:16px;bottom:16px;z-index:945;display:flex;flex-direction:column;gap:10px}
+.ue-float a,.ue-float button{width:56px;height:56px;border-radius:50%;border:0;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.35);text-decoration:none;font-size:24px}
+.ue-wa{background:#25D366;color:#fff}.ue-chatb{background:#111;color:#fff}
+.ue-chatbox{position:fixed;right:16px;bottom:150px;width:300px;max-width:88vw;background:#fff;color:#111;border-radius:16px;z-index:946;box-shadow:0 16px 48px rgba(0,0,0,.35);font-family:system-ui;display:none;overflow:hidden}
+.ue-chatbox.open{display:block}.ue-chatbox .ue-msgs{padding:14px;max-height:240px;overflow:auto;font-size:14px}
+.ue-chatbox .ue-msgs p{background:#f1f1f1;border-radius:12px;padding:9px 12px;margin:8px 0}
+.ue-chatbox form{display:flex;border-top:1px solid #eee}.ue-chatbox input{flex:1;border:0;padding:12px;outline:0}.ue-chatbox form button{border:0;background:#111;color:#fff;padding:0 16px;cursor:pointer}
+@media(max-width:640px){.ue-cartbtn{top:auto;bottom:86px;right:16px}}
+</style>
+</head>
+<body class="arch-editorial" id="top">
+<header><a class="logo" href="#top"><span data-i18n="brand">PIXELKARIGOR</span><b>.</b></a>
+<nav class="links"><a href="#top" data-i18n="nav0">Home</a><a href="#collection" data-i18n="nav1">Collection</a><a href="#why" data-i18n="nav2">Why us</a><a href="#faq" data-i18n="nav3">FAQ</a><a href="#contact" data-i18n="nav4">Contact</a></nav>
+<div class="lang" role="group" aria-label="Language"><button data-lang="en" class="on">EN</button><button data-lang="bn">বাংলা</button></div>
+<button class="burger" aria-label="Menu" aria-expanded="false">☰</button></header>
+<div class="mobilemenu"><a href="#top" data-i18n="nav0">Home</a><a href="#collection" data-i18n="nav1">Collection</a><a href="#why" data-i18n="nav2">Why us</a><a href="#faq" data-i18n="nav3">FAQ</a><a href="#contact" data-i18n="nav4">Contact</a></div>
+<div class="hero"><div class="wrap"><p class="kicker" data-i18n="kicker">Web Studio · Premium</p>
+<h1 data-i18n="h1">We build websites<br>that feel alive.</h1><p class="sub" data-i18n="sub">Scroll — an empty desk becomes a laptop, a wireframe becomes your colourful site.</p>
+<div class="btnrow"><a class="btn" href="#contact" data-i18n="cta">Start a project</a><a class="btn ghost" href="#collection" data-i18n="cta2">See our work</a></div></div>
+<img class="heroimg" src="assets/hero.webp" alt="PIXELKARIGOR"></div>
+<div class="marquee" aria-hidden="true"><div class="mtrack"><span>E-COMMERCE ✦</span><span>3D SCROLL SITES ✦</span><span>BRAND + WEB ✦</span><span>SEO READY ✦</span><span>E-COMMERCE ✦</span><span>3D SCROLL SITES ✦</span><span>BRAND + WEB ✦</span><span>SEO READY ✦</span><span>E-COMMERCE ✦</span><span>3D SCROLL SITES ✦</span><span>BRAND + WEB ✦</span><span>SEO READY ✦</span><span>E-COMMERCE ✦</span><span>3D SCROLL SITES ✦</span><span>BRAND + WEB ✦</span><span>SEO READY ✦</span></div></div>
+<div class="scene" id="scene"><div class="sticky"><canvas></canvas><div class="scrollhint" data-i18n="scrollhint"></div><div class="chapter" data-i18n="ch0">An empty desk. An idea.</div><div class="chapter" data-i18n="ch1">The laptop takes shape</div><div class="chapter" data-i18n="ch2">Screen up — wireframe first</div><div class="chapter" data-i18n="ch3">Colour, type, life</div><div class="chapter" data-i18n="ch4">Your site, live and lovely</div><div class="draghint" data-i18n="draghint"></div></div></div><section class="block" id="why"><h2 data-i18n="featitle"></h2><div class="feats"><div class="feat"><h3 data-i18n="feat0t">Design + code</h3><p data-i18n="feat0d">One team, no hand-off gaps.</p></div><div class="feat"><h3 data-i18n="feat1t">Bangla + English</h3><p data-i18n="feat1d">Bilingual sites like this.</p></div><div class="feat"><h3 data-i18n="feat2t">Fast on mobile</h3><p data-i18n="feat2d">Built for 4G and budget phones.</p></div></div></section><section class="block" id="collection"><h2 data-i18n="showtitle"></h2><p class="lead" data-i18n="showsub"></p><div class="grid"><article class="card"><img src="assets/card1.webp" alt="Business Website"><div class="pad"><h3 data-i18n="card0t">Business Website</h3><p class="spec" data-i18n="card0s">5–8 pages · CMS · timeline 2 wks</p><p class="price">From ৳65,000</p></div></article><article class="card"><img src="assets/card2.webp" alt="E-commerce Store"><div class="pad"><h3 data-i18n="card1t">E-commerce Store</h3><p class="spec" data-i18n="card1s">Payments · courier · admin panel</p><p class="price">From ৳1,45,000</p></div></article><article class="card"><img src="assets/card3.webp" alt="3D Scroll Experience"><div class="pad"><h3 data-i18n="card2t">3D Scroll Experience</h3><p class="spec" data-i18n="card2s">Signature scene · like this page</p><p class="price">From ৳2,20,000</p></div></article><article class="card"><img src="assets/card4.webp" alt="Care Plan"><div class="pad"><h3 data-i18n="card3t">Care Plan</h3><p class="spec" data-i18n="card3s">Updates · backup · support</p><p class="price">৳6,500/mo</p></div></article></div></section><section class="block" id="contact"><h2 data-i18n="formtitle"></h2><form class="demo"><input required data-i18n-ph="name" placeholder="Your name"><input required type="tel" data-i18n-ph="phone" placeholder="Mobile number"><textarea rows="3" data-i18n-ph="msg" placeholder="Tell us what you need…"></textarea><button type="submit" data-i18n="send"></button><p class="formmsg" aria-live="polite"></p></form></section><section class="block" id="faq"><h2 data-i18n="faqtitle"></h2><details><summary data-i18n="faq0q">How long does a site take?</summary><p data-i18n="faq0a">timelines: 2–6 weeks by scope.</p></details><details><summary data-i18n="faq1q">Do you write content?</summary><p data-i18n="faq1a">copywriting add-on available.</p></details></section>
+<footer><p data-i18n="footer"></p></footer>
+<div class="chatwrap"><div class="chatbox" role="dialog" aria-label="Chat"><div class="chathead" data-i18n="chat"></div><div class="chatlog"></div><div class="chatrow"><input data-i18n-ph="chatph" placeholder="Type a message…"><button data-i18n="chatsend"></button></div></div>
+<a class="wabtn" href="https://wa.me/8801000000000" target="_blank" rel="noopener" title="Placeholder WhatsApp link — replace with the business number when live"><svg viewBox="0 0 24 24" width="30" height="30" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a>
+<button class="chatbtn" aria-label="AI chat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm-4.5 8.2l1.2-2.4 2.4 1.2-1.2 2.4-2.4-1.2zm9 0l-2.4 1.2-1.2-2.4 2.4-1.2 1.2 2.4zM8 15.5c1 1.2 2.4 1.9 4 1.9s3-.7 4-1.9l1.4 1.1C16.2 18.2 14.2 19.2 12 19.2s-4.2-1-5.4-2.6L8 15.5z"/></svg></button></div>
+<script src="three.min.js"></script><script>
+const I18N={"en": {"brand": "PIXELKARIGOR", "kicker": "Web Studio · Premium", "h1": "We build websites<br>that feel alive.", "sub": "Scroll — an empty desk becomes a laptop, a wireframe becomes your colourful site.", "cta": "Start a project", "cta2": "See our work", "formtitle": "Tell us about your project", "nav0": "Home", "nav1": "Collection", "nav2": "Why us", "nav3": "FAQ", "nav4": "Contact", "showtitle": "The collection", "showsub": "Quality products, honest prices and fast support — message us to order.", "featitle": "Why choose us", "faqtitle": "Questions, answered", "name": "Your name", "phone": "Mobile number", "msg": "Tell us what you need…", "send": "Send request", "footer": "Quality products, honest prices and fast support — message us to order.", "scrollhint": "Scroll to play · scroll back to rewind", "draghint": "Drag to look around", "chat": "Chat with us", "wa": "WhatsApp", "chatph": "Type a message…", "chatsend": "Send", "card0t": "Business Website", "card0s": "5–8 pages · CMS · timeline 2 wks", "card1t": "E-commerce Store", "card1s": "Payments · courier · admin panel", "card2t": "3D Scroll Experience", "card2s": "Signature scene · like this page", "card3t": "Care Plan", "card3s": "Updates · backup · support", "feat0t": "Design + code", "feat0d": "One team, no hand-off gaps.", "feat1t": "Bangla + English", "feat1d": "Bilingual sites like this.", "feat2t": "Fast on mobile", "feat2d": "Built for 4G and budget phones.", "faq0q": "How long does a site take?", "faq0a": "timelines: 2–6 weeks by scope.", "faq1q": "Do you write content?", "faq1a": "copywriting add-on available.", "ch0": "An empty desk. An idea.", "ch1": "The laptop takes shape", "ch2": "Screen up — wireframe first", "ch3": "Colour, type, life", "ch4": "Your site, live and lovely"}, "bn": {"brand": "পিক্সেলকারিগর", "kicker": "ওয়েব স্টুডিও · প্রিমিয়াম", "h1": "আমরা বানাই জীবন্ত<br>অনুভূতির ওয়েবসাইট।", "sub": "স্ক্রল করুন — খালি ডেস্ক থেকে ল্যাপটপ, ওয়্যারফ্রেম থেকে রঙিন সাইট।", "cta": "প্রজেক্ট শুরু করুন", "cta2": "আমাদের কাজ দেখুন", "formtitle": "আপনার প্রজেক্ট সম্পর্কে বলুন", "nav0": "হোম", "nav1": "কালেকশন", "nav2": "কেন আমরা", "nav3": "জিজ্ঞাসা", "nav4": "যোগাযোগ", "showtitle": "কালেকশন", "showsub": "মানসম্মত পণ্য, সঠিক দাম আর দ্রুত সেবা — অর্ডার করতে মেসেজ করুন।", "featitle": "কেন আমাদের বেছে নেবেন", "faqtitle": "প্রশ্নের উত্তর", "name": "আপনার নাম", "phone": "মোবাইল নম্বর", "msg": "আপনার প্রয়োজন লিখুন…", "send": "রিকোয়েস্ট পাঠান", "footer": "মানসম্মত পণ্য, সঠিক দাম আর দ্রুত সেবা — অর্ডার করতে মেসেজ করুন।", "scrollhint": "স্ক্রল করুন · উল্টো স্ক্রলে রিওয়াইন্ড", "draghint": "ড্র্যাগ করে চারদিকে দেখুন", "chat": "আমাদের সঙ্গে চ্যাট করুন", "wa": "WhatsApp-এ মেসেজ করুন।", "chatph": "বার্তা লিখুন…", "chatsend": "পাঠান", "card0t": "বিজনেস ওয়েবসাইট", "card0s": "৫–৮ পেজ · CMS · ২ সপ্তাহ", "card1t": "ই-কমার্স স্টোর", "card1s": "পেমেন্ট · কুরিয়ার · অ্যাডমিন", "card2t": "3D স্ক্রল এক্সপেরিয়েন্স", "card2s": "সিগনেচার সিন · এই পেজের মতো", "card3t": "কেয়ার প্ল্যান", "card3s": "আপডেট · ব্যাকআপ · সাপোর্ট", "feat0t": "ডিজাইন + কোড", "feat0d": "একই টিম, হ্যান্ড-অফের ফাঁক নেই।", "feat1t": "বাংলা + ইংরেজি", "feat1d": "এই র মতো দ্বিভাষিক সাইট।", "feat2t": "মোবাইলে দ্রুত", "feat2d": "4G ও বাজেট ফোনের জন্য তৈরি।", "faq0q": "সাইট বানাতে কতদিন?", "faq0a": "সময়: স্কোপ অনুযায়ী ২–৬ সপ্তাহ।", "faq1q": "কনটেন্ট লিখে দেন?", "faq1a": "কপিরাইটিং অ্যাড-অন আছে।", "ch0": "খালি ডেস্ক। একটি আইডিয়া।", "ch1": "ল্যাপটপ আকার নিচ্ছে", "ch2": "স্ক্রিন উঠল — আগে ওয়্যারফ্রেম", "ch3": "রঙ, টাইপ, প্রাণ", "ch4": "আপনার সাইট, লাইভ ও সুন্দর"}};
+let lang='en';
+function setLang(l){lang=l;document.documentElement.lang=l==='bn'?'bn':'en';
+ document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;if(I18N[l]&&I18N[l][k])el.innerHTML=I18N[l][k];});
+ document.querySelectorAll('[data-i18n-ph]').forEach(el=>{const k=el.dataset.i18nPh;if(I18N[l]&&I18N[l][k])el.placeholder=I18N[l][k];});
+ document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.lang===l));}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+const burger=document.querySelector('.burger'),mm=document.querySelector('.mobilemenu');
+burger.addEventListener('click',()=>{mm.classList.toggle('open');burger.setAttribute('aria-expanded',mm.classList.contains('open'));});
+mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mm.classList.remove('open')));
+const form=document.querySelector('form.demo');
+if(form)form.addEventListener('submit',e=>{e.preventDefault();document.querySelector('.formmsg').textContent=lang==='bn'?'ধন্যবাদ! আপনার বার্তা পেয়েছি, শীঘ্রই উত্তর দেবো।':'Thank you! We received your message and will reply soon.';form.reset();});
+function sceneProgress(sec){const r=sec.getBoundingClientRect();const total=sec.offsetHeight-innerHeight;return Math.min(1,Math.max(0,-r.top/total));}
+function chapters(sec,p){const ch=sec.querySelectorAll('.chapter');const idx=Math.min(ch.length-1,Math.floor(p*ch.length));ch.forEach((c,i)=>c.classList.toggle('on',i===idx));}
+
+const sec=document.querySelector('.scene'),cv=sec.querySelector('canvas');
+const renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true});
+renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+const scene=new THREE.Scene();const camera=new THREE.PerspectiveCamera(42,1,.1,100);
+let dragX=0,dragY=0,dragging=false,lx=0,ly=0;
+cv.addEventListener('pointerdown',e=>{dragging=true;lx=e.clientX;ly=e.clientY;cv.setPointerCapture(e.pointerId);});
+cv.addEventListener('pointermove',e=>{if(!dragging)return;dragX+=(e.clientX-lx)*.005;dragY=Math.max(-.35,Math.min(.45,dragY+(e.clientY-ly)*.003));lx=e.clientX;ly=e.clientY;});
+cv.addEventListener('pointerup',()=>dragging=false);
+const clamp01=x=>Math.min(1,Math.max(0,x));
+const seg=(p,a,b)=>{const t=clamp01((p-a)/(b-a));return t*t*(3-2*t);};
+const lerp=(a,b,t)=>a+(b-a)*t;
+function grow(obj,t,baseY){const s=Math.max(.0001,t);obj.scale.set(s,s,s);obj.visible=t>0.01;if(baseY!==undefined)obj.position.y=baseY;}
+function mat(c,r=.55,m=.15){return new THREE.MeshStandardMaterial({color:c,roughness:r,metalness:m});}
+function box(w,h,d,c,x=0,y=0,z=0,r,m){const o=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat(c,r,m));o.position.set(x,y,z);o.castShadow=true;o.receiveShadow=true;return o;}
+function cyl(rt,rb,h,c,x=0,y=0,z=0,segN=28){const o=new THREE.Mesh(new THREE.CylinderGeometry(rt,rb,h,segN),mat(c,.4,.35));o.position.set(x,y,z);o.castShadow=true;o.receiveShadow=true;return o;}
+function resize(){const w=cv.clientWidth||innerWidth,h=cv.clientHeight||innerHeight;renderer.setSize(w,h,false);renderer.setPixelRatio(Math.min(devicePixelRatio,2));camera.aspect=w/h;camera.updateProjectionMatrix();}
+addEventListener('resize',resize);
+
+scene.background=new THREE.Color(0x150a28);scene.fog=new THREE.Fog(0x150a28,16,34);
+scene.add(new THREE.HemisphereLight(0xe9ddff,0x1b1030,.8));
+const key=new THREE.DirectionalLight(0xffffff,1.35);key.position.set(5,9,7);key.castShadow=true;key.shadow.mapSize.set(2048,2048);scene.add(key);
+const glow=new THREE.PointLight(0xa855f7,1.5,16);glow.position.set(-5,3,3);scene.add(glow);
+const desk=box(9,.28,5.6,0x2a1a44,0,-.14,0,.8,.05);scene.add(desk);
+const laptop=new THREE.Group();laptop.position.y=.02;scene.add(laptop);
+const base=box(4.4,.18,3,0xc9ccd6,0,.09,0,.35,.65);laptop.add(base);
+const keys=new THREE.Group();
+for(let r=0;r<4;r++)for(let c=0;c<11;c++)keys.add(box(.3,.045,.3,(r+c)%7?0x23232e:0xa855f7,-1.75+c*.35,.2,-.95+r*.36,.6,.1));
+laptop.add(keys);
+const pad=box(1.5,.03,.95,0xaab0bd,0,.195,.85,.4,.4);laptop.add(pad);
+const hinge=new THREE.Group();hinge.position.set(0,.16,-1.48);laptop.add(hinge);
+const lid=box(4.4,3,.14,0x23232e,0,1.5,0,.35,.6);hinge.add(lid);
+// screen canvas texture
+const sc=document.createElement('canvas');sc.width=880;sc.height=560;const g=sc.getContext('2d');
+const tex=new THREE.CanvasTexture(sc);
+const screen=new THREE.Mesh(new THREE.PlaneGeometry(4.05,2.65),new THREE.MeshBasicMaterial({map:tex}));
+screen.position.set(0,1.5,.085);hinge.add(screen);
+function drawScreen(p){
+ const wire=seg(p,.52,.68),colour=seg(p,.68,.92);
+ g.fillStyle=colour>.5?'#ffffff':'#17122b';g.fillRect(0,0,880,560);
+ const line=(x,y,w,h,c)=>{g.fillStyle=c;g.fillRect(x,y,w,h);};
+ if(colour<.5){g.strokeStyle='#8b7fd4';g.lineWidth=4;
+  g.strokeRect(36,30,808,64);g.strokeRect(36,122,500,90);g.strokeRect(36,238,300,44);g.strokeRect(36,306,200,58);g.strokeRect(580,122,264,242);g.strokeRect(36,410,240,110);g.strokeRect(320,410,240,110);g.strokeRect(604,410,240,110);
+  g.fillStyle='#8b7fd4';g.font='700 30px Arial';g.fillText('WIREFRAME',52,72);
+ }else{
+  const grad=g.createLinearGradient(0,0,880,560);grad.addColorStop(0,'#7c3aed');grad.addColorStop(1,'#06b6d4');
+  g.fillStyle=grad;g.fillRect(0,0,880,560);
+  line(36,30,150,34,'#ffffff');line(640,34,90,26,'rgba(255,255,255,.75)');line(748,34,96,26,'#facc15');
+  g.fillStyle='#fff';g.font='900 64px Arial';g.fillText('Your Brand',36,190);g.fillText('Online, beautifully.',36,262);
+  g.font='400 30px Arial';g.fillText('বাংলা + English · mobile first',38,322);
+  g.fillStyle='#facc15';g.beginPath();g.roundRect(36,356,230,62,31);g.fill();
+  g.fillStyle='#111';g.font='900 30px Arial';g.fillText('Shop now',82,397);
+  ['#ffffff','#fde68a','#a5f3fc'].forEach((c,i)=>{g.fillStyle=c;g.beginPath();g.roundRect(36+i*284,452,240,76,16);g.fill();});
+ }
+ tex.needsUpdate=true;
+}
+// floating UI cards
+const cards=[];
+[[0x22d3ee,-3.3,2.2,-.4],[0xfacc15,3.35,2.7,-.2],[0xa855f7,3.1,1.1,.8]].forEach(([c,x,y,z])=>{
+ const card=box(1.25,.8,.07,c,x,y,z,.45,.1);card.rotation.y=x<0?.35:-.35;scene.add(card);cards.push({card,y});});
+const mug=cyl(.3,.26,.55,0xfacc15,-3.15,.28,1.25);scene.add(mug);
+function frame(p,t){
+ desk.scale.y=Math.max(.0001,seg(p,.02,.14));desk.visible=p>.01;
+ const bs=seg(p,.10,.30);base.scale.set(Math.max(.0001,bs),1,Math.max(.0001,bs));base.visible=bs>.01;
+ const ks=seg(p,.28,.44);keys.visible=ks>.01;keys.children.forEach((k,i)=>{const s=seg(ks,i/44,i/44+.25);k.scale.setScalar(Math.max(.0001,s));});
+ pad.visible=ks>.4;grow(mug,seg(p,.34,.46));
+ const hs=seg(p,.40,.52);hinge.visible=hs>.01;
+ hinge.rotation.x=lerp(1.45,-.12,seg(p,.44,.66)); // lid opens from flat
+ drawScreen(p);screen.visible=p>.5;
+ cards.forEach(({card,y},i)=>{const s=seg(p,.72+i*.07,.86+i*.07);card.scale.setScalar(Math.max(.0001,s));card.visible=s>.01;card.position.y=y+Math.sin(t*1.4+i*2)*.09;});
+ const ang=lerp(-.5,.38,p)+dragX,dist0=lerp(11,8.6,p);const dist=camera.aspect<1?dist0*1.95:dist0;
+ camera.position.set(Math.sin(ang)*dist,3.9+dragY*4,Math.cos(ang)*dist);camera.lookAt(0,1.25,0);
+}
+
+resize();const t0=performance.now();addEventListener('scroll',()=>chapters(sec,sceneProgress(sec)),{passive:true});
+function loop(now){const p=sceneProgress(sec);chapters(sec,p);frame(p,isFinite(now)?Math.max(0,(now-t0)/1000):0);renderer.render(scene,camera);requestAnimationFrame(loop);}
+requestAnimationFrame(loop);
+
+const cb=document.querySelector('.chatbox'),cl=document.querySelector('.chatlog');
+document.querySelector('.chatbtn').addEventListener('click',()=>cb.classList.toggle('open'));
+function addMsg(t,me){const d=document.createElement('div');d.className='msg'+(me?' me':'');d.textContent=t;cl.appendChild(d);cl.scrollTop=cl.scrollHeight;}
+addMsg('Hi Sir/Madam, How can I help you?');addMsg('আপনাকে কিভাবে সাহায্য করতে পারি?');
+function sendChat(){const inp=document.querySelector('.chatrow input');const t=inp.value.trim();if(!t)return;addMsg(t,true);inp.value='';
+ setTimeout(()=>addMsg('এই সাইটটি বর্তমানে লাইভ নেই। লাইভ হলে এই চ্যাটবটে কথা বলতে পারবেন।'),350);}
+document.querySelector('.chatrow button').addEventListener('click',sendChat);
+document.querySelector('.chatrow input').addEventListener('keydown',e=>{if(e.key==='Enter')sendChat();});
+setLang('en');</script>
+<script id="unified-enhance-js">
+(function(){
+var COMMERCE=false, PREMIUM=true;
+// sticky header
+var hdr=[].slice.call(document.querySelectorAll('header')).filter(function(x){return !x.querySelector('h1')&&x.querySelector('a')})[0]||document.querySelector('nav');
+if(hdr)hdr.classList.add('ue-sticky');
+// hamburger if missing
+if(!document.querySelector('.burger,.hamburger,.menu-btn,.nav-toggle,[aria-label="Menu"],[aria-label="menu"]')){
+  var links=[].slice.call(document.querySelectorAll('nav a,header a')).filter(function(a){return a.textContent.trim()&&a.getAttribute('href')&&a.getAttribute('href').charAt(0)=='#';});
+  var b=document.createElement('button');b.className='ue-burger';b.setAttribute('aria-label','Menu');b.textContent='\u2630';document.body.appendChild(b);
+  var m=document.createElement('div');m.className='ue-menu';
+  (links.length?links:[{textContent:'Home',getAttribute:function(){return '#';}}]).slice(0,8).forEach(function(a){var x=document.createElement('a');x.href=a.getAttribute('href');x.textContent=a.textContent.trim();x.onclick=function(){m.classList.remove('open')};m.appendChild(x);});
+  document.body.appendChild(m);b.onclick=function(){m.classList.toggle('open')};
+}
+// cart only for commerce categories
+if(COMMERCE && !document.querySelector('.ue-cartbtn')){
+  var items=[],total=0;
+  var btn=document.createElement('button');btn.className='ue-cartbtn';btn.innerHTML='Cart \uD83E\uDDFA<b>0</b>';document.body.appendChild(btn);
+  var dr=document.createElement('div');dr.className='ue-drawer';
+  dr.innerHTML='<button class="ue-x" aria-label="Close">\u2715</button><h3>Your Cart \u00B7 \u0995\u09BE\u09B0\u09CD\u099F</h3><ul></ul><p class="ue-total"><b>Total: \u09F30</b></p><p style="color:#888;font-size:13px">Checkout is not live yet.</p>';
+  document.body.appendChild(dr);
+  btn.onclick=function(){dr.classList.toggle('open')};
+  dr.querySelector('.ue-x').onclick=function(){dr.classList.remove('open')};
+  function priceOf(el){var t=el.textContent.replace(/,/g,'');var m=t.match(/(?:\u09F3|Tk\.?|BDT)\s?([0-9]{2,})/)||t.match(/\$\s?([0-9]{2,})/);return m?parseInt(m[1],10):0;}
+  function nameOf(el){var h=el.querySelector('h1,h2,h3,h4,strong');return h?h.textContent.trim().slice(0,60):'Product';}
+  var cards=[].slice.call(document.querySelectorAll('.card,.product-card,.product,.item,.dish,.menu-item')).filter(function(c){return c.querySelector('img');});
+  cards.slice(0,24).forEach(function(card){
+    if(card.querySelector('.ue-add')||/add to cart/i.test(card.textContent))return;
+    var add=document.createElement('button');add.className='ue-add';add.type='button';add.textContent='Add to Cart';
+    add.onclick=function(ev){ev.preventDefault();ev.stopPropagation();
+      var img=card.querySelector('img'),price=priceOf(card),name=nameOf(card);
+      items.push(name);total+=price;
+      var badge=btn.querySelector('b');badge.textContent=items.length;btn.classList.remove('bump');void btn.offsetWidth;btn.classList.add('bump');
+      dr.querySelector('ul').innerHTML=items.map(function(i){return '<li>'+i+'</li>';}).join('');
+      dr.querySelector('.ue-total').innerHTML='<b>Total: \u09F3'+total.toLocaleString()+'</b>';
+      if(img){var r=img.getBoundingClientRect(),c=btn.getBoundingClientRect();
+        var fly=img.cloneNode();fly.className='ue-fly';
+        fly.style.left=r.left+'px';fly.style.top=r.top+'px';fly.style.width=r.width+'px';fly.style.height=r.height+'px';
+        document.body.appendChild(fly);
+        requestAnimationFrame(function(){fly.style.left=(c.left+c.width/2-18)+'px';fly.style.top=(c.top+c.height/2-18)+'px';fly.style.width='36px';fly.style.height='36px';fly.style.opacity='.25';fly.style.borderRadius='50%';});
+        setTimeout(function(){fly.remove();},900);}
+    };
+    card.appendChild(add);
+  });
+}
+// chatbot + WhatsApp on premium where missing
+if(PREMIUM && !document.querySelector('a[href*="wa.me"]')){
+  var fl=document.createElement('div');fl.className='ue-float';
+  fl.innerHTML='<button class="ue-chatb" aria-label="Chat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm-4.5 8.2l1.2-2.4 2.4 1.2-1.2 2.4-2.4-1.2zm9 0l-2.4 1.2-1.2-2.4 2.4-1.2 1.2 2.4zM8 15.5c1 1.2 2.4 1.9 4 1.9s3-.7 4-1.9l1.4 1.1C16.2 18.2 14.2 19.2 12 19.2s-4.2-1-5.4-2.6L8 15.5z"/></svg></button><a class="ue-wa" href="https://wa.me/8801000000000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="30" height="30" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a>';
+  document.body.appendChild(fl);
+  var box=document.createElement('div');box.className='ue-chatbox';
+  box.innerHTML='<div class="ue-msgs"><p>Hi Sir/Madam, How can I help you?</p><p>\u0986\u09AA\u09A8\u09BE\u0995\u09C7 \u0995\u09BF\u09AD\u09BE\u09AC\u09C7 \u09B8\u09BE\u09B9\u09BE\u09AF\u09CD\u09AF \u0995\u09B0\u09A4\u09C7 \u09AA\u09BE\u09B0\u09BF?</p></div><form><input placeholder="Message..." aria-label="Message"><button type="submit">Send</button></form>';
+  document.body.appendChild(box);
+  fl.querySelector('.ue-chatb').onclick=function(){box.classList.toggle('open')};
+  box.querySelector('form').onsubmit=function(ev){ev.preventDefault();var inp=box.querySelector('input');if(!inp.value.trim())return;
+    var msgs=box.querySelector('.ue-msgs');msgs.innerHTML+='<p style="background:#dcf8c6">'+inp.value.replace(/</g,'&lt;')+'</p>';inp.value='';
+    setTimeout(function(){msgs.innerHTML+='<p>\u098F\u0987 \u09B8\u09BE\u0987\u099F\u099F\u09BF \u09AC\u09B0\u09CD\u09A4\u09AE\u09BE\u09A8\u09C7 \u09B2\u09BE\u0987\u09AD \u09A8\u09C7\u0987\u0964 \u09B2\u09BE\u0987\u09AD \u09B9\u09B2\u09C7 \u098F\u0987 \u099A\u09CD\u09AF\u09BE\u099F\u09AC\u099F\u09C7 \u0995\u09A5\u09BE \u09AC\u09B2\u09A4\u09C7 \u09AA\u09BE\u09B0\u09AC\u09C7\u09A8\u0964</p>';msgs.scrollTop=msgs.scrollHeight;},500);};
+}
+})();
+</script>
+
+<style id="fix-pass-css">
+/* cart + burger: reserved header slots, never overlay */
+.ue-cartbtn,.ue-burger{position:static!important;flex:0 0 auto;margin-left:10px}
+.ue-cartbtn{white-space:nowrap}
+.ue-headslot{margin-left:auto;display:flex;align-items:center;gap:8px;flex:0 0 auto}
+.ue-langbtn{flex:0 0 auto;margin-left:10px;background:transparent;color:inherit;border:1.5px solid currentColor;border-radius:999px;padding:7px 14px;font:600 13px system-ui;cursor:pointer;white-space:nowrap}
+/* equal-height cards, aligned add-to-cart baseline */
+.ue-cardflex{display:flex!important;flex-direction:column!important;height:100%!important}
+.ue-cardflex .ue-add,.ue-cardflex button[class*=add],.ue-cardflex a[class*=add]{margin-top:auto!important;align-self:flex-start}
+.ue-gridstretch{align-items:stretch!important}
+.ue-add{min-height:44px}
+/* injected product section */
+.ue-products{padding:72px 6vw;font-family:system-ui}
+.ue-products h2{font-size:clamp(28px,4vw,44px);margin:0 0 8px}
+.ue-products .ue-sub{opacity:.75;margin:0 0 32px}
+.ue-pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;align-items:stretch}
+.ue-pcard{border:1px solid rgba(128,128,128,.3);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;height:100%}
+.ue-pcard img{width:100%;height:200px;object-fit:cover;display:block}
+.ue-pcard .ue-pbody{padding:18px;display:flex;flex-direction:column;flex:1}
+.ue-pcard h3{margin:0 0 6px;font-size:19px}
+.ue-pcard p{margin:0 0 12px;opacity:.8;font-size:14px}
+.ue-pcard .ue-price{font-weight:700;font-size:18px;margin-top:auto}
+@media(max-width:640px){.ue-cartbtn{padding:8px 12px;font-size:13px}.ue-products{padding:48px 5vw}}
+</style>
+
+<script id="fix-pass-js">
+(function(){
+function headerEl(){return document.querySelector('header')||document.querySelector('nav');}
+function slot(){
+  var h=headerEl(); if(!h) return null;
+  
+  var s=h.querySelector('.ue-headslot');
+  if(!s){s=document.createElement('span');s.className='ue-headslot';h.appendChild(s);}
+  return s;
+}
+function place(){
+  var s=slot(); if(!s) return;
+  ['.ue-langbtn','.ue-cartbtn','.ue-burger'].forEach(function(sel){
+    var el=document.querySelector(sel);
+    if(el && el.parentNode!==s) s.appendChild(el);
+  });
+}
+/* card alignment */
+function alignCards(){
+  document.querySelectorAll('.ue-add').forEach(function(btn){
+    var card=btn.closest('[class*=card]')||btn.parentElement;
+    if(card){card.classList.add('ue-cardflex');
+      if(card.parentElement) card.parentElement.classList.add('ue-gridstretch');}
+  });
+}
+function bnCheck(){
+  var bn = document.documentElement.lang==='bn' ||
+    document.body.classList.contains('bn') ||
+    /[\u0980-\u09FF]/.test((document.querySelector('h1')||{}).textContent||'') && (function(){try{return localStorage.getItem('ue-lang')}catch(e){return null}})()==='bn';
+  document.body.classList.toggle('ue-bn', !!bn);
+}
+new MutationObserver(function(){place();alignCards();bnCheck();})
+  .observe(document.documentElement,{attributes:true,attributeFilter:['lang','class'],childList:true,subtree:false});
+document.addEventListener('click',function(){setTimeout(function(){place();alignCards();bnCheck();},60);});
+place();alignCards();bnCheck();
+setTimeout(function(){place();alignCards();bnCheck();},400);
+})();
+</script>
+
+<style id="v4-fix-css">
+/* numbers one baseline */
+*{font-variant-numeric:tabular-nums lining-nums}
+/* uniform float stack: WhatsApp bottom, AI chat above, same size/level, official WA green */
+body a.ue-wa,body a.wa-float,body a.wa-btn,body a.wa,body a.wabtn,body a.fab.wa,body a#wa{position:fixed!important;right:20px!important;bottom:20px!important;left:auto!important;top:auto!important;z-index:990!important;width:58px!important;height:58px!important;min-width:58px!important;min-height:58px!important;padding:0!important;box-sizing:border-box!important;border-radius:50%!important;background:#25D366!important;color:#fff!important;display:flex!important;align-items:center!important;justify-content:center!important;box-shadow:0 12px 30px rgba(0,0,0,.3)!important;text-decoration:none!important}
+body a.ue-wa svg,body a.wa-float svg,body a.wa-btn svg,body a.wa svg,body a.wabtn svg,body a.fab.wa svg,body a#wa svg{width:30px!important;height:30px!important;fill:#fff!important;display:block!important;flex:0 0 auto!important;margin:0!important}
+body button.ue-chatb,body button.chat-fab,body button.chat-btn,body button.chatbtn,body button.fab.chat,body button#chatBtn{position:fixed!important;right:20px!important;bottom:90px!important;left:auto!important;top:auto!important;z-index:990!important;width:58px!important;height:58px!important;min-width:58px!important;min-height:58px!important;padding:0!important;box-sizing:border-box!important;border-radius:50%!important;color:#fff!important;display:flex!important;align-items:center!important;justify-content:center!important;box-shadow:0 12px 30px rgba(80,60,220,.45)!important;border:0!important;cursor:pointer}
+body button.ue-chatb,body button.chat-fab,body button.chat-btn{background:linear-gradient(135deg,#7c4dff,#00b0ff)!important}
+body button.ue-chatb svg,body button.chat-fab svg,body button.chat-btn svg,body button.chatbtn svg,body button.fab.chat svg,body button#chatBtn svg{width:29px!important;height:29px!important;fill:#fff!important;display:block!important;flex:0 0 auto!important;margin:0!important}
+.ue-float{position:fixed!important;right:20px!important;bottom:20px!important;display:flex!important;flex-direction:column-reverse!important;gap:12px!important;z-index:990!important}
+.ue-float a,.ue-float button{position:static!important;width:58px!important;height:58px!important}
+.ue-chatbox,.chat-box,.chat{right:20px!important;bottom:160px!important;z-index:991!important;border-radius:20px!important}
+.ue-chatbox .ue-msgs p,.chat-log .msg{border-radius:18px!important}
+/* footer additions inherit site colours (contrast follows the site itself) */
+.v4-foot{padding:30px 6vw 8px;text-align:center;font-family:system-ui,sans-serif;color:inherit}
+.v4-foot .v4-social{display:flex;gap:14px;justify-content:center;margin-bottom:18px}
+.v4-foot .v4-social a{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:1.5px solid currentColor;color:inherit;text-decoration:none}
+.v4-foot .v4-social svg{width:20px;height:20px;fill:currentColor}
+.v4-foot .v4-fmenu{position:static!important;inset:auto!important;top:auto!important;left:auto!important;right:auto!important;bottom:auto!important;z-index:auto!important;transform:none!important;background:none;padding:0;display:flex;gap:24px;justify-content:center;flex-wrap:wrap;margin-bottom:14px;font-weight:600}
+.v4-foot .v4-fmenu a{color:inherit;opacity:.88;text-decoration:none}
+.v4-copy{text-align:center;font-size:13.5px;opacity:.78;padding:10px 6vw 96px;font-family:system-ui,sans-serif;color:inherit;line-height:1.6}
+img{max-width:100%}
+@media(max-width:760px){
+ .v4-copy{padding-bottom:170px}
+}
+</style>
+
+<script id="v4-fix-js">
+(function(){
+var NAME=(document.title||'').split(/[—\-|]/)[0].trim()||'Our Site';
+var WA='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>';
+var MSG='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm-4.5 8.2l1.2-2.4 2.4 1.2-1.2 2.4-2.4-1.2zm9 0l-2.4 1.2-1.2-2.4 2.4-1.2 1.2 2.4zM8 15.5c1 1.2 2.4 1.9 4 1.9s3-.7 4-1.9l1.4 1.1C16.2 18.2 14.2 19.2 12 19.2s-4.2-1-5.4-2.6L8 15.5z"/></svg>';
+function bn(){return document.documentElement.lang==='bn'||document.body.classList.contains('ue-bn');}
+function greet(){return bn()?(NAME+'-এ আপনাকে স্বাগতম। আপনাকে কিভাবে সাহায্য করতে পারি?'):('Welcome to '+NAME+'. Hello Sir/Madam, how can I help you?');}
+function notlive(){return bn()?'এই সাইটটি বর্তমানে লাইভ নেই। লাইভ হলে এই চ্যাটবটে কথা বলতে পারবেন।':'This site is not live yet. You will be able to chat here once it goes live.';}
+function polish(){
+ document.querySelectorAll('a.ue-wa,a.wa-float,a.wa-btn,a.wa,a.wabtn,a.fab.wa,a#wa').forEach(function(a){a.removeAttribute('data-i18n');if(!a.dataset.v4){a.innerHTML=WA;a.dataset.v4='1';}});
+ document.querySelectorAll('button.ue-chatb,button.chat-fab,button.chat-btn,button.chatbtn,button.fab.chat,button#chatBtn').forEach(function(b){b.removeAttribute('data-i18n');if(!b.dataset.v4){b.innerHTML=MSG;b.dataset.v4='1';b.setAttribute('aria-label','AI chat');}});
+ document.querySelectorAll('.ue-msgs p,.chat-log .msg,.msgs p,.chat-msgs p').forEach(function(el){
+  var t=(el.textContent||'').trim();
+  if(t.length<220&&/How can I help|কিভাবে সাহায্য|স্বাগতম|Welcome to/.test(t)){var g=greet();if(t!==g)el.textContent=g;}
+  else if(t.length<220&&/লাইভ নেই|not live yet/.test(t)){var n=notlive();if(t!==n)el.textContent=n;}
+ });
+ document.querySelectorAll('div,span,b,small').forEach(function(el){
+  if(el.children.length)return;var t=(el.textContent||'').trim();
+  if(/^\d{1,3}\s*%$/.test(t))el.style.display='none';
+  if(/°\s*[NSEW]\b/.test(t)&&t.length<40)el.style.display='none';
+ });
+}
+/* mobile header order: logo left, language small left of hamburger (right) */
+try{
+ if(window.matchMedia('(max-width:760px)').matches){
+  var hd=document.querySelector('header');
+  if(hd){
+   var lang=hd.querySelector('.lang,.ue-langbtn,[class*=lang]');
+   var burger=hd.querySelector('.burger,#burger,.hamburger,[class*=burger]');
+   if(lang)hd.appendChild(lang);
+   if(burger)hd.appendChild(burger);
+  }
+ }
+}catch(e){}
+/* footer: social icons + menu links + centred copyright */
+try{
+ if(!document.querySelector('.v4-foot')){
+  var fb=document.querySelector('a[href*="facebook.com"]');
+  var fbHref=fb?fb.href:'https://www.facebook.com/';
+  var ic={
+   facebook:'<svg viewBox="0 0 24 24"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg>',
+   instagram:'<svg viewBox="0 0 24 24"><path d="M12 8.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8zm0-2.1a5.3 5.3 0 1 1 0 10.6 5.3 5.3 0 0 1 0-10.6zm6.9-.3a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0zM12 4.2c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.3 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.6-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.3-3.9-3.9C4.2 14.8 4.2 14.5 4.2 12s0-2.8.1-3.8c.1-2.6 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1M12 2.5c-2.6 0-2.9 0-3.9.1-3.4.2-5.2 2-5.4 5.4C2.6 9.1 2.6 9.4 2.6 12s0 2.9.1 3.9c.2 3.4 2 5.2 5.4 5.4 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c3.4-.2 5.2-2 5.4-5.4.1-1 .1-1.3.1-3.9s0-2.9-.1-3.9c-.2-3.4-2-5.2-5.4-5.4-1-.1-1.3-.1-3.9-.1z"/></svg>',
+   linkedin:'<svg viewBox="0 0 24 24"><path d="M6.9 8.6H4V20h2.9V8.6zM5.4 7.3a1.7 1.7 0 1 0 0-3.4 1.7 1.7 0 0 0 0 3.4zM20 13.4c0-3-1.6-4.9-4.2-4.9-1.5 0-2.4.7-3 1.4V8.6H9.9V20h2.9v-5.9c0-1.3.6-2.1 1.8-2.1 1.1 0 1.7.7 1.7 2.1V20H20v-6.6z"/></svg>'};
+  var links=[],seen={};
+  document.querySelectorAll('header nav a,header .links a,header .menu a').forEach(function(a){
+   var t=(a.textContent||'').trim();
+   if(t&&t.length<28&&!seen[t]&&a.getAttribute('href')){seen[t]=1;links.push('<a href="'+a.getAttribute('href')+'">'+t+'</a>');}});
+  var foot=document.createElement('div');foot.className='v4-foot';
+  foot.innerHTML='<div class="v4-social"><a href="'+fbHref+'" target="_blank" rel="noopener" aria-label="Facebook">'+ic.facebook+'</a><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">'+ic.instagram+'</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">'+ic.linkedin+'</a></div>'
+   +(links.length?'<nav class="v4-fmenu">'+links.slice(0,8).join('')+'</nav>':'');
+  var copy=document.createElement('div');copy.className='v4-copy';
+  copy.textContent='© '+new Date().getFullYear()+' '+NAME+'. All rights reserved.';
+  var f=document.querySelector('footer');
+  if(f){f.appendChild(foot);f.appendChild(copy);}else{document.body.appendChild(foot);document.body.appendChild(copy);}
+ }
+}catch(e){}
+polish();setInterval(polish,900);
+document.addEventListener('click',function(){setTimeout(polish,120);});
+})();
+</script>
+
+
+<!-- ue-headv5: header balance — logo left, nav centre, language + CTA right (desktop); language + hamburger right (mobile) -->
+
+
+
+
+<style id="ue-cart-style">.ue-cartbtn{border:1.5px solid var(--accent,var(--volt,var(--gold,currentColor)))!important;color:inherit!important;background:transparent!important;border-radius:999px!important;padding:8px 16px!important;font:700 13px system-ui;cursor:pointer}.ue-cartbtn:hover{background:var(--accent,var(--volt,var(--gold,currentColor)))!important;color:#111!important}</style><style>/* form-center-v6 */
+body form.demo{width:100%;max-width:620px;margin-inline:auto;box-sizing:border-box}
+body form.demo input:not([type="radio"]):not([type="checkbox"]):not([type="hidden"]),body form.demo select,body form.demo textarea{width:100%;max-width:100%;box-sizing:border-box}
+@media (max-width:640px){body form.demo{width:100%;max-width:100%}}
+</style>
+
+<!-- ue-legal: Privacy Policy / Terms & Conditions footer links + modal -->
+<style id="ue-legal-style">
+.ue-legal-links{position:static!important;inset:auto!important;top:auto!important;left:auto!important;right:auto!important;bottom:auto!important;z-index:auto!important;transform:none!important;background:none;flex:0 0 100%;width:100%;box-sizing:border-box;display:flex;gap:10px 26px;justify-content:center;flex-wrap:wrap;text-align:center;padding:14px 6vw 4px;font-family:system-ui,sans-serif;font-size:13.5px;line-height:1.6;color:inherit}
+.ue-legal-links a{color:inherit;opacity:.85;text-decoration:underline;text-underline-offset:3px}
+.ue-legal-links a:hover,.ue-legal-links a:focus-visible{opacity:1}
+.v4-copy,footer .copy{text-align:center}
+.ue-legal-overlay{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(10,10,14,.62);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.ue-legal-overlay[hidden]{display:none}
+.ue-legal-card{background:#fff;color:#1b1b1f;max-width:640px;width:100%;max-height:85vh;overflow:auto;border-radius:18px;padding:28px 28px 22px;box-shadow:0 24px 60px rgba(0,0,0,.35);font-family:system-ui,sans-serif;position:relative;text-align:left}
+.ue-legal-card h2{font-size:22px;line-height:1.3;margin:0 40px 14px 0;font-weight:700}
+.ue-legal-card p{font-size:15px;line-height:1.75;margin:0 0 12px;color:#33333a}
+.ue-legal-close{position:absolute;top:14px;right:14px;width:38px;height:38px;border:0;border-radius:50%;background:#f0f0f3;color:#1b1b1f;font-size:18px;line-height:1;cursor:pointer}
+.ue-legal-close:hover{background:#e3e3e9}
+@media(max-width:560px){.ue-legal-card{padding:22px 18px 16px;border-radius:14px}}
+</style>
+<script id="ue-legal-js">
+(function(){
+"use strict";
+if(document.querySelector('.ue-legal-links'))return;
+var DATA={"en": {"privacy": ["Privacy Policy", ["When you send an enquiry or booking request, we collect the details you give us — your name, mobile number and your message or booking preferences — only to respond to you and arrange the service you asked for.", "We do not sell your personal information, and we share it only where needed to provide the service (for example, with a partner involved in your booking). This site may store your language choice in your browser.", "You may ask us at any time, through the contact details on this site, to correct or delete the information you shared with us."]], "terms": ["Terms & Conditions", ["Services, schedules and prices shown on this site are indicative and may change without notice. A booking or service is confirmed only after we contact you and confirm the details, price and time.", "If you need to change or cancel a confirmed booking, please let us know as early as possible; any cancellation terms confirmed at booking will apply.", "We aim to provide every service as described, but timing and availability can be affected by circumstances beyond our control. By sending a request, you agree to provide correct contact information."]]}, "bn": {"privacy": ["গোপনীয়তা নীতি", ["জিজ্ঞাসা বা বুকিং অনুরোধ পাঠালে আপনি যে তথ্য দেন — নাম, মোবাইল নম্বর এবং আপনার বার্তা বা বুকিংয়ের পছন্দ — তা শুধু উত্তর দেওয়া ও আপনার চাওয়া সেবাটি আয়োজনের জন্যই ব্যবহার করা হয়।", "আপনার ব্যক্তিগত তথ্য আমরা বিক্রি করি না; সেবা দিতে প্রয়োজন হলেই কেবল তা ভাগ করা হয় (যেমন, আপনার বুকিংয়ের সঙ্গে যুক্ত কোনো পার্টনার)। এই সাইট আপনার ভাষার পছন্দ ব্রাউজারে সংরক্ষণ করতে পারে।", "এই সাইটের যোগাযোগের মাধ্যমে যেকোনো সময় আপনার দেওয়া তথ্য সংশোধন বা মুছে ফেলতে বলতে পারেন।"]], "terms": ["শর্তাবলি", ["এই সাইটে দেখানো সেবা, সময়সূচি ও দাম নির্দেশক মাত্র এবং নোটিশ ছাড়াই পরিবর্তিত হতে পারে। বিবরণ, দাম ও সময় নিশ্চিত করে আমরা যোগাযোগ করার পরই বুকিং বা সেবা চূড়ান্ত হয়।", "নিশ্চিত বুকিং বদলাতে বা বাতিল করতে হলে যত তাড়াতাড়ি সম্ভব জানান; বুকিংয়ের সময় নিশ্চিত করা বাতিলের শর্তই প্রযোজ্য হবে।", "প্রতিটি সেবা বর্ণনা অনুযায়ী দেওয়ার চেষ্টা করি, তবে আমাদের নিয়ন্ত্রণের বাইরের পরিস্থিতিতে সময় ও প্রাপ্যতা বদলাতে পারে। অনুরোধ পাঠিয়ে আপনি সঠিক যোগাযোগের তথ্য দিতে সম্মত হচ্ছেন।"]]}};
+var LABELS={en:{privacy:'Privacy Policy',terms:'Terms & Conditions',close:'Close'},
+            bn:{privacy:'গোপনীয়তা নীতি',terms:'শর্তাবলি',close:'বন্ধ করুন'}};
+function isBN(){
+  if(document.documentElement.lang==='bn')return true;
+  if(document.body&&(document.body.classList.contains('bn')||document.body.classList.contains('ue-bn')))return true;
+  try{var s=localStorage.getItem('ue-lang')||localStorage.getItem('lang');if(s==='bn')return true;if(s==='en')return false;}catch(e){}
+  return false;
+}
+var row=document.createElement('nav');
+row.className='ue-legal-links';
+row.setAttribute('aria-label','Legal');
+var aP=document.createElement('a');aP.href='#privacy-policy';aP.dataset.ueLegal='privacy';
+var aT=document.createElement('a');aT.href='#terms-and-conditions';aT.dataset.ueLegal='terms';
+row.appendChild(aP);row.appendChild(aT);
+var overlay=document.createElement('div');
+overlay.className='ue-legal-overlay';overlay.hidden=true;
+overlay.innerHTML='<div class="ue-legal-card" role="dialog" aria-modal="true" aria-labelledby="ue-legal-title">'
+ +'<button type="button" class="ue-legal-close" aria-label="Close">\u2715</button>'
+ +'<h2 id="ue-legal-title"></h2><div class="ue-legal-body"></div></div>';
+var titleEl=overlay.querySelector('#ue-legal-title');
+var bodyEl=overlay.querySelector('.ue-legal-body');
+var closeBtn=overlay.querySelector('.ue-legal-close');
+var lastFocus=null;
+function relabel(){
+  var L=LABELS[isBN()?'bn':'en'];
+  aP.textContent=L.privacy;aT.textContent=L.terms;closeBtn.setAttribute('aria-label',L.close);
+}
+function open(kind){
+  var lang=isBN()?'bn':'en';
+  var doc=(DATA[lang]&&DATA[lang][kind])||DATA.en[kind];
+  if(!doc)return;
+  relabel();
+  titleEl.textContent=doc[0];
+  bodyEl.innerHTML='';
+  doc[1].forEach(function(p){var el=document.createElement('p');el.textContent=p;bodyEl.appendChild(el);});
+  lastFocus=document.activeElement;
+  overlay.hidden=false;
+  document.documentElement.style.overflow='hidden';
+  closeBtn.focus();
+}
+function close(){
+  overlay.hidden=true;
+  document.documentElement.style.overflow='';
+  if(location.hash==='#privacy-policy'||location.hash==='#terms-and-conditions'){
+    try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}
+  }
+  if(lastFocus&&lastFocus.focus)lastFocus.focus();
+}
+[aP,aT].forEach(function(a){
+  a.addEventListener('click',function(e){e.preventDefault();open(a.dataset.ueLegal);});
+});
+closeBtn.addEventListener('click',close);
+overlay.addEventListener('click',function(e){if(e.target===overlay)close();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!overlay.hidden)close();});
+function place(){
+  var copy=document.querySelector('.v4-copy')||document.querySelector('footer .copy');
+  if(copy&&copy.parentNode){copy.parentNode.insertBefore(row,copy);return;}
+  var foot=document.querySelector('footer');
+  if(foot){foot.appendChild(row);return;}
+  document.body.appendChild(row);
+}
+function init(){
+  place();
+  document.body.insertBefore(overlay,document.body.firstChild);
+  relabel();
+  if(location.hash==='#privacy-policy')open('privacy');
+  else if(location.hash==='#terms-and-conditions')open('terms');
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);
+else init();
+try{
+  new MutationObserver(function(){relabel();})
+    .observe(document.documentElement,{attributes:true,attributeFilter:['lang','class']});
+}catch(e){}
+document.addEventListener('click',function(){setTimeout(relabel,80);});
+})();
+</script>
+<style id="ue-cta-right-v7">@media(min-width:821px){header nav:has(.btn,.cta,[class*="cta"]){margin-left:auto}header .btn,header .cta{flex:0 0 auto}}</style>
+
+<!-- ue-footer-product-v8: 4-column footer + product detail view -->
+<style id="ue-footer-v8-style">
+footer.ue-foot8{display:block!important;padding:0!important;margin:0!important;text-align:left!important;float:none!important;clear:both}
+footer.ue-foot8 .uef-wrap{max-width:1220px;margin:0 auto;padding:46px 6vw 30px;box-sizing:border-box}
+footer.ue-foot8 .uef-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:34px 40px;align-items:start}
+footer.ue-foot8 .uef-brand{font-size:21px;font-weight:800;letter-spacing:.02em;line-height:1.3;margin:0 0 10px}
+footer.ue-foot8 .uef-line{font-size:14.5px;line-height:1.65;opacity:.95;margin:0 0 8px;max-width:34ch}
+footer.ue-foot8 .uef-contact{font-size:14px;line-height:1.7;opacity:.95;margin:0}
+footer.ue-foot8 h4.uef-h{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin:4px 0 14px;opacity:.95}
+footer.ue-foot8 .uef-links{position:static!important;inset:auto!important;top:auto!important;left:auto!important;right:auto!important;bottom:auto!important;z-index:auto!important;transform:none!important;width:auto;height:auto;max-width:none;margin:0;padding:0;background:none;box-shadow:none;float:none;align-items:stretch;justify-content:flex-start;display:flex;flex-direction:column;gap:2px}
+footer.ue-foot8 .uef-links a{color:inherit!important;opacity:1;font-weight:600;text-decoration:none!important;font-size:14.5px;line-height:1.5;padding:5px 0}
+footer.ue-foot8 .uef-links a:hover,footer.ue-foot8 .uef-links a:focus-visible{opacity:1;text-decoration:underline!important;text-underline-offset:3px}
+footer.ue-foot8 .uef-social{display:flex;gap:12px;flex-wrap:wrap}
+footer.ue-foot8 .uef-social a{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:1.5px solid currentColor;color:inherit!important;text-decoration:none!important;opacity:.9;transition:opacity .2s,transform .2s}
+footer.ue-foot8 .uef-social a:hover{opacity:1;transform:translateY(-2px)}
+footer.ue-foot8 .uef-social svg{width:19px;height:19px;fill:currentColor}
+footer.ue-foot8 .uef-copy{border-top:1px solid rgba(127,127,127,.32);text-align:center;font-size:13.5px;line-height:1.6;opacity:.96;padding:16px 6vw 30px;box-sizing:border-box}
+@media(max-width:900px){footer.ue-foot8 .uef-grid{grid-template-columns:1fr 1fr}footer.ue-foot8 .uef-col-brand{grid-column:1/-1}}
+@media(max-width:760px){footer.ue-foot8 .uef-wrap{padding:38px 6vw 24px}footer.ue-foot8 .uef-copy{padding-bottom:104px}}
+@media(max-width:420px){footer.ue-foot8 .uef-grid{gap:26px 22px}}
+/* product detail */
+.uep-open{cursor:pointer}
+.uep-overlay{position:fixed;inset:0;z-index:10000;background:rgba(8,8,12,.66);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);display:flex;align-items:center;justify-content:center;padding:18px;box-sizing:border-box}
+.uep-overlay[hidden]{display:none}
+.uep-card{background:#fff;color:#17171c;width:100%;max-width:920px;max-height:92vh;overflow:auto;border-radius:20px;box-shadow:0 30px 80px rgba(0,0,0,.45);display:grid;grid-template-columns:1fr 1fr;font-family:system-ui,sans-serif;position:relative;text-align:left}
+.uep-media{background:#f2f0ec;min-height:320px}
+.uep-media img{width:100%;height:100%;object-fit:cover;display:block;max-height:92vh}
+.uep-body{padding:30px 30px 26px;box-sizing:border-box}
+.uep-body h2{font-size:27px;line-height:1.25;margin:0 38px 8px 0;font-weight:800}
+.uep-price{font-size:23px;font-weight:800;margin:0 0 14px}
+.uep-desc{font-size:15px;line-height:1.7;color:#3c3c44;margin:0 0 14px}
+.uep-specs{margin:0 0 16px;padding:0;list-style:none}
+.uep-specs li{font-size:14px;line-height:1.6;color:#3c3c44;padding:5px 0;border-bottom:1px solid #eee}
+.uep-label{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin:14px 0 8px}
+.uep-opts{display:flex;gap:8px;flex-wrap:wrap}
+.uep-opt{border:1.5px solid #c9c9d1;background:#fff;color:#17171c;border-radius:999px;padding:8px 16px;font:600 14px system-ui;cursor:pointer}
+.uep-opt.sel{background:#17171c;color:#fff;border-color:#17171c}
+.uep-qty{display:inline-flex;align-items:center;gap:14px;border:1.5px solid #c9c9d1;border-radius:999px;padding:6px 14px}
+.uep-qty button{border:0;background:none;font-size:19px;cursor:pointer;line-height:1;padding:2px 4px;color:#17171c}
+.uep-qty b{min-width:18px;text-align:center}
+.uep-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.uep-add,.uep-buy{flex:1 1 150px;min-height:50px;border-radius:999px;font:700 15px system-ui;cursor:pointer;padding:13px 20px}
+.uep-add{background:#17171c;color:#fff;border:1.5px solid #17171c}
+.uep-buy{background:var(--acc,var(--accent,var(--volt,var(--gold,#d8ab55))));color:#141414;border:1.5px solid rgba(0,0,0,.25)}
+.uep-add:hover,.uep-buy:hover{opacity:.9}
+.uep-close{position:absolute;top:14px;right:14px;width:40px;height:40px;border:0;border-radius:50%;background:rgba(255,255,255,.92);color:#17171c;font-size:18px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.2);z-index:2}
+.uep-back{background:none;border:0;color:#55555f;font:600 14px system-ui;cursor:pointer;padding:0;margin:0 0 12px}
+@media(max-width:700px){.uep-overlay{padding:10px;align-items:flex-start}.uep-card{grid-template-columns:1fr;max-height:96vh}.uep-media{min-height:230px}.uep-media img{max-height:42vh}.uep-body{padding:22px 20px 20px}.uep-body h2{font-size:23px}}
+</style>
+<script id="ue-footer-product-v8-js">
+(function(){
+"use strict";
+function ready(fn){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fn);else setTimeout(fn,0);}
+function isBN(){return document.documentElement.lang==='bn'||(document.body&&(document.body.classList.contains('bn')||document.body.classList.contains('ue-bn')))||/[\u0980-\u09FF]/.test(document.title||'');}
+function esc(t){return String(t||'').replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+var IC={
+ facebook:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg>',
+ instagram:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8zm0-2.1a5.3 5.3 0 1 1 0 10.6 5.3 5.3 0 0 1 0-10.6zm6.9-.3a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0zM12 4.2c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.3 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.6-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.3-3.9-3.9C4.2 14.8 4.2 14.5 4.2 12s0-2.8.1-3.8c.1-2.6 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1M12 2.5c-2.6 0-2.9 0-3.9.1-3.4.2-5.2 2-5.4 5.4C2.6 9.1 2.6 9.4 2.6 12s0 2.9.1 3.9c.2 3.4 2 5.2 5.4 5.4 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c3.4-.2 5.2-2 5.4-5.4.1-1 .1-1.3.1-3.9s0-2.9-.1-3.9c-.2-3.4-2-5.2-5.4-5.4-1-.1-1.3-.1-3.9-.1z"/></svg>',
+ linkedin:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.9 8.6H4V20h2.9V8.6zM5.4 7.3a1.7 1.7 0 1 0 0-3.4 1.7 1.7 0 0 0 0 3.4zM20 13.4c0-3-1.6-4.9-4.2-4.9-1.5 0-2.4.7-3 1.4V8.6H9.9V20h2.9v-5.9c0-1.3.6-2.1 1.8-2.1 1.1 0 1.7.7 1.7 2.1V20H20v-6.6z"/></svg>'};
+function lum(rgb){var m=String(rgb).match(/[\d.]+/g);if(!m||m.length<3)return null;if(m.length>3&&parseFloat(m[3])===0)return null;var c=m.slice(0,3).map(function(v){v=parseFloat(v)/255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*c[0]+0.7152*c[1]+0.0722*c[2];}
+function ratio(a,b){if(a===null||b===null)return 99;var hi=Math.max(a,b),lo=Math.min(a,b);return (hi+0.05)/(lo+0.05);}
+function buildFooter(){
+ if(document.querySelector('footer.ue-foot8'))return;
+ var bn=isBN();
+ var brand=(document.title||'').split(/[—\-|]/)[0].trim()||'Our Site';
+ var foot=document.querySelector('footer');
+ if(!foot){foot=document.createElement('footer');document.body.appendChild(foot);}
+ /* harvest existing footer info before rebuild */
+ var oldText=(foot.innerText||foot.textContent||'');
+ var lines=oldText.split(/\n+/).map(function(t){return t.trim();}).filter(Boolean);
+ var contact=[],shortLine='';
+ lines.forEach(function(t){
+   if(/©|copyright|all rights|সর্বস্বত্ব/i.test(t))return;
+   if(/privacy|terms|গোপনীয়তা|শর্তাবলি/i.test(t))return;
+   if(t===brand||brand.indexOf(t)===0&&t.length<brand.length)return;
+   if(/@|01[3-9]\d{2}[- ]?\d{6}|hotline|হটলাইন|ঢাকা|dhaka|গুলশান|gulshan|সকাল|রাত|am\b|pm\b|প্রতিদিন|every day/i.test(t)&&t.length<110){if(contact.length<3&&contact.indexOf(t)<0)contact.push(t);}
+   else if(!shortLine&&t.length>=12&&t.length<110&&!/demo/i.test(t))shortLine=t;
+ });
+ var meta=document.querySelector('meta[name="description"]');
+ if(!shortLine&&meta&&meta.content)shortLine=meta.content.trim().slice(0,110);
+ /* quick links from top menu */
+ var links=[],seen={};
+ document.querySelectorAll('header nav a,header .links a,header .menu a,.v4-fmenu a').forEach(function(a){
+   var t=(a.textContent||'').trim(),h=a.getAttribute('href');
+   if(t&&t.length<30&&h&&h!=='#'&&!seen[t]&&!/privacy|terms/i.test(t)){seen[t]=1;links.push({t:t,h:h});}
+ });
+ links=links.slice(0,6);
+ /* social hrefs */
+ function socHref(name,def){var a=document.querySelector('a[href*="'+name+'.com"]');return a?a.href:def;}
+ var social=[['Facebook',socHref('facebook','https://www.facebook.com/'),IC.facebook],
+             ['Instagram',socHref('instagram','https://www.instagram.com/'),IC.instagram],
+             ['LinkedIn',socHref('linkedin','https://www.linkedin.com/'),IC.linkedin]];
+ /* legal anchors: move existing (keeps modal listeners) */
+ var legal=[].slice.call(document.querySelectorAll('a[data-ue-legal]'));
+ var copyEl=document.querySelector('.v4-copy')||foot.querySelector('.copy');
+ var copyText=copyEl?(copyEl.textContent||'').trim():'';
+ if(!/©/.test(copyText))copyText='© '+new Date().getFullYear()+' '+brand+(bn?'। সর্বস্বত্ব সংরক্ষিত।':'. All rights reserved.');
+ var H=bn?{q:'দ্রুত লিংক',l:'নীতি ও শর্ত',f:'আমাদের অনুসরণ করুন'}:{q:'Quick Links',l:'Legal',f:'Follow Us'};
+ foot.classList.add('ue-foot8');
+ foot.innerHTML='<div class="uef-wrap"><div class="uef-grid">'
+  +'<div class="uef-col-brand"><p class="uef-brand">'+esc(brand)+'</p>'
+  +(shortLine?'<p class="uef-line">'+esc(shortLine)+'</p>':'')
+  +(contact.length?'<p class="uef-contact">'+contact.map(esc).join('<br>')+'</p>':'')
+  +'</div>'
+  +'<div><h4 class="uef-h">'+H.q+'</h4><nav class="uef-links" aria-label="'+H.q+'">'
+  +links.map(function(l){return '<a href="'+esc(l.h)+'">'+esc(l.t)+'</a>';}).join('')
+  +'</nav></div>'
+  +'<div><h4 class="uef-h">'+H.l+'</h4><nav class="uef-links uef-legal" aria-label="'+H.l+'"></nav></div>'
+  +'<div><h4 class="uef-h">'+H.f+'</h4><div class="uef-social">'
+  +social.map(function(s){return '<a href="'+esc(s[1])+'" target="_blank" rel="noopener" aria-label="'+s[0]+'">'+s[2]+'</a>';}).join('')
+  +'</div></div>'
+  +'</div></div>'
+  +'<div class="uef-copy">'+esc(copyText)+'</div>';
+ var legalNav=foot.querySelector('.uef-legal');
+ if(legal.length){legal.forEach(function(a){legalNav.appendChild(a);});}
+ else{legalNav.innerHTML='<a href="#privacy-policy">'+(bn?'গোপনীয়তা নীতি':'Privacy Policy')+'</a><a href="#terms-and-conditions">'+(bn?'শর্তাবলি':'Terms & Conditions')+'</a>';}
+ /* remove stray injected footer fragments outside the new footer */
+ document.querySelectorAll('.v4-foot,.ue-legal-links,.v4-copy,.ue-footx').forEach(function(el){if(!foot.contains(el))el.remove();});
+ /* contrast guard: footer text must read on its background */
+ try{
+   var bg=null,node=foot;
+   while(node&&bg===null){bg=lum(getComputedStyle(node).backgroundColor);node=node.parentElement;}
+   if(bg===null)bg=lum(getComputedStyle(document.body).backgroundColor);
+   var fg=lum(getComputedStyle(foot).color);
+   if(ratio(fg,bg)<7){foot.style.color=(ratio(1,bg)>=ratio(0,bg))?'#ffffff':'#16161a';}
+ }catch(e){}
+}
+/* ---------- product / service detail view ---------- */
+function priceText(card){var t=(card.innerText||card.textContent||'');var m=t.match(/(?:\u09F3|Tk\.?|BDT|\$)\s?[0-9][0-9,]*(\.[0-9]+)?/);return m?m[0].trim():'';}
+function optionsFor(name,card){
+ var t=(name+' '+(card.textContent||'')+' '+(document.title||'')).toLowerCase();
+ if(/sneaker|shoe|জুতা|স্নিকার/.test(t))return{label:'Size',opts:['40','41','42','43','44']};
+ if(/saree|শাড়ি/.test(t))return{label:'Option',opts:['With Blouse Piece','Without Blouse Piece']};
+ if(/shirt|dress|jacket|hoodie|t-shirt|পাঞ্জাবি|জ্যাকেট|শার্ট/.test(t))return{label:'Size',opts:['S','M','L','XL','XXL']};
+ if(/perfume|fragrance|attar|পারফিউম|আতর/.test(t))return{label:'Size',opts:['50 ml','100 ml']};
+ if(/honey|মধু/.test(t))return{label:'Pack',opts:['500 g','1 kg']};
+ if(/watch|ঘড়ি/.test(t))return{label:'Strap',opts:['Leather','Metal','Silicone']};
+ if(/sofa|chair|furniture|সোফা/.test(t))return{label:'Fabric',opts:['Linen','Velvet','Leather']};
+ if(/burger|pizza|food|খাবার|কেক|cafe|coffee|কফি|matcha/.test(t))return{label:'Option',opts:['Regular','Large']};
+ return null;
+}
+function buildProduct(){
+ if(document.querySelector('.uep-overlay'))return;
+ var bn=isBN();
+ var overlay=document.createElement('div');overlay.className='uep-overlay';overlay.hidden=true;
+ overlay.innerHTML='<div class="uep-card" role="dialog" aria-modal="true">'
+  +'<button type="button" class="uep-close" aria-label="Close">\u2715</button>'
+  +'<div class="uep-media"><img alt=""></div>'
+  +'<div class="uep-body"><button type="button" class="uep-back">\u2190 '+(bn?'ফিরে যান':'Back')+'</button>'
+  +'<h2></h2><p class="uep-price"></p><p class="uep-desc"></p><ul class="uep-specs"></ul>'
+  +'<div class="uep-optwrap"></div>'
+  +'<p class="uep-label">'+(bn?'পরিমাণ':'Quantity')+'</p>'
+  +'<span class="uep-qty"><button type="button" class="uep-minus" aria-label="Minus">\u2212</button><b>1</b><button type="button" class="uep-plus" aria-label="Plus">+</button></span>'
+  +'<div class="uep-actions"><button type="button" class="uep-add">Add to Cart</button><button type="button" class="uep-buy">Buy Now</button></div>'
+  +'</div></div>';
+ document.body.appendChild(overlay);
+ var qty=1,current=null,lastFocus=null;
+ var qEl=overlay.querySelector('.uep-qty b');
+ overlay.querySelector('.uep-plus').onclick=function(){qty=Math.min(10,qty+1);qEl.textContent=qty;};
+ overlay.querySelector('.uep-minus').onclick=function(){qty=Math.max(1,qty-1);qEl.textContent=qty;};
+ function close(){overlay.hidden=true;document.documentElement.style.overflow='';if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+ overlay.querySelector('.uep-close').onclick=close;
+ overlay.querySelector('.uep-back').onclick=close;
+ overlay.addEventListener('click',function(e){if(e.target===overlay)close();});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!overlay.hidden)close();});
+ function open(card){
+   current=card;qty=1;qEl.textContent='1';
+   var img=card.querySelector('img');
+   var h=card.querySelector('h1,h2,h3,h4,strong,b');
+   var name=h?h.textContent.trim().slice(0,90):(bn?'পণ্য':'Product');
+   var mImg=overlay.querySelector('.uep-media img');
+   if(img){mImg.src=img.currentSrc||img.src;mImg.alt=name;overlay.querySelector('.uep-media').style.display='';}
+   else overlay.querySelector('.uep-media').style.display='none';
+   overlay.querySelector('h2').textContent=name;
+   overlay.querySelector('.uep-price').textContent=priceText(card);
+   var desc='';
+   card.querySelectorAll('p').forEach(function(p){var t=p.textContent.trim();if(!desc&&t.length>25&&t!==name)desc=t;});
+   if(!desc)desc=bn?'বিস্তারিত জানতে বা অর্ডার করতে নিচের বাটন ব্যবহার করুন, অথবা WhatsApp-এ মেসেজ করুন।':'Use the buttons below to order, or message us on WhatsApp for details.';
+   overlay.querySelector('.uep-desc').textContent=desc.slice(0,420);
+   var specs=[];
+   card.querySelectorAll('li,small,.spec,.meta').forEach(function(el){var t=el.textContent.trim();if(t&&t.length<90&&specs.indexOf(t)<0&&t!==name)specs.push(t);});
+   overlay.querySelector('.uep-specs').innerHTML=specs.slice(0,5).map(function(s){return '<li>'+esc(s)+'</li>';}).join('');
+   var ow=overlay.querySelector('.uep-optwrap');ow.innerHTML='';
+   var o=optionsFor(name,card);
+   if(o){ow.innerHTML='<p class="uep-label">'+esc(o.label)+'</p><div class="uep-opts">'
+     +o.opts.map(function(v,i){return '<button type="button" class="uep-opt'+(i===0?' sel':'')+'">'+esc(v)+'</button>';}).join('')+'</div>';
+     ow.querySelectorAll('.uep-opt').forEach(function(b){b.onclick=function(){ow.querySelectorAll('.uep-opt').forEach(function(x){x.classList.remove('sel');});b.classList.add('sel');};});}
+   /* commerce vs service */
+   var addBtn=null,ctaBtn=null;
+   card.querySelectorAll('button,a').forEach(function(b){var t=(b.textContent||'').trim();
+     if(/add to cart|কার্টে/i.test(t))addBtn=b;
+     else if(!ctaBtn&&/book|enquire|inquiry|quote|visit|reserve|order|অর্ডার|বুকিং|যোগাযোগ/i.test(t)&&t.length<40)ctaBtn=b;});
+   var addEl=overlay.querySelector('.uep-add'),buyEl=overlay.querySelector('.uep-buy');
+   if(addBtn){addEl.style.display='';buyEl.style.display='';addEl.textContent='Add to Cart';buyEl.textContent='Buy Now';}
+   else{addEl.style.display='none';buyEl.style.display='';buyEl.textContent=ctaBtn?ctaBtn.textContent.trim():(bn?'বুকিং করুন':'Book Now');}
+   current._addBtn=addBtn;current._ctaBtn=ctaBtn;current._name=name;
+   lastFocus=document.activeElement;
+   overlay.hidden=false;document.documentElement.style.overflow='hidden';
+   overlay.querySelector('.uep-close').focus();
+ }
+ function addToCart(times,done){
+   var btn=current&&current._addBtn;if(!btn){if(done)done();return;}
+   var n=times,i=0;
+   (function step(){if(i>=n){if(done)done();return;}i++;btn.click();setTimeout(step,260);})();
+ }
+ overlay.querySelector('.uep-add').onclick=function(){addToCart(qty,function(){close();});};
+ overlay.querySelector('.uep-buy').onclick=function(){
+   if(current&&current._addBtn){
+     addToCart(qty,function(){
+       close();
+       var cart=document.querySelector('.ue-cartbtn,[class*=cartbtn],a[href*=checkout],button[class*=cart]');
+       var form=document.querySelector('form');
+       if(cart&&/cart|কার্ট/i.test(cart.textContent||''))cart.click();
+       else if(form)form.scrollIntoView({behavior:'smooth',block:'center'});
+     });
+   }else{
+     var cta=current&&current._ctaBtn;close();
+     if(cta){cta.click();}
+     else{var f=document.querySelector('form');if(f)f.scrollIntoView({behavior:'smooth',block:'center'});}
+   }
+ };
+ /* wire cards: click image / title opens detail */
+ var cards=[].slice.call(document.querySelectorAll('.card,.product-card,.product,.item,.dish,.menu-item,.ue-pcard,.deal,.row,.pkg,article'));
+ cards=cards.filter(function(c){var t=c.textContent||'';return c.querySelector('img')&&!c.closest('footer')&&!c.closest('header')&&t.length<900&&(/add to cart|কার্টে|book|enquire|quote|reserve|order|অর্ডার|বুকিং/i.test(t)||/(?:\u09F3|Tk|BDT|\$)\s?[0-9]/.test(t));});
+ cards.slice(0,40).forEach(function(card){
+   if(card.dataset.uep)return;card.dataset.uep='1';
+   card.querySelectorAll('img,h2,h3,h4').forEach(function(el){
+     el.classList.add('uep-open');
+     el.addEventListener('click',function(e){
+       if(e.target.closest('button,a'))return;
+       e.preventDefault();e.stopPropagation();open(card);
+     });
+   });
+ });
+}
+ready(function(){try{buildFooter();}catch(e){}try{buildProduct();}catch(e){}});
+})();
+</script>
+<!-- ue-lang-v9:start -->
+<style id="ue-lang-v9-css">
+/* language toggle must always be visible + clickable above hero/canvas overlays */
+.ue-headslot,.lang,.lang-toggle{pointer-events:auto!important;position:relative;z-index:1002!important;visibility:visible!important;opacity:1!important}
+button.ue-langbtn,#ueLangV9,#langBtn,.lang button,.lang-btn,[data-lang]{pointer-events:auto!important;cursor:pointer!important;position:relative;z-index:1003!important;touch-action:manipulation;visibility:visible!important;opacity:1!important}
+button.ue-langbtn,#ueLangV9{display:inline-flex!important;align-items:center;justify-content:center;min-height:36px}
+@media(max-width:760px){button.ue-langbtn,#ueLangV9{padding:6px 10px!important;font-size:12px!important;margin-left:6px}.lang button,.lang-btn{padding:6px 8px!important}}
+</style>
+<script id="ue-lang-v9-js">
+(function(){
+"use strict";
+var DEFAULT="en", MODE="native";
+var PAIRS=[["PIXELKARIGOR", "পিক্সেলকারিগর"], ["Home", "হোম"], ["Collection", "কালেকশন"], ["Why us", "কেন আমরা"], ["FAQ", "জিজ্ঞাসা"], ["Contact", "যোগাযোগ"], ["Web Studio · Premium", "ওয়েব স্টুডিও · প্রিমিয়াম"], ["We build websitesthat feel alive.", "আমরা বানাই জীবন্তঅনুভূতির ওয়েবসাইট।"], ["Scroll — an empty desk becomes a laptop, a wireframe becomes your colourful site.", "স্ক্রল করুন — খালি ডেস্ক থেকে ল্যাপটপ, ওয়্যারফ্রেম থেকে রঙিন সাইট।"], ["Start a project", "প্রজেক্ট শুরু করুন"], ["See our work", "আমাদের কাজ দেখুন"], ["An empty desk. An idea.", "খালি ডেস্ক। একটি আইডিয়া।"], ["The laptop takes shape", "ল্যাপটপ আকার নিচ্ছে"], ["Screen up — wireframe first", "স্ক্রিন উঠল — আগে ওয়্যারফ্রেম"], ["Colour, type, life", "রঙ, টাইপ, প্রাণ"], ["Your site, live and lovely", "আপনার সাইট, লাইভ ও সুন্দর"], ["Design + code", "ডিজাইন + কোড"], ["One team, no hand-off gaps.", "একই টিম, হ্যান্ড-অফের ফাঁক নেই।"], ["Bangla + English", "বাংলা + ইংরেজি"], ["Bilingual sites like this.", "এই র মতো দ্বিভাষিক সাইট।"], ["Fast on mobile", "মোবাইলে দ্রুত"], ["Built for 4G and budget phones.", "4G ও বাজেট ফোনের জন্য তৈরি।"], ["Business Website", "বিজনেস ওয়েবসাইট"], ["5–8 pages · CMS · timeline 2 wks", "৫–৮ পেজ · CMS · ২ সপ্তাহ"], ["E-commerce Store", "ই-কমার্স স্টোর"], ["Payments · courier · admin panel", "পেমেন্ট · কুরিয়ার · অ্যাডমিন"], ["3D Scroll Experience", "3D স্ক্রল এক্সপেরিয়েন্স"], ["Signature scene · like this page", "সিগনেচার সিন · এই পেজের মতো"], ["Care Plan", "কেয়ার প্ল্যান"], ["Updates · backup · support", "আপডেট · ব্যাকআপ · সাপোর্ট"], ["How long does a site take?", "সাইট বানাতে কতদিন?"], ["timelines: 2–6 weeks by scope.", "সময়: স্কোপ অনুযায়ী ২–৬ সপ্তাহ।"], ["Do you write content?", "কনটেন্ট লিখে দেন?"], ["copywriting add-on available.", "কপিরাইটিং অ্যাড-অন আছে।"], ["Privacy Policy", "গোপনীয়তা নীতি"], ["Terms & Conditions", "শর্তাবলি"], ["Add to Cart", "কার্টে যোগ করুন"], ["Buy Now", "এখনই কিনুন"], ["Cart 🧺", "কার্ট 🧺"], ["Cart", "কার্ট"], ["Your Cart", "আপনার কার্ট"], ["Your Cart · কার্ট", "আপনার কার্ট"], ["Checkout is not live yet.", "চেকআউট এখনো লাইভ হয়নি।"], ["Quick Links", "দ্রুত লিংক"], ["Legal", "নীতি ও শর্ত"], ["Follow Us", "আমাদের অনুসরণ করুন"], ["← Back", "← ফিরে যান"], ["Back", "ফিরে যান"], ["Quantity", "পরিমাণ"], ["Close", "বন্ধ করুন"], ["Menu", "মেনু"], ["Shop", "শপ"], ["Products", "পণ্য"], ["About", "আমাদের কথা"], ["About Us", "আমাদের সম্পর্কে"], ["Order Now", "অর্ডার করুন"], ["Order", "অর্ডার"], ["Book Now", "বুক করুন"], ["Reserve", "রিজার্ভ করুন"], ["Services", "সেবা"], ["Gallery", "গ্যালারি"], ["Features", "বৈশিষ্ট্য"], ["Price", "দাম"], ["Send", "পাঠান"], ["Submit", "জমা দিন"], ["Name", "নাম"], ["Email", "ইমেইল"], ["Phone", "ফোন"], ["Message", "বার্তা"], ["View", "দেখুন"], ["Explore", "দেখুন"], ["Discover", "জানুন"], ["Welcome", "স্বাগতম"], ["Search", "খুঁজুন"], ["Delivery", "ডেলিভারি"], ["All", "সব"], ["Category", "ক্যাটাগরি"], ["Address", "ঠিকানা"], ["Buy", "কিনুন"], ["Option", "অপশন"], ["Regular", "রেগুলার"], ["Large", "লার্জ"], ["Minus", "কমান"], ["Plus", "বাড়ান"], ["Message...", "বার্তা লিখুন..."], ["Type a message…", "বার্তা লিখুন…"], ["Write a message…", "মেসেজ লিখুন…"], ["This site is not live yet. You can chat here once it goes live.", "এই সাইটটি বর্তমানে লাইভ নেই। লাইভ হলে এই চ্যাটবটে কথা বলতে পারবেন।"], ["This site is not live yet. You will be able to chat here once it goes live.", "এই সাইটটি বর্তমানে লাইভ নেই। লাইভ হলে এই চ্যাটবটে কথা বলতে পারবেন।"], ["Use the buttons below to order, or message us on WhatsApp for details.", "বিস্তারিত জানতে বা অর্ডার করতে নিচের বাটন ব্যবহার করুন, অথবা WhatsApp-এ মেসেজ করুন।"], ["Quick view", "দ্রুত দেখুন"], ["Order on WhatsApp", "WhatsApp-এ অর্ডার করুন"], ["WhatsApp Order", "WhatsApp-এ অর্ডার"], ["Order now →", "এখনই অর্ডার করুন →"], ["Order Now →", "অর্ডার করুন →"], ["Shop Now →", "এখনই কিনুন →"], ["SHOP NOW →", "এখনই কিনুন →"], ["Discover →", "জানুন →"], ["Reviews", "রিভিউ"], ["Our Story", "আমাদের গল্প"], ["Notes", "নোট"], ["Journal", "জার্নাল"], ["Specs", "স্পেসিফিকেশন"], ["Performance", "পারফরম্যান্স"], ["Location", "অবস্থান"], ["Locations", "লোকেশন"], ["Ingredients", "উপকরণ"], ["Offer", "অফার"], ["Booking", "বুকিং"], ["Fleet", "গাড়ির বহর"], ["Why Us", "কেন আমরা"], ["Drop", "ড্রপ"], ["Size (UK)", "সাইজ (UK)"], ["Your name", "আপনার নাম"], ["Mobile number", "মোবাইল নম্বর"], ["Phone / WhatsApp", "ফোন / WhatsApp"], ["Preferred day and time?", "কোন দিন, কখন আসতে চান?"], ["Preferred day and model?", "কোন দিন, কোন মডেল?"], ["Which scent are you curious about?", "কোন ঘ্রাণটা জানতে চান?"], ["Wedding decor, extra stop, child seat...", "বিয়ের সাজ, বাড়তি স্টপ, চাইল্ড সিট..."], ["e.g. Airport / Gulshan", "যেমন: এয়ারপোর্ট / গুলশান"], ["e.g. Alex Rahman", "যেমন: অ্যালেক্স রহমান"], ["e.g. Arif Rahman", "যেমন: আরিফ রহমান"], ["e.g. Badol", "যেমন: বাদল"], ["WebGL needed", "WebGL দরকার"], ["3D unavailable", "3D পাওয়া যাচ্ছে না"], ["Scroll ↓", "স্ক্রল করুন ↓"], ["Scroll ↓ · Drag to orbit", "স্ক্রল করুন ↓ · ড্র্যাগ করে ঘোরান"], ["Drag to orbit ⟷", "ড্র্যাগ করে ঘোরান ⟷"], ["Scroll to disassemble", "স্ক্রল করুন — খুলে যাবে"], ["Scroll to stack", "স্ক্রল করুন — সাজবে"], ["SCROLL TO EXPLORE ↓", "স্ক্রল করে দেখুন ↓"], ["SCROLL TO TRAVEL ↓", "স্ক্রল করে ভ্রমণ করুন ↓"], ["Start Exploring →", "দেখা শুরু করুন →"], ["Plan Your Journey →", "আপনার যাত্রা সাজান →"], ["Book this route", "এই রুট বুক করুন"], ["It turns", "ঘুরতে থাকে"], ["in the", "আলোয়"], ["01 · The flacon", "01 · বোতল"], ["Cut crystal,", "কাটা ক্রিস্টাল,"], ["02 · The turn", "02 · ঘূর্ণন"], ["Gold over amber", "অ্যাম্বারের উপর সোনা"], ["03 · The heart", "03 · হৃদয়"], ["Rose & saffron", "গোলাপ ও জাফরান"], ["04 · The base", "04 · বেস"], ["Oud remains", "উদ থেকে যায়"], ["05 · Yours", "05 · আপনার"], ["Front & centre", "সামনে, কেন্দ্রে"], ["Discovery Set", "ডিসকভারি সেট"], ["Calibre A-01 · Hand-wound", "ক্যালিবার A-01 · হাতে-ঘোরানো"], ["taken", "খুলে"], ["The case opens", "কেস খুলে যায়"], ["214 parts, suspended", "214টি অংশ, ভাসমান"], ["Reassembly", "আবার জোড়া"], ["The movement needs WebGL", "মুভমেন্টের জন্য WebGL দরকার"], ["The Calibre", "ক্যালিবার"], ["finished like jewellery.", "গয়নার মতো ফিনিশ।"], ["Finish", "ফিনিশ"], ["Every A-01 is assembled by a single watchmaker, regulated in five positions, and left to run for fifteen days before it is allowed to leave the atelier.", "প্রতিটি A-01 একজন ঘড়ি-কারিগর একাই জোড়েন, পাঁচ অবস্থানে নিয়ন্ত্রণ করেন, আর আতেলিয়ে ছাড়ার আগে পনেরো দিন চালিয়ে পরীক্ষা করেন।"], ["The A-01 is produced in a numbered edition of 300 pieces a year. Leave your details and the atelier will confirm your allocation and delivery window.", "A-01 বছরে নম্বরযুক্ত 300টির সংস্করণে তৈরি হয়। আপনার তথ্য দিন, আতেলিয়ে আপনার বরাদ্দ ও ডেলিভারির সময় নিশ্চিত করবে।"], ["Craftsmanship", "কারিগরি"], ["Book Appointment", "অ্যাপয়েন্টমেন্ট বুক করুন"], ["Appointment", "অ্যাপয়েন্টমেন্ট"], ["— The Éclipse Collection", "— Éclipse কালেকশন"], ["TIME,", "সময়,"], ["The Collection", "কালেকশন"], ["Three faces, one emotion", "তিনটি মুখ, একটাই আবেগ"], ["From the maker's hand to your wrist", "কারিগরের হাত থেকে আপনার কবজিতে"], ["In-house Calibre Z-01", "নিজস্ব ক্যালিবার Z-01"], ["Sapphire Crystal", "স্যাফায়ার ক্রিস্টাল"], ["5-Year Warranty", "5 বছরের ওয়ারেন্টি"], ["Private Viewing", "প্রাইভেট ভিউয়িং"], ["Book an appointment", "অ্যাপয়েন্টমেন্ট বুক করুন"], ["Preferred model", "পছন্দের মডেল"], ["Send booking on WhatsApp →", "WhatsApp-এ বুকিং পাঠান →"], ["Collectors", "সংগ্রাহক"], ["What collectors say", "সংগ্রাহকরা যা বলছেন"], ["Can I buy in instalments?", "কিস্তিতে কেনা যাবে কি?"], ["Do you deliver outside Dhaka?", "ঢাকার বাইরে ডেলিভারি হয়?"], ["How is warranty and service?", "ওয়ারেন্টি ও সার্ভিস কেমন?"], ["How do I verify it's genuine?", "আসল কিনা যাচাই করবো কীভাবে?"], ["⟲ Drag to", "⟲ ড্র্যাগ করে"], ["Rotate 360°", "360° ঘোরান"], ["From bare", "খালি"], ["structure to", "কাঠামো থেকে"], ["01 · Structure", "01 · কাঠামো"], ["Steel & scaffold", "স্টিল ও স্ক্যাফোল্ড"], ["02 · The frame", "02 · ফ্রেম"], ["Every floor, checked", "প্রতিটি তলা, যাচাই করা"], ["03 · Walls & glass", "03 · দেয়াল ও কাচ"], ["The shape appears", "আকৃতি ফুটে ওঠে"], ["04 · Inside", "04 · ভিতরে"], ["Warm rooms", "উষ্ণ ঘর"], ["Come and stand in it", "এসে দাঁড়ান এর ভিতরে"], ["Garden Residence", "গার্ডেন রেসিডেন্স"], ["Sky Residence", "স্কাই রেসিডেন্স"], ["Courtyard Duplex", "কোর্টইয়ার্ড ডুপ্লেক্স"], ["Our residences", "আমাদের বাসভবন"], ["Born on", "জন্ম"], ["the road", "রাস্তায়"], ["01 · Approach", "01 · আগমন"], ["Lights in the trees", "গাছের ফাঁকে আলো"], ["02 · Arrival", "02 · পৌঁছানো"], ["It fills the frame", "ফ্রেম জুড়ে সে"], ["03 · The pass", "03 · পেরিয়ে যাওয়া"], ["Past you, flat out", "আপনাকে পেরিয়ে, পুরো গতিতে"], ["04 · Taillights", "04 · টেইললাইট"], ["Gone, but not forgotten", "চলে গেছে, ভোলা যায় না"], ["05 · Your turn", "05 · আপনার পালা"], ["Take the wheel", "স্টিয়ারিং ধরুন"], ["Drop 07 — Live now", "ড্রপ 07 — এখন লাইভ"], ["Run", "দৌড়ান"], ["Meet VOLT-01", "পরিচিত হোন VOLT-01-এর সঙ্গে"], ["Tech — inside the shoe", "টেক — জুতার ভিতরে"], ["Built like a", "তৈরি যেন"], ["Sizes — find your fit", "সাইজ — আপনার ফিট খুঁজুন"], ["What you just watched assemble is the real stack: a rockered outsole, pressurised air pods you can see working, and a one-piece volt knit that weighs almost nothing.", "যা জোড়া লাগতে দেখলেন, সেটাই আসল স্ট্যাক: রকার্ড আউটসোল, চোখে দেখা যায় এমন প্রেশারাইজড এয়ার পড, আর প্রায় ওজনহীন ওয়ান-পিস ভোল্ট নিট।"], ["VOLT-01 in Volt / Black / Ember. Measure your foot in the evening, add 5 mm, and match it below.", "VOLT-01 Volt / Black / Ember রঙে। সন্ধ্যায় পা মাপুন, 5 mm যোগ করুন, নিচে মিলিয়ে নিন।"], ["NEW DROPS", "নতুন ড্রপ"], ["COLLECTION", "কালেকশন"], ["WHY VELOCE", "কেন VELOCE"], ["ORDER", "অর্ডার"], ["CONTACT", "যোগাযোগ"], ["CART", "কার্ট"], ["NEW SEASON — SS26 COLLECTION", "নতুন সিজন — SS26 কালেকশন"], ["— it turns the way you pull", "— যেদিকে টানবেন, সেদিকেই ঘুরবে"], ["ORDER →", "অর্ডার →"], ["Built to", "তৈরি"], ["Ultra Light 238g", "আলট্রা লাইট 238g"], ["Carbon Plate", "কার্বন প্লেট"], ["Aero-Knit Upper", "Aero-Knit আপার"], ["7-Day Size Exchange", "7 দিনের সাইজ এক্সচেঞ্জ"], ["Get yours", "আপনারটা নিন"], ["Real feet.", "আসল পা।"], ["Three colourways, one Velocity X1 platform — Aero-Knit upper, carbon plate, 238 grams. Sizes UK 6–11, cash on delivery nationwide.", "তিনটি কালারওয়ে, একই Velocity X1 প্ল্যাটফর্ম — Aero-Knit আপার, কার্বন প্লেট, 238 গ্রাম ওজন। সাইজ UK 6–11, সারা দেশে ক্যাশ অন ডেলিভারি।"], ["Eid offer — up to 22% off", "ঈদ অফার — 22% পর্যন্ত ছাড়"], ["Order two pairs and delivery is completely free nationwide. Stock is limited, the Eclipse colourway is almost gone.", "দুই জোড়া অর্ডারে সারা দেশে ডেলিভারি সম্পূর্ণ ফ্রি। স্টক সীমিত, Eclipse কালারওয়ে প্রায় শেষ।"], ["Fill in the form — your order goes straight to our WhatsApp. We will call to confirm, payment on delivery.", "ফর্মটা পূরণ করুন — অর্ডারটা সরাসরি আমাদের WhatsApp-এ চলে যাবে। আমরাই কল করে নিশ্চিত করবো, পেমেন্ট ডেলিভারির সময়।"], ["What is the delivery charge?", "ডেলিভারি চার্জ কত?"], ["What if the size doesn't fit?", "সাইজ না মিললে কী হবে?"], ["Book Fitting", "ফিটিং বুক করুন"], ["The Anatomy", "গঠন"], ["of a", "একটি"], ["Book a Fitting →", "ফিটিং বুক করুন →"], ["Structure", "কাঠামো"], ["Held", "ধরা"], ["See the Craft →", "কারিগরি দেখুন →"], ["Made to", "তৈরি"], ["Be", "হতে"], ["Services & Prices →", "সেবা ও দাম →"], ["Cut for", "কাটা"], ["Man Only", "শুধু পুরুষের জন্য"], ["Bespoke Two-Piece Suit", "বেসপোক টু-পিস স্যুট"], ["Three-Piece & Wedding Suit", "থ্রি-পিস ও বিয়ের স্যুট"], ["Blazer & Sports Jacket", "ব্লেজার ও স্পোর্টস জ্যাকেট"], ["Premium Panjabi", "প্রিমিয়াম পাঞ্জাবি"], ["Shirt & Trouser", "শার্ট ও ট্রাউজার"], ["Four Sittings,", "চারটি সিটিং,"], ["One", "একটি"], ["Book Your", "বুক করুন আপনার"], ["Send via WhatsApp →", "WhatsApp-এ পাঠান →"], ["Worn &", "পরা ও"], ["Before You", "আপনার আগে"], ["Gulshan Atelier", "গুলশান আতেলিয়ে"], ["Open Daily", "প্রতিদিন খোলা"], ["How long does a suit take?", "স্যুট তৈরি হতে কতদিন লাগে?"], ["Can I bring my own fabric?", "নিজের কেনা কাপড় দিলে বানানো যাবে?"], ["How many fittings are needed?", "ফিটিংয়ের জন্য কয়বার আসতে হবে?"], ["How do I pay?", "পেমেন্ট কীভাবে করতে হয়?"], ["Can it be altered later if my size changes?", "পরে মাপ বদলালে অল্টারেশন করা যাবে?"], ["Drive the", "চালান"], ["Book your night", "আপনার রাত বুক করুন"], ["See the fleet ↓", "গাড়িগুলো দেখুন ↓"], ["Reserve this car", "এই গাড়ি রিজার্ভ করুন"], ["Choose your", "বেছে নিন আপনার"], ["Book Velocity GT", "Velocity GT বুক করুন"], ["Book Majesty X7", "Majesty X7 বুক করুন"], ["Book Serenity S", "Serenity S বুক করুন"], ["Night after", "রাতের পর"], ["Pickup any time", "যেকোনো সময় pickup"], ["Airport to your seat", "Airport থেকে seat-এ"], ["Sanitized & insured", "স্যানিটাইজড ও বিমাকৃত"], ["2,400+ happy rides", "2,400+ খুশি রাইড"], ["Weekend night", "সাপ্তাহিক ছুটির রাত"], ["Claim on WhatsApp", "WhatsApp-এ নিন"], ["your night", "আপনার রাত"], ["Which car?", "কোন গাড়ি?"], ["Date", "তারিখ"], ["Pickup from where?", "Pickup কোথা থেকে?"], ["How many days?", "কয়দিন?"], ["Anything else to tell us?", "আর কিছু জানাতে চান?"], ["They drove", "তারা চালিয়েছেন"], ["SEND", "পাঠান"], ["⟵ Drag the car to turn it — it turns the way you pull ⟶", "⟵ গাড়িটা টেনে ঘোরান — যেদিকে টানবেন সেদিকেই ঘুরবে ⟶"], ["Can I take the car without a driver?", "Driver ছাড়া গাড়ি নেওয়া যাবে?"], ["Can I go outside Dhaka?", "ঢাকার বাইরে যাওয়া যাবে?"], ["Is advance needed to confirm booking?", "Booking confirm করতে advance লাগবে?"], ["Can it be decorated for a wedding?", "বিয়ের জন্য সাজানো যাবে?"], ["NO 3D, STILL TASTY 🍔", "3D নেই, তবু মজা 🍔"], ["Smashed fresh · Stacked live", "তাজা স্ম্যাশ · লাইভ সাজানো"], ["Scroll.", "স্ক্রল করুন।"], ["Every layer,", "প্রতিটি স্তর,"], ["on parade", "সারিবদ্ধ"], ["Smashed &", "স্ম্যাশ ও"], ["seared hard", "কড়া সিয়ার"], ["Cheese, tomato,", "চিজ, টমেটো,"], ["crunch", "ক্রাঞ্চ"], ["Top bun,", "উপরের বান,"], ["sesame rain", "তিলের বৃষ্টি"], ["Hot, stacked,", "গরম, সাজানো,"], ["The Original", "দ্য অরিজিনাল"], ["Double Trouble", "ডাবল ট্রাবল"], ["Nothing to", "কিছুই"], ["Find the", "খুঁজুন"], ["Downtown", "ডাউনটাউন"], ["Riverside", "নদীর ধার"], ["Night Market", "নাইট মার্কেট"], ["Hungry?", "ক্ষুধা পেয়েছে?"], ["right now.", "এখনই।"], ["Tell us who you are and which stack you're craving. We'll fire the grill the second you hit the button. ( form — no real order, no real charge.)", "বলুন আপনি কে আর কোন স্ট্যাকটা চাইছেন। বাটন চাপলেই গ্রিল জ্বলে উঠবে। (ডেমো ফর্ম — আসল অর্ডার নয়, আসল চার্জ নয়।)"], ["Ceremonial Grade · Slow Café · Dhaka", "সেরেমনিয়াল গ্রেড · স্লো ক্যাফে · ঢাকা"], ["Scroll to", "স্ক্রল করে"], ["assemble", "সাজান"], ["↔ Drag the drink to turn it", "↔ Drag করে ড্রিংকটা ঘোরান"], ["Three signatures,", "তিনটা signature,"], ["Whisk", "হুইস্ক"], ["Sip", "চুমুক"], ["Every glass of ours is made in three steps — there is no rushing here, that is our ritual.", "আমাদের প্রতিটা গ্লাস তিন ধাপে তৈরি — তাড়াহুড়ো এখানে নেই, এটাই আমাদের ritual।"], ["In Dhaka's rush", "ঢাকার ভিড়ে"], ["a place to slow down", "হওয়ার জায়গা"], ["Matcha Mood began with one small belief — a good drink takes time. In this corner of Gulshan we whisk matcha every morning, pour coffee slowly, and never rush our guests.", "Matcha Mood শুরু হয়েছিল একটা ছোট্ট বিশ্বাস থেকে — ভালো ড্রিংক সময় নেয়। গুলশানের এই কোণাটায় আমরা প্রতিদিন সকালে matcha whisk করি, coffee ধীরে ঢালি, আর অতিথিদের তাড়া দিই না।"], ["Bring a friend,", "বন্ধুকে নিয়ে আসুন,"], ["50% off the second glass", "দ্বিতীয় গ্লাসে 50% ছাড়"], ["Order to take the offer →", "Offer নিতে অর্ডার করুন →"], ["Fill in the form,", "ফর্মটা পূরণ করুন,"], ["Come,", "এসে"], ["take a little", "একটু"], ["Scroll — take the story forward ↓", "Scroll — গল্পটা এগিয়ে নিন ↓"], ["Signature Hot Chocolate", "সিগনেচার হট চকলেট"], ["Order now", "এখনই Order করুন"], ["← Drag to turn · Scroll →", "← Drag করে ঘোরান · Scroll →"], ["02 — Winter Menu", "02 — শীতের মেনু"], ["Three cups,", "তিন কাপ,"], ["three kinds of winter", "তিন রকম শীত"], ["Every cup is made after you order — from melting chocolate to whipping cream, all before your eyes.", "প্রতিটা কাপ অর্ডারের পরেই বানানো হয় — chocolate গলানো থেকে cream ফেটানো পর্যন্ত, সব আপনার চোখের সামনে।"], ["03 — Why Kuyasha", "03 — কেন কুয়াশা"], ["Winter here is", "শীতটা এখানে"], ["a little warmer", "একটু বেশি উষ্ণ"], ["Real Chocolate", "আসল Chocolate"], ["Fresh Cream", "তাজা Cream"], ["Fog-view Seat", "কুয়াশা-ভিউ Seat"], ["Home Delivery", "হোম ডেলিভারি"], ["Buy two cups,", "দুই কাপ কিনলে"], ["the third is free", "তৃতীয়টা ফ্রি"], ["Every day 4pm–7pm, on all winter drinks. Bring your friends, the fog is our responsibility.", "প্রতিদিন বিকেল ৪টা–৭টা, সকল winter drink-এ। বন্ধুদের নিয়ে আসুন, কুয়াশা আমাদের দায়িত্ব।"], ["Take the offer", "Offer-টা নিন"], ["Let the cup reach", "কাপটা আপনার"], ["your door", "দরজায় পৌঁছাক"], ["Fill in the form — your order goes straight to us on WhatsApp. Cash on delivery and bKash both work.", "Form-টা পূরণ করুন — WhatsApp-এ সরাসরি আমাদের কাছে order চলে যাবে। ক্যাশ অন ডেলিভারি আর bKash দুটোই চলবে।"], ["Which drink?", "কোন drink?"], ["Address / note", "ঠিকানা / নোট"], ["Send order on WhatsApp ✦", "WhatsApp-এ Order পাঠান ✦"], ["05 — Guests' words", "05 — অতিথিদের কথা"], ["What Dhaka says", "ঢাকা যা বলছে"], ["Common questions", "সাধারণ প্রশ্ন"], ["Is home delivery available?", "Home delivery পাওয়া যায়?"], ["When is the winter offer?", "Winter offer কখন থাকে?"], ["Can I book a table?", "Table booking করা যায়?"], ["Come sit,", "এসে বসুন,"], ["watch the fog", "কুয়াশা দেখুন"], ["Time", "সময়"], ["Packages", "প্যাকেজ"], ["CUSTOM TRAVEL · SMALL GROUPS · SINCE 2016", "কাস্টম ট্রাভেল · ছোট গ্রুপ · 2016 থেকে"], ["WANDER", "ঘুরে বেড়ান"], ["Sajek", "সাজেক"], ["Saint Martin", "সেন্টমার্টিন"], ["Sundarbans", "সুন্দরবন"], ["↔ Drag to look around", "↔ ড্র্যাগ করে চারদিকে তাকান"], ["This season's", "এই মৌসুমের"], ["Every package includes transport, stay, food and an experienced guide. Dates can be changed to suit you.", "প্রতিটি প্যাকেজে যাতায়াত, থাকা, খাবার আর অভিজ্ঞ গাইড অন্তর্ভুক্ত। তারিখ আপনার সুবিধামতো বদলে নেওয়া যায়।"], ["Why MeghPath", "কেন মেঘপথ"], ["Why", "কেন"], ["Small groups", "ছোট গ্রুপ"], ["Carefully chosen stays", "যত্নে বাছাই থাকা"], ["No hidden costs", "লুকানো খরচ নেই"], ["WhatsApp support", "WhatsApp সাপোর্ট"], ["Season Offer", "মৌসুমের অফার"], ["Winter offer — 15% off for a group of 4", "শীতের অফার — ৪ জনের গ্রুপে ১৫% ছাড়"], ["Book with the offer →", "অফারে বুক করুন →"], ["Journey", "যাত্রা"], ["Fill in the form — your details go straight to our WhatsApp. We will call to confirm date and seats. Only 30% advance, the rest on the day of travel.", "ফর্মটা পূরণ করুন — আপনার তথ্য সরাসরি আমাদের WhatsApp-এ পৌঁছে যাবে। আমরা কল করে তারিখ আর আসন নিশ্চিত করবো। অগ্রিম মাত্র ৩০%, বাকিটা যাত্রার দিন।"], ["Where do you want to go?", "কোথায় যেতে চান?"], ["How many people?", "কতজন?"], ["Possible date", "সম্ভাব্য তারিখ"], ["Travellers", "ভ্রমণকারীরা"], ["How is booking confirmed?", "বুকিং নিশ্চিত হয় কীভাবে?"], ["Can the date be changed?", "তারিখ বদলানো যাবে?"], ["Does it cost more if I go alone?", "একা গেলে কি খরচ বেশি?"], ["Menu & prices", "মেনু ও দাম"], ["Sparkling Mango · Nº 01", "স্পার্কলিং ম্যাংগো · নং 01"], ["of mango", "আমের"], ["See the menu", "মেনু দেখুন"], ["Mango", "ম্যাংগো"], ["Berry", "বেরি"], ["Mint Lime", "মিন্ট লাইম"], ["SCROLL —", "SCROLL করুন —"], ["· DRAG also turns it ↓", "· DRAG করলেও ঘুরবে ↓"], ["01 · Real Fruit", "01 · আসল ফল"], ["Real mango,", "আসল আম,"], ["02 · Berry Blast", "02 · বেরি ব্লাস্ট"], ["of berry", "বেরির"], ["03 · Mint Lime", "03 · মিন্ট লাইম"], ["of mint", "মিন্টের"], ["Not one,", "একটা না,"], ["Why Aamara", "কেন আমারা?"], ["Real fruit pulp", "আসল ফলের পাল্প"], ["Ice-cold delivery", "বরফ-ঠান্ডা ডেলিভারি"], ["Less sugar, more fizz", "কম চিনি, বেশি ফিজ"], ["Event & café supply", "ইভেন্ট ও ক্যাফে সাপ্লাই"], ["What customers say", "কাস্টমাররা যা বলেন"], ["How long does delivery take?", "ডেলিভারি পেতে কতক্ষণ লাগে?"], ["What is the minimum order?", "ন্যূনতম অর্ডার কত?"], ["Is there a sugar-free option?", "চিনি ছাড়া অপশন আছে?"], ["Can I take wholesale?", "হোলসেল নেওয়া যায়?"], ["Flavours", "ফ্লেভার"], ["330ml can · Delivery in Dhaka", "330ml ক্যান · ঢাকায় ডেলিভারি"], ["Infinity pool & spa", "ইনফিনিটি পুল ও স্পা"], ["Private concierge", "প্রাইভেট কনসিয়ার্জ"], ["Sky lounge", "স্কাই লাউঞ্জ"], ["Smart home core", "স্মার্ট হোম কোর"], ["When can I move in?", "কখন উঠতে পারবো?"], ["Is parking included?", "পার্কিং কি অন্তর্ভুক্ত?"], ["Can I customise finishes?", "ফিনিশ কাস্টমাইজ করা যাবে?"], ["Land first", "আগে জমি"], ["Rods & concrete", "রড ও কংক্রিট"], ["Walls & glass", "দেয়াল ও কাচ"], ["Keys & warranty", "চাবি ও ওয়ারেন্টি"], ["Private pool & deck", "প্রাইভেট পুল ও ডেক"], ["Garden first", "আগে বাগান"], ["Glass everywhere", "সবখানে কাচ"], ["Staff wing", "স্টাফ উইং"], ["One-piece shell", "ওয়ান-পিস শেল"], ["Feather light", "পালকের মতো হালকা"], ["Colour that lasts", "রং যা টেকে"], ["Is assembly needed?", "জোড়া লাগাতে হবে কি?"], ["What colours are there?", "কী কী রং আছে?"], ["Delivery time?", "ডেলিভারির সময়?"], ["Frame first", "আগে ফ্রেম"], ["Foam with memory", "মেমোরি ফোম"], ["Fabric, wrapped", "কাপড়ে মোড়া"], ["Cushions last", "শেষে কুশন"], ["Touchless tap", "টাচলেস ট্যাপ"], ["Induction that thinks", "ভাবতে পারা ইনডাকশন"], ["Light that follows", "আলো যা অনুসরণ করে"], ["Storage, mapped", "স্টোরেজ, ম্যাপ করা"], ["Is the leather genuine?", "চামড়া কি আসল?"], ["Care and repair?", "যত্ন ও মেরামত?"], ["Gift wrapping?", "গিফট র‍্যাপিং?"], ["Air pods", "এয়ার পড"], ["238 grams", "238 গ্রাম"], ["Rockered sole", "রকার্ড সোল"], ["Sizes UK 6–13", "সাইজ UK 6–13"], ["Heavy fabric only", "শুধু ভারী কাপড়"], ["Limited drops", "সীমিত ড্রপ"], ["Built to move", "চলার জন্য তৈরি"], ["No restock theatre", "রিস্টকের নাটক নেই"], ["haven", "আশ্রয়"], ["Local guides only", "শুধু স্থানীয় গাইড"], ["Groups of eight, max", "সর্বোচ্চ আটজনের গ্রুপ"], ["Weather-flex plans", "আবহাওয়া-নমনীয় পরিকল্পনা"], ["From the trail", "ট্রেইল থেকে"], ["Above the clouds", "মেঘের উপরে"], ["Desert nights", "মরুভূমির রাত"], ["River light", "নদীর আলো"], ["Northern lights", "উত্তরের আলো"], ["Traveller stories", "ভ্রমণকারীদের গল্প"], ["“The guide knew every stone.”", "“গাইড প্রতিটি পাথর চিনতেন।”"], ["“Eight strangers, one family by day two.”", "“আটজন অপরিচিত, দ্বিতীয় দিনেই এক পরিবার।”"], ["“Best organised trip of my life.”", "“জীবনের সেরা গোছানো ভ্রমণ।”"], ["Is this a real booking site?", "এটি কি আসল বুকিং সাইট?"], ["What fitness level do I need?", "কতটা ফিটনেস দরকার?"], ["Can I customise a route?", "রুট কাস্টমাইজ করা যাবে?"], ["Cabin for Fourteen", "চৌদ্দজনের কেবিন"], ["Global Range", "বিশ্বব্যাপী রেঞ্জ"], ["Private Dining", "প্রাইভেট ডাইনিং"], ["Four-hour callout", "চার ঘণ্টায় হাজির"], ["No queues, no terminals", "লাইন নেই, টার্মিনাল নেই"], ["Crew you will know", "চেনা ক্রু"], ["Is this a real charter company?", "এটি কি আসল চার্টার কোম্পানি?"], ["Which airports?", "কোন কোন এয়ারপোর্ট?"], ["Can I bring pets?", "পোষা প্রাণী নেওয়া যাবে?"], ["Reef at your steps", "দোরগোড়ায় রিফ"], ["Spa under the palms", "পাম গাছের নিচে স্পা"], ["Boats on call", "ডাকলেই নৌকা"], ["Is this a real resort?", "এটি কি আসল রিসোর্ট?"], ["How do guests arrive?", "অতিথিরা কীভাবে আসেন?"], ["Is breakfast included?", "সকালের নাশতা কি অন্তর্ভুক্ত?"], ["Traceable farms", "খোঁজা যায় এমন খামার"], ["Refill, don't landfill", "রিফিল করুন, ল্যান্ডফিল নয়"], ["Skin-first testing", "ত্বক আগে পরীক্ষা"], ["Are products vegan?", "পণ্য কি ভেগান?"], ["Shipping time?", "শিপিংয়ের সময়?"], ["Gold leaf, real", "আসল সোনার পাতা"], ["Clinical calm", "ক্লিনিক্যাল প্রশান্তি"], ["Refillable glass", "রিফিলযোগ্য কাচ"], ["Is this a real brand?", "এটি কি আসল ব্র্যান্ড?"], ["Skin types?", "ত্বকের ধরন?"], ["How long a bottle?", "এক বোতল কতদিন?"], ["Diagnosis first", "আগে ডায়াগনোসিস"], ["Heat with a limit", "সীমার মধ্যে তাপ"], ["Take-home ritual", "বাসায় নেওয়ার রিচুয়াল"], ["Is this a real salon?", "এটি কি আসল স্যালন?"], ["Walk-ins?", "ওয়াক-ইন?"], ["Colour services?", "কালার সেবা?"], ["Recycled silver", "রিসাইকেল করা রুপা"], ["Lifetime polish", "আজীবন পলিশ"], ["Nickel-free", "নিকেল-মুক্ত"], ["Ring sizing?", "আংটির সাইজ?"], ["Tarnish?", "মলিন হয় কি?"], ["Certified stones", "সার্টিফাইড পাথর"], ["Hand-set only", "শুধু হাতে বসানো"], ["Lifetime care", "আজীবন যত্ন"], ["Is this a real atelier?", "এটি কি আসল আতেলিয়ে?"], ["Stone origin?", "পাথরের উৎস?"], ["Resizing?", "রিসাইজিং?"], ["Hallmarked gold", "হলমার্ক করা সোনা"], ["Old-gold exchange", "পুরনো সোনা বদল"], ["Bridal appointments", "ব্রাইডাল অ্যাপয়েন্টমেন্ট"], ["Is this a real jeweller?", "এটি কি আসল জুয়েলারি?"], ["Making charges?", "মজুরি?"], ["Custom orders?", "কাস্টম অর্ডার?"], ["Your name *", "আপনার নাম *"], ["Mobile number *", "মোবাইল নম্বর *"], ["Full address *", "সম্পূর্ণ ঠিকানা *"], ["📞 Call now", "📞 কল করুন"], ["District *", "জেলা *"], ["Quantity / note", "পরিমাণ / নোট"], ["🛒 Cart (", "🛒 কার্ট ("], ["See in pictures", "ছবিতে দেখুন"], ["What buyers say", "ক্রেতারা যা বলছেন"], ["Spices", "মসলা"], ["Baby clothes", "বাচ্চাদের পোশাক"], ["Diapers", "ডায়াপার"], ["Toys", "খেলনা"], ["Winter clothes", "শীতের পোশাক"], ["School clothes", "স্কুল পোশাক"], ["The best for your little one", "আপনার সোনামণির জন্য সেরাটাই"], ["Routine", "রুটিন"], ["By problem", "সমস্যা অনুযায়ী"], ["Understand skin, care", "ত্বক বুঝে যত্ন,"], ["step by step", "ধাপে ধাপে"], ["Choose your problem ↓", "সমস্যা বেছে নিন ↓"], ["Daily 4 steps", "প্রতিদিনের ৪ ধাপ"], ["Cleanser", "ক্লিনজার"], ["Serum", "সিরাম"], ["Moisturiser", "ময়েশ্চারাইজার"], ["Sunscreen", "সানস্ক্রিন"], ["Dry skin", "শুষ্ক ত্বক"], ["Dull skin", "মলিন ত্বক"], ["Acne", "ব্রণ"], ["Makeup", "মেকআপ"], ["Hair", "চুল"], ["Your bag", "আপনার ব্যাগ"], ["Lookbook", "লুকবুক"], ["In colours", "রঙে রঙে"], ["Dress up", "সাজুন"], ["See collection", "কালেকশন দেখুন"], ["Premium collection", "প্রিমিয়াম কালেকশন"], ["Saree", "শাড়ি"], ["Three-piece", "থ্রি-পিস"], ["Bags & shoes", "ব্যাগ ও জুতা"], ["Own design, verified fabric", "নিজস্ব ডিজাইন, যাচাই করা কাপড়"], ["Earbuds", "ইয়ারবাড"], ["Smartwatch", "স্মার্টওয়াচ"], ["Perfume", "পারফিউম"], ["Desk gadget", "ডেস্ক গ্যাজেট"], ["Flash sale", "ফ্ল্যাশ সেল"], ["Compare", "তুলনা"], ["Even if power goes", "কারেন্ট গেলেও"], ["everything will run", "চলবে সবকিছু"], ["See flash sale", "ফ্ল্যাশ সেল দেখুন"], ["⚡ Flash sale", "⚡ ফ্ল্যাশ সেল"], ["Light & power", "লাইট ও পাওয়ার"], ["Audio", "অডিও"], ["Smart devices", "স্মার্ট ডিভাইস"], ["Which one is for you?", "কোনটা আপনার জন্য?"], ["Hair fall, dandruff and rough hair", "চুল পড়া, খুশকি আর রুক্ষ চুলের"], ["one solution", "একটাই সমাধান"], ["What you get with regular use", "নিয়মিত ব্যবহারে যা পাবেন"], ["Pure natural honey", "খাঁটি প্রাকৃতিক মধু"], ["Directly from honey collectors", "সরাসরি মৌয়ালদের কাছ থেকে"], ["Why eat our honey?", "কেন আমাদের মধু খাবেন?"], ["Spotlight", "স্পটলাইট"], ["Consultation", "কনসালটেশন"], ["Home will be beautiful,", "ঘর হবে সুন্দর,"], ["cooking will be easy", "রান্না হবে সহজ"], ["See by room", "ঘর অনুযায়ী দেখুন"], ["Which room are you buying for?", "কোন ঘরের জন্য কিনছেন?"], ["Kitchen", "রান্নাঘর"], ["Living room", "বসার ঘর"], ["Bedroom", "শোবার ঘর"], ["Air fryer 6 litres", "এয়ার ফ্রায়ার ৬ লিটার"], ["Send a photo on WhatsApp", "WhatsApp-এ ছবি পাঠান"], ["Living Room", "লিভিং রুম"], ["Storage", "স্টোরেজ"], ["Sofa", "সোফা"], ["Dining", "ডাইনিং"], ["Benefits", "উপকারিতা"], ["Pure Sundarbans honey", "সুন্দরবনের খাঁটি মধু"], ["Why eat honey every day?", "কেন প্রতিদিন মধু খাবেন?"], ["What buyers said", "ক্রেতারা যা বললেন"], ["What if it's adulterated?", "ভেজাল হলে?"], ["Shirt", "শার্ট"], ["T-shirt", "টি-শার্ট"], ["Jacket", "জ্যাকেট"], ["Blazer", "ব্লেজার"], ["Combo offer", "কম্বো অফার"], ["Premium", "প্রিমিয়াম"], ["Winter's new collection has arrived", "শীতের নতুন কালেকশন এসে গেছে"], ["New collection", "নতুন কালেকশন"], ["Honey", "মধু"], ["Rice", "চাল"], ["Oil", "তেল"], ["Fruit", "ফল"], ["Not market adulteration, pure food from home", "বাজারের ভেজাল নয়, ঘরের খাঁটি খাবার"], ["Oil & ghee", "তেল ও ঘি"], ["Rice & lentils", "চাল ও ডাল"], ["Pure food, sitting at home", "খাঁটি খাবার, ঘরে বসেই"], ["Do your shopping ↓", "বাজার করুন ↓"], ["Today's market", "আজকের বাজার"], ["Why Fresh Basket?", "কেন সতেজ ঝুড়ি?"], ["Premium silk saree for Eid", "ঈদের সাজে প্রিমিয়াম সিল্ক শাড়ি"], ["One look fills the heart", "দেখলেই মন ভরে যাবে"], ["What is special about this saree", "এই শাড়ির বিশেষত্ব"], ["Polarised sunglasses for eye protection", "চোখের সুরক্ষায় পোলারাইজড সানগ্লাস"], ["See clearly even in sun", "রোদেও পরিষ্কার দেখুন"], ["Why take these sunglasses?", "কেন এই সানগ্লাসটি নেবেন?"], ["No more cold this winter!", "এই শীতে ঠান্ডা আর নয়!"], ["Premium padding jacket", "প্রিমিয়াম প্যাডিং জ্যাকেট"], ["Delivery area", "ডেলিভারি এলাকা"], ["Inside Dhaka — delivery ৳60", "ঢাকার ভিতরে — ডেলিভারি ৳৬০"], ["Outside Dhaka (big city) — ৳100", "ঢাকার বাইরে (বড় শহর) — ৳১০০"], ["Other district — ৳120", "অন্য জেলা — ৳১২০"], ["Confirm order", "অর্ডার নিশ্চিত করুন"], ["✅ Confirm order (cash on delivery)", "✅ অর্ডার নিশ্চিত করুন (ক্যাশ অন ডেলিভারি)"], ["Click to order", "অর্ডার করতে ক্লিক করুন"], ["Order form", "অর্ডার ফর্ম"], ["Popular categories", "জনপ্রিয় ক্যাটাগরি"], ["Fill the form to order", "অর্ডার করতে ফর্মটি পূরণ করুন"], ["Choose a package and order", "প্যাকেজ বেছে অর্ডার করুন"], ["Go to order form →", "অর্ডার ফর্মে যান →"], ["Product price", "পণ্যের দাম"], ["Delivery charge", "ডেলিভারি চার্জ"], ["Total (cash on delivery)", "সর্বমোট (ক্যাশ অন ডেলিভারি)"], ["Choose district", "জেলা বাছুন"], ["Dhaka", "ঢাকা"], ["Chattogram", "চট্টগ্রাম"], ["Khulna", "খুলনা"], ["Rajshahi", "রাজশাহী"], ["Sylhet", "সিলেট"], ["Barishal", "বরিশাল"], ["Rangpur", "রংপুর"], ["Mymensingh", "ময়মনসিংহ"], ["Narayanganj", "নারায়ণগঞ্জ"], ["Gazipur", "গাজীপুর"], ["Cumilla", "কুমিল্লা"], ["Cox's Bazar", "কক্সবাজার"], ["Jashore", "যশোর"], ["Bogura", "বগুড়া"], ["Dinajpur", "দিনাজপুর"], ["Tangail", "টাঙ্গাইল"], ["Faridpur", "ফরিদপুর"], ["Noakhali", "নোয়াখালী"], ["Patuakhali", "পটুয়াখালী"], ["Kushtia", "কুষ্টিয়া"], ["Other districts", "অন্যান্য জেলা"], ["Search products...", "পণ্য খুঁজুন..."], ["Search products… e.g. honey, ghee, oil", "পণ্য খুঁজুন… যেমন: মধু, ঘি, তেল"], ["Search gadgets…", "গ্যাজেট খুঁজুন…"], ["Delivery address", "ডেলিভারির ঠিকানা"], ["House, road, area, district", "বাসা, রোড, এলাকা, জেলা"], ["House, road, area…", "বাসা, রোড, এলাকা…"], ["Home/office address", "বাসা/অফিসের ঠিকানা"], ["House/holding, road, area, district", "বাসা/হোল্ডিং, রোড, এলাকা, জেলা"], ["House/holding, road, area, thana", "বাসা/হোল্ডিং, রোড, এলাকা, থানা"], ["Write a message...", "মেসেজ লিখুন..."], ["e.g. Arif Hossain", "যেমন: আরিফ হোসেন"], ["e.g. For wedding, needed by December", "যেমন: বিয়ের জন্য, ডিসেম্বরের মধ্যে লাগবে"], ["e.g. Md. Rahim Uddin", "যেমন: মোঃ রহিম উদ্দিন"], ["e.g. Rafi Hasan", "যেমন: রাফি হাসান"], ["e.g. 2 pieces, red colour", "যেমন: ২টি, লাল রঙ"], ["Which day do you want to come?", "কোন দিন আসতে চান?"]];
+var en2bn={},bn2en={};
+PAIRS.forEach(function(p){if(!p||p[0]===p[1])return;if(!(p[0] in en2bn))en2bn[p[0]]=p[1];if(!(p[1] in bn2en))bn2en[p[1]]=p[0];});
+var current=DEFAULT,observer=null,timer=null;
+function tr(t,lang){return lang==="bn"?(en2bn[t]||null):(bn2en[t]||null);}
+function singleBtn(){return document.querySelector(".ue-langbtn")||document.querySelector("#langBtn");}
+function ensureBtn(){
+  var b=singleBtn();
+  if(!b&&MODE==="single"){
+    b=document.createElement("button");b.type="button";b.className="ue-langbtn";b.id="ueLangV9";
+    var h=document.querySelector("header")||document.querySelector("nav");
+    if(h){var s=h.querySelector(".ue-headslot");
+      if(!s){s=document.createElement("span");s.className="ue-headslot";h.appendChild(s);}
+      s.insertBefore(b,s.firstChild);}
+    else document.body.appendChild(b);
+  }
+  return b;
+}
+function apply(lang){
+  current=lang;
+  if(observer)observer.disconnect();
+  document.documentElement.lang=lang;
+  if(document.body)document.body.classList.toggle("ue-bn",lang==="bn");
+  try{localStorage.setItem("ue-lang",lang);localStorage.setItem("lang",lang);localStorage.setItem("catalog-lang",lang);}catch(e){}
+  try{if(typeof window.ueLang!=="undefined")window.ueLang=lang;}catch(e){}
+  document.querySelectorAll("[data-lang]").forEach(function(b){
+    var on=b.getAttribute("data-lang")===lang;
+    b.classList.toggle("on",on);b.setAttribute("aria-pressed",on?"true":"false");});
+  var sb=singleBtn();
+  if(sb&&MODE==="single"){sb.textContent=lang==="bn"?"EN":"\u09AC\u09BE\u0982\u09B2\u09BE";
+    sb.setAttribute("aria-label",lang==="bn"?"Switch to English":"\u09AC\u09BE\u0982\u09B2\u09BE\u09AF\u09BC \u09A6\u09C7\u0996\u09C1\u09A8");}
+  var tt=tr((document.title||"").trim(),lang);if(tt)document.title=tt;
+  if(document.body){
+    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),nodes=[],n;
+    while((n=walker.nextNode()))nodes.push(n);
+    nodes.forEach(function(node){
+      var el=node.parentElement;if(!el)return;
+      if(el.closest("script,style,noscript,.ue-langbtn,#langBtn,[data-lang],.ue-msgs,.msgs,.chat-log,.chat-msgs"))return;
+      var raw=node.nodeValue,t=raw.trim();if(!t)return;
+      var out=tr(t,lang);
+      if(!out){
+        if(lang==="bn"){
+          if(/^Total:/.test(t))out=t.replace(/^Total:/,"\u09AE\u09CB\u099F:");
+          else if(/\. All rights reserved\.$/.test(t))out=t.replace(/\. All rights reserved\.$/,"\u0964 \u09B8\u09B0\u09CD\u09AC\u09B8\u09CD\u09AC\u09A4\u09CD\u09AC \u09B8\u0982\u09B0\u0995\u09CD\u09B7\u09BF\u09A4\u0964");
+          else{var m=t.match(/^Welcome to (.+)\. Hello Sir\/Madam, how can I help you\?$/);
+            if(m)out=m[1]+"-\u098F \u0986\u09AA\u09A8\u09BE\u0995\u09C7 \u09B8\u09CD\u09AC\u09BE\u0997\u09A4\u09AE\u0964 \u0986\u09AA\u09A8\u09BE\u0995\u09C7 \u0995\u09BF\u09AD\u09BE\u09AC\u09C7 \u09B8\u09BE\u09B9\u09BE\u09AF\u09CD\u09AF \u0995\u09B0\u09A4\u09C7 \u09AA\u09BE\u09B0\u09BF?";}
+        }else{
+          if(/^\u09AE\u09CB\u099F:/.test(t))out=t.replace(/^\u09AE\u09CB\u099F:/,"Total:");
+          else if(/\u0964 \u09B8\u09B0\u09CD\u09AC\u09B8\u09CD\u09AC\u09A4\u09CD\u09AC \u09B8\u0982\u09B0\u0995\u09CD\u09B7\u09BF\u09A4\u0964$/.test(t))out=t.replace(/\u0964 \u09B8\u09B0\u09CD\u09AC\u09B8\u09CD\u09AC\u09A4\u09CD\u09AC \u09B8\u0982\u09B0\u0995\u09CD\u09B7\u09BF\u09A4\u0964$/,". All rights reserved.");
+          else{var m2=t.match(/^(.+)-\u098F \u0986\u09AA\u09A8\u09BE\u0995\u09C7 \u09B8\u09CD\u09AC\u09BE\u0997\u09A4\u09AE\u0964 \u0986\u09AA\u09A8\u09BE\u0995\u09C7 \u0995\u09BF\u09AD\u09BE\u09AC\u09C7 \u09B8\u09BE\u09B9\u09BE\u09AF\u09CD\u09AF \u0995\u09B0\u09A4\u09C7 \u09AA\u09BE\u09B0\u09BF\?$/);
+            if(m2)out="Welcome to "+m2[1]+". Hello Sir/Madam, how can I help you?";}
+        }
+      }
+      if(out&&out!==t)node.nodeValue=raw.replace(t,out);
+    });
+    document.querySelectorAll("[placeholder],[aria-label],[title],[alt]").forEach(function(el){
+      if(el.closest(".ue-langbtn,#langBtn,[data-lang]"))return;
+      ["placeholder","aria-label","title","alt"].forEach(function(a){
+        var v=el.getAttribute(a);if(!v)return;
+        var out=tr(v.trim(),lang);
+        if(out&&out!==v.trim())el.setAttribute(a,out);
+      });
+    });
+  }
+  if(observer&&document.body)observer.observe(document.body,{childList:true,subtree:true,characterData:true});
+}
+function schedule(){clearTimeout(timer);timer=setTimeout(function(){apply(current);},60);}
+if(window.MutationObserver){
+  observer=new MutationObserver(function(records){
+    for(var i=0;i<records.length;i++){var r=records[i];
+      if(r.type==="childList"&&r.addedNodes.length){schedule();return;}
+      if(r.type==="characterData"){var t=(r.target.nodeValue||"").trim();
+        if(tr(t,current)||/^(Total:|\u09AE\u09CB\u099F:)/.test(t)){schedule();return;}}
+    }
+  });
+}
+var btn=ensureBtn();
+if(MODE==="single"&&btn){
+  btn.type="button";
+  btn.onclick=function(ev){if(ev){ev.preventDefault();ev.stopPropagation();}
+    apply(current==="bn"?"en":"bn");};
+}else{
+  document.addEventListener("click",function(ev){
+    var b=ev.target&&ev.target.closest?ev.target.closest("[data-lang]"):null;
+    if(b){var l=b.getAttribute("data-lang");setTimeout(function(){apply(l);},0);}
+  });
+}
+/* enforce default on load (ignore shared localStorage from other sites) */
+if(MODE!=="single"&&document.documentElement.lang!==DEFAULT){
+  var db=document.querySelector('[data-lang="'+DEFAULT+'"]');
+  if(db)db.click();
+}
+apply(DEFAULT);
+document.addEventListener("DOMContentLoaded",function(){ensureBtn();
+  if(MODE==="single"){var b=singleBtn();if(b&&!b.onclick)b.onclick=function(ev){ev.preventDefault();apply(current==="bn"?"en":"bn");};}
+  apply(current);});
+setTimeout(function(){apply(current);},700);
+window.__ueLangV9={apply:apply,get:function(){return current;}};
+})();
+</script>
+<!-- ue-lang-v9:end -->
+<!--v6-stack-start-->
+<style id="v6-stack-css">
+/* v6 float stack (final, authoritative): WhatsApp bottom-right bottom:20px, AI chat directly above bottom:90px, both 58px circles, same right edge */
+html body a.v6-wa,html body a.ue-wa,html body a.wa-float,html body a.wa-btn,html body a.wa,html body a.wabtn,html body a.fab.wa,html body a#wa{position:fixed!important;right:20px!important;bottom:20px!important;left:auto!important;top:auto!important;z-index:99995!important;width:58px!important;height:58px!important;min-width:58px!important;min-height:58px!important;max-width:58px!important;max-height:58px!important;padding:0!important;margin:0!important;box-sizing:border-box!important;border-radius:50%!important;background:#25D366!important;color:#fff!important;display:flex!important;align-items:center!important;justify-content:center!important;box-shadow:0 12px 30px rgba(0,0,0,.3)!important;text-decoration:none!important;transform:none!important}
+html body button.v6-chat,html body button.ue-chatb,html body button.chat-fab,html body button.chat-btn,html body button.chatbtn,html body button.fab.chat,html body button#chatBtn,html body button#chatFab{position:fixed!important;right:20px!important;bottom:90px!important;left:auto!important;top:auto!important;z-index:99995!important;width:58px!important;height:58px!important;min-width:58px!important;min-height:58px!important;max-width:58px!important;max-height:58px!important;padding:0!important;margin:0!important;box-sizing:border-box!important;border-radius:50%!important;color:#fff!important;display:flex!important;align-items:center!important;justify-content:center!important;box-shadow:0 12px 30px rgba(80,60,220,.45)!important;border:0!important;cursor:pointer!important;transform:none!important}
+html body button.v6-chat,html body button.ue-chatb{background:linear-gradient(135deg,#7c4dff,#00b0ff)!important}
+html body a.v6-wa svg,html body a.ue-wa svg,html body a.wa-float svg,html body a.wa-btn svg,html body a.wa svg,html body a.wabtn svg,html body a.fab.wa svg,html body a#wa svg{width:30px!important;height:30px!important;fill:#fff!important;display:block!important;flex:0 0 auto!important;margin:0!important}
+html body button.v6-chat svg,html body button.ue-chatb svg,html body button.chat-fab svg,html body button.chat-btn svg,html body button.chatbtn svg,html body button.fab.chat svg,html body button#chatBtn svg,html body button#chatFab svg{width:29px!important;height:29px!important;fill:#fff!important;display:block!important;flex:0 0 auto!important;margin:0!important}
+html body .ue-chatbox,html body .chat-panel,html body .chat-box,html body .chatbox,html body #chatbox,html body #chatPanel,html body #chatBox,html body div#chat{position:fixed!important;right:20px!important;bottom:160px!important;left:auto!important;top:auto!important;z-index:99996!important;max-width:calc(100vw - 40px)!important}
+html body .v6-chatbox{width:min(320px,calc(100vw - 40px));background:#fff;color:#111;border-radius:18px;box-shadow:0 16px 44px rgba(0,0,0,.3);overflow:hidden;display:none;font-family:system-ui,sans-serif}
+html body .v6-chatbox.open{display:block!important}
+html body .v6-chatbox .v6-hd{background:linear-gradient(135deg,#7c4dff,#00b0ff);color:#fff;padding:13px 16px;font-weight:700;font-size:15px}
+html body .v6-chatbox .v6-msgs{padding:14px;max-height:240px;overflow:auto;font-size:14px;line-height:1.5}
+html body .v6-chatbox .v6-msgs p{background:#f1f1f1;border-radius:12px;padding:9px 12px;margin:8px 0}
+html body .v6-chatbox .v6-msgs p.v6-me{background:#dcf8c6}
+html body .v6-chatbox form{display:flex;border-top:1px solid #eee;margin:0}
+html body .v6-chatbox input{flex:1;border:0;padding:12px;outline:0;min-width:0;font-size:14px}
+html body .v6-chatbox form button{border:0;background:#111;color:#fff;padding:0 16px;cursor:pointer;font-size:14px}
+</style>
+<script id="v6-stack-js">
+(function(){
+var WA_SEL='a.ue-wa,a.wa-float,a.wa-btn,a.wa,a.wabtn,a.fab.wa,a#wa';
+var CH_SEL='button.ue-chatb,button.chat-fab,button.chat-btn,button.chatbtn,button.fab.chat,button#chatBtn,button#chatFab';
+var PANEL_SEL='.ue-chatbox,.chat-panel,.chat-box,.chatbox,#chatbox,#chatPanel,#chatBox,div#chat';
+var WA_GLYPH='<svg viewBox="0 0 24 24" width="30" height="30" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>';
+var MSG_GLYPH='<svg viewBox="0 0 24 24" width="29" height="29" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm-4.5 8.2l1.2-2.4 2.4 1.2-1.2 2.4-2.4-1.2zm9 0l-2.4 1.2-1.2-2.4 2.4-1.2 1.2 2.4zM8 15.5c1 1.2 2.4 1.9 4 1.9s3-.7 4-1.9l1.4 1.1C16.2 18.2 14.2 19.2 12 19.2s-4.2-1-5.4-2.6L8 15.5z"/></svg>';
+function first(sel){return document.querySelector(sel);}
+var wa=first(WA_SEL),chat=first(CH_SEL),panel=first(PANEL_SEL);
+/* escape any transformed/flex container so fixed = viewport, WA bottom / chat above */
+if(wa){wa.classList.add('v6-wa');wa.removeAttribute('data-i18n');if(wa.innerHTML.indexOf('17.472')<0)wa.innerHTML=WA_GLYPH;if(!wa.getAttribute('aria-label'))wa.setAttribute('aria-label','WhatsApp');document.body.appendChild(wa);}
+if(chat){chat.classList.add('v6-chat');chat.removeAttribute('data-i18n');if(!chat.querySelector('svg'))chat.innerHTML=MSG_GLYPH;if(!chat.getAttribute('aria-label'))chat.setAttribute('aria-label','AI chat');document.body.appendChild(chat);}
+if(panel&&panel.parentNode!==document.body)document.body.appendChild(panel);
+/* wire the stack added to sites that had none */
+var box=document.getElementById('v6ChatBox');
+if(box&&chat&&chat.hasAttribute('data-v6-added')){
+  var NAME=(document.title||'').split(/[\u2014\-|\u00b7]/)[0].trim()||'Our Site';
+  var greet=document.getElementById('v6Greet'),form=document.getElementById('v6ChatForm'),msgs=box.querySelector('.v6-msgs');
+  function isBn(){return (document.documentElement.lang||'').indexOf('bn')===0||document.body.classList.contains('ue-bn')||document.body.classList.contains('bn')||window.ueLang==='bn';}
+  function refresh(){if(greet)greet.textContent=isBn()?(NAME+'-\u098f \u0986\u09aa\u09a8\u09be\u0995\u09c7 \u09b8\u09cd\u09ac\u09be\u0997\u09a4\u09ae\u0964 \u0986\u09aa\u09a8\u09be\u0995\u09c7 \u0995\u09bf\u09ad\u09be\u09ac\u09c7 \u09b8\u09be\u09b9\u09be\u09af\u09cd\u09af \u0995\u09b0\u09a4\u09c7 \u09aa\u09be\u09b0\u09bf?'):('Welcome to '+NAME+'. Hello Sir/Madam, how can I help you?');}
+  chat.addEventListener('click',function(){refresh();box.classList.toggle('open');});
+  if(form)form.addEventListener('submit',function(ev){ev.preventDefault();var inp=form.querySelector('input');if(!inp||!inp.value.trim())return;
+    var me=document.createElement('p');me.className='v6-me';me.textContent=inp.value.trim();msgs.appendChild(me);inp.value='';
+    setTimeout(function(){var r=document.createElement('p');r.textContent=isBn()?'\u098f\u0987 \u09b8\u09be\u0987\u099f\u099f\u09bf \u09ac\u09b0\u09cd\u09a4\u09ae\u09be\u09a8\u09c7 \u09b2\u09be\u0987\u09ad \u09a8\u09c7\u0987\u0964 \u09b2\u09be\u0987\u09ad \u09b9\u09b2\u09c7 \u098f\u0987 \u099a\u09cd\u09af\u09be\u099f\u09ac\u099f\u09c7 \u0995\u09a5\u09be \u09ac\u09b2\u09a4\u09c7 \u09aa\u09be\u09b0\u09ac\u09c7\u09a8\u0964':'This site is not live yet. You will be able to chat here once it goes live.';msgs.appendChild(r);msgs.scrollTop=msgs.scrollHeight;},400);
+    msgs.scrollTop=msgs.scrollHeight;});
+  refresh();
+  document.addEventListener('click',function(){setTimeout(refresh,60);});
+  if(window.MutationObserver){var mo=new MutationObserver(refresh);mo.observe(document.documentElement,{attributes:true,attributeFilter:['lang']});mo.observe(document.body,{attributes:true,attributeFilter:['class']});}
+}
+})();
+</script>
+<!--v6-stack-end-->
+<!-- ue-headv10: header order — desktop logo | centred menu | cart, language, CTA far right;
+     mobile logo left, cart + language left of hamburger, hamburger far right.
+     Fixes injected .ue-headslot appended after the CTA (or into hero/footer) pushing CTA inward. -->
+<style id="ue-headv10-css">
+.ue-h10-row{gap:clamp(14px,2.5vw,32px)}
+.ue-h10-row:not(.ue-h10-grid){display:flex!important;align-items:center}
+.ue-h10-logo{order:1;flex:0 1 auto;min-width:0;margin-right:0!important}
+.ue-h10-logo small,.ue-h10-logo .ue-h10-loc{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.ue-h10-grid .ue-h10-logo{text-align:left}
+.ue-h10-search{order:2;flex:1 1 auto;min-width:0}
+.ue-h10-menu{order:3;flex:0 1 auto;flex-wrap:nowrap;white-space:nowrap;gap:clamp(18px,2.6vw,36px)}
+.ue-h10-hasmenu:not(.ue-h10-hassearch) .ue-h10-menu{margin-inline:auto!important}
+.ue-h10-hassearch .ue-h10-menu{margin-inline:0!important}
+.ue-h10-right{order:4;display:flex!important;align-items:center;gap:10px;flex:0 0 auto;margin-left:auto}
+.ue-h10-hasmenu:not(.ue-h10-hassearch) .ue-h10-right{margin-left:0}
+.ue-h10-slot{order:4;display:flex;align-items:center;gap:10px;flex:0 0 auto;margin:0!important}
+.ue-h10-slot:empty{display:none}
+.ue-h10-slot .ue-cartbtn{order:1;margin:0!important}
+.ue-h10-slot .ue-langbtn{order:2;margin:0!important}
+.ue-h10-slot .ue-burger{order:3;margin:0!important}
+.ue-h10-right .ue-h10-slot{order:1}
+.ue-h10-right .ue-h10-cart{order:0}
+.ue-h10-right .ue-h10-lang{order:2}
+.ue-h10-right .ue-h10-cta{order:3}
+.ue-h10-right .ue-h10-burger{order:4}
+.ue-h10-cart{order:4;flex:0 0 auto;margin:0!important}
+.ue-h10-lang{order:5;flex:0 0 auto;margin:0!important}
+.ue-h10-cta{order:6;flex:0 0 auto;white-space:nowrap;margin:0!important}
+.ue-h10-burger{order:7;flex:0 0 auto;margin:0!important}
+.ue-h10-row>.ue-h10-slot,.ue-h10-row>.ue-h10-cart,.ue-h10-row>.ue-h10-lang,.ue-h10-row>.ue-h10-cta{margin-left:0}
+.ue-h10-row:not(.ue-h10-hasmenu):not(.ue-h10-hassearch)>.ue-h10-slot:first-of-type{margin-left:auto!important}
+.ue-h10-hasnativ .ue-h10-slot .ue-burger{display:none!important}
+.ue-h10-landing{position:relative}
+.ue-h10-landing .ue-h10-slot{position:absolute;right:12px;top:50%;transform:translateY(-50%)}
+@media(min-width:901px){
+ .ue-h10-slot .ue-burger{display:none!important}
+}
+@media(max-width:1150px){
+ .ue-h10-menu{gap:16px}
+ .ue-h10-logo small,.ue-h10-logo .ue-h10-loc{letter-spacing:.22em!important}
+}
+@media(max-width:900px){
+ .ue-h10-row{gap:10px}
+ .ue-h10-logo{margin-right:auto!important;max-width:54vw}
+ .ue-h10-logo small,.ue-h10-logo .ue-h10-loc{font-size:7.5px!important;letter-spacing:.16em!important;max-width:46vw}
+ .ue-h10-hasburger .ue-h10-cta{display:none!important}
+ .ue-h10-right{gap:8px;margin-left:auto}
+ .ue-h10-slot{gap:8px}
+ .ue-h10-slot .ue-cartbtn{padding:8px 10px!important}
+ .ue-h10-slot .ue-langbtn{padding:6px 10px!important}
+ .ue-h10-lang button{padding:6px 8px!important}
+ .ue-h10-landing{padding-inline:96px!important}
+}
+</style>
+<script id="ue-headv10-js">
+(function(){
+function q(s,r){return (r||document).querySelector(s);}
+function qa(s,r){return [].slice.call((r||document).querySelectorAll(s));}
+function tag(el,cls){if(el&&!el.classList.contains(cls))el.classList.add(cls);}
+function home(){
+ try{
+  var bar=null,cands=qa('header,nav');
+  for(var i=0;i<cands.length;i++){var c=cands[i];
+    if(c.closest('footer')||c.classList.contains('mobile-menu'))continue;
+    if(q('.logo,.brand',c)||(q('.burger,#burger,#hamburger',c)&&q('a',c))){bar=c;break;}}
+  var slots=qa('.ue-headslot'),slot=null,ueLang=q('.ue-langbtn'),ueCart=q('.ue-cartbtn'),ueBurger=q('.ue-burger');
+  for(var si=0;si<slots.length;si++){if(slots[si].children.length){slot=slots[si];break;}}
+  if(!slot)slot=slots[0]||null;
+  slots.forEach(function(x){if(x!==slot&&!x.children.length)x.remove();});
+  if(!bar){ /* landing pages: no header/menu — language top-right of announcement bar */
+    var tb=q('.topbar'); if(!tb||!slot)return;
+    tag(tb,'ue-h10-landing');tag(slot,'ue-h10-slot');
+    if(slot.parentNode!==tb)tb.appendChild(slot);
+    if(ueLang&&ueLang.parentNode!==slot)slot.appendChild(ueLang);
+    return;
+  }
+  var row=q('.hin,.hwrap,.wrap.nav',bar)||q('nav#nav',bar)||bar;
+  if(row===bar&&bar.tagName==='HEADER'){var inner=q(':scope > nav#nav',bar);if(inner)row=inner;}
+  tag(bar,'ue-h10-bar');tag(row,'ue-h10-row');
+  if(getComputedStyle(row).display==='grid')tag(row,'ue-h10-grid');
+  var logo=q('.logo,.brand',bar);tag(logo,'ue-h10-logo');
+  if(logo&&!q('small',logo)){var loc=q('span',logo);
+    if(loc&&loc.textContent.trim().length>3&&!/^.$/.test(loc.textContent.trim()))tag(loc,'ue-h10-loc');}
+  var menu=q('nav.main,nav.desk,nav.links,nav.menu,nav#mainNav,.navlinks,.nav-links',bar);
+  if(menu&&(menu.classList.contains('mobile-menu')||menu.id==='menu'))menu=null;
+  tag(menu,'ue-h10-menu');
+  var search=q('.search,.searchbox',row);tag(search,'ue-h10-search');
+  var right=q('.head-right,.head-r,.nav-right,.hbtns,.hicons',bar);tag(right,'ue-h10-right');
+  var cta=q('.ue-h10-cta',bar)||q('a.head-cta,a.book-btn,a.hcta,a.cta,a.callb,a.call',bar)||q('.nav-right a.btn',bar)||(menu?q('a.btn,a.cta',menu):null);
+  tag(cta,'ue-h10-cta');
+  var lang=q('.lang,.lang-toggle,#langBtn',bar);tag(lang,'ue-h10-lang');
+  var cart=q('a.cart,button.cart-btn,.cartb,.cartbtn',bar)||q('.hicons button:not(.burger)',bar);tag(cart,'ue-h10-cart');
+  var burger=q('.burger,#burger,#hamburger',bar);tag(burger,'ue-h10-burger');
+  row.classList.toggle('ue-h10-hasmenu',!!menu);
+  row.classList.toggle('ue-h10-hassearch',!!search);
+  row.classList.toggle('ue-h10-hasburger',!!(burger||ueBurger));
+  row.classList.toggle('ue-h10-hasnativ',!!burger);
+  /* CTA trapped inside the menu goes to the far-right cluster */
+  if(cta&&menu&&menu.contains(cta)){var host=right||row;
+    if(burger&&burger.parentNode===host)host.insertBefore(cta,burger);else host.appendChild(cta);}
+  /* native language/cart trapped outside the right cluster: re-home (tolerate mobile polish order) */
+  var mobile=window.matchMedia('(max-width:900px)').matches;
+  if(lang&&right&&lang.parentNode!==right&&!(mobile&&bar.contains(lang))){
+    if(cta&&cta.parentNode===right)right.insertBefore(lang,cta);
+    else if(burger&&burger.parentNode===right)right.insertBefore(lang,burger);
+    else right.appendChild(lang);}
+  if(burger&&right&&burger.parentNode!==right&&!(mobile&&bar.contains(burger)))right.appendChild(burger);
+  /* injected slot: cart + language (+ injected burger) just left of CTA / hamburger */
+  if(!slot&&(ueLang||ueCart||ueBurger)){slot=document.createElement('span');slot.className='ue-headslot';}
+  if(slot){
+    tag(slot,'ue-h10-slot');
+    var want=[ueCart,ueLang,ueBurger].filter(Boolean);
+    if(want.some(function(el){return el.parentNode!==slot;})||want.some(function(el,i){return slot.children[i]!==el;}))
+      want.forEach(function(el){slot.appendChild(el);});
+    var host2=right||row,anchor=null;
+    if(right){
+      anchor=(lang&&lang.parentNode===right)?lang:((cta&&cta.parentNode===right)?cta:((burger&&burger.parentNode===right)?burger:null));
+      /* native cart already left of language: slot (language) after it, before CTA/burger */
+      if(cart&&cart.parentNode===right&&!ueCart)anchor=(cta&&cta.parentNode===right)?cta:((burger&&burger.parentNode===right)?burger:null);
+    }else{
+      anchor=(lang&&lang.parentNode===row)?lang:((cta&&cta.parentNode===row)?cta:((burger&&burger.parentNode===row)?burger:null));
+      if(cart&&cart.parentNode===row&&!ueCart)anchor=(cta&&cta.parentNode===row)?cta:((burger&&burger.parentNode===row)?burger:null);
+    }
+    if(slot.parentNode!==host2||(anchor&&slot.nextElementSibling!==anchor&&anchor.previousElementSibling!==slot)){
+      if(anchor)host2.insertBefore(slot,anchor);else host2.appendChild(slot);}
+  }
+  if(right){var rank=function(el){return el.classList.contains('ue-h10-cart')?0:
+      el.classList.contains('ue-h10-slot')?1:el.classList.contains('ue-h10-lang')?2:
+      el.classList.contains('ue-h10-cta')?3:el.classList.contains('ue-h10-burger')?4:2.5;};
+    var kids=[].slice.call(right.children),sorted=kids.slice().sort(function(a,b){return rank(a)-rank(b);});
+    if(sorted.some(function(el,i){return kids[i]!==el;}))sorted.forEach(function(el){right.appendChild(el);});}
+ }catch(e){}
+}
+home();
+document.addEventListener('DOMContentLoaded',home);
+setTimeout(home,500);setTimeout(home,1600);
+document.addEventListener('click',function(){setTimeout(home,190);});
+setInterval(home,1400);
+})();
+</script>
+<!-- ue-clickfix-v1: every button/link visibly clickable; decorative layers never block -->
+<style id="ue-clickfix-css">
+html{scroll-behavior:smooth}
+section[id],div[id],article[id]{scroll-margin-top:92px}
+a,button,[onclick],[role="button"],summary,label[for],select,input[type="submit"],input[type="button"],input[type="checkbox"],input[type="radio"],.uep-open,.cat,.pkg{cursor:pointer!important}
+button:disabled,a[aria-disabled="true"]{cursor:not-allowed!important;opacity:.55}
+a,button,[onclick],[role="button"],summary{transition:filter .18s ease,opacity .18s ease,transform .18s ease,box-shadow .18s ease,text-decoration-color .18s ease}
+@media(hover:hover){
+a:hover,button:hover,[onclick]:hover,[role="button"]:hover,summary:hover{filter:brightness(1.16) saturate(1.07)}
+button:hover,a.btn:hover,a.cta:hover,[class*="btn"]:hover,[class*="Btn"]:hover{transform:translateY(-1px)}
+a:not(.btn):not(.cta):not(.logo):not(.ue-wa):not(.v6-wa):not(.wa-float):not(.wa-btn):hover{text-decoration:underline;text-underline-offset:3px}
+.uep-open:hover{filter:brightness(1.08)}
+}
+button:active,a.btn:active,a.cta:active,[onclick]:active{transform:translateY(0) scale(.98)}
+a:focus-visible,button:focus-visible,[onclick]:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+/* decorative / text-only layers must never swallow clicks */
+.shade,.hero-shade,.scene-shade,.stage .shade,.offer .shade,.scene .shade,.scrim,.veil,.grain,.noise,.vignette,.sheen,.glow,.floor-glow,.posterbg,.scene-bg,.hero-img,.marquee,.ue-marquee,.scrollhint,.scroll-hint,.scene-hint,.draghint,.drag-hint,.drag-note,.dragtip,.hint,.toast,#toast,.ue-fly,.fly,.progress .fill,.progress b,.rail .fill,#rail .fill,.ghost,.ghost-word,.ghostnum,.bgword,.giant,.ambient,#ambient,.caption,.scroll-hint,.hero::before,.hero::after,.offer::before,.offer::after,.offer .in::before,.stage::before,.hero-basic .hero-img::after,.pin::after,.video-frame::after{pointer-events:none!important}
+/* closed panels/drawers must not block the page edge; open ones receive clicks */
+.ue-drawer,.drawer,.ue-menu,.ue-chatbox,.v6-chatbox,.chatbox,.chat-panel,.chat-box,.mmenu,.mobile-menu,.mobilemenu{pointer-events:none}
+.ue-drawer.open,.drawer.open,.ue-menu.open,.ue-chatbox.open,.v6-chatbox.open,.chatbox.open,.chat-panel.open,.chat-panel.show,.chat-box.open,.mmenu.open,.mobile-menu.open,.mobilemenu.open,.ue-chatbox.on,.chatbox.on,.chat-panel.on,.chat-box.on,.drawer.on,.ue-drawer.on,.mobile-menu.on{pointer-events:auto}
+/* loader can never trap the page if its script fails */
+#loader,.loader,.preloader{animation:ueClickfixLoader .6s ease 4.5s forwards}
+@keyframes ueClickfixLoader{to{opacity:0;visibility:hidden;pointer-events:none}}
+#ue-clickfix-toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,16px);z-index:100001;background:#141414;color:#fff;padding:12px 20px;border-radius:999px;font:600 14px system-ui,sans-serif;box-shadow:0 12px 32px rgba(0,0,0,.35);opacity:0;visibility:hidden;transition:.25s;pointer-events:none;max-width:calc(100vw - 32px);text-align:center}
+#ue-clickfix-toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}a,button,[onclick]{transition:none}}
+</style>
+<script id="ue-clickfix-js">
+/* ue-clickfix-v1: verify-or-fallback. Existing handlers run first; this layer
+   only acts when a click produced no visible effect, so working buttons,
+   carts, chat and menus are never double-triggered. */
+(function(){
+"use strict";
+if(window.__ueClickfix)return;window.__ueClickfix=1;
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return [].slice.call((r||document).querySelectorAll(s))}
+var toastEl=null,toastT=null;
+function toast(msg){
+  if(!toastEl){toastEl=document.createElement('div');toastEl.id='ue-clickfix-toast';toastEl.setAttribute('role','status');document.body.appendChild(toastEl);}
+  toastEl.textContent=msg;toastEl.classList.add('show');
+  clearTimeout(toastT);toastT=setTimeout(function(){toastEl.classList.remove('show')},2600);
+}
+function bn(){return /[\u0980-\u09FF]/.test(document.body?document.body.textContent.slice(0,400):'')||document.documentElement.lang==='bn'}
+function scrollToEl(el){if(el)el.scrollIntoView({behavior:'smooth',block:'start'});}
+/* ---- duplicate floaters: keep the topmost (last in DOM), hide buried copies ---- */
+function dedupe(sel){
+  var els=$$(sel).filter(function(e){return e.offsetParent!==null||getComputedStyle(e).position==='fixed'});
+  if(els.length<2)return 0;
+  els.slice(0,-1).forEach(function(e){e.style.display='none';e.setAttribute('aria-hidden','true');e.tabIndex=-1;});
+  return els.length-1;
+}
+function dedupeAll(){
+  dedupe('button.ue-chatb,button.chat-btn,button.chatbtn,button.chat-fab,button#chatBtn,button#chatFab');
+  dedupe('a.ue-wa,a.wa-float,a.wa-btn');
+}
+/* ---- fitting section for a dead/missing anchor ---- */
+var KEYMAP=[
+ [/collection|shop|product|menu|lineup|catalog|models|residences|পণ্য|কালেকশন|মেনু/i,'#collection,#products,#shop,#menu,#lineup,#models,#Models,#showroom,#Residences,#Notes,.ue-products,section .card,section article'],
+ [/journal|story|about|amenities|performance|specs|ingredients|why/i,'#story,#about,#why,#ingredients,#Models,#Residences,#Notes,section.block'],
+ [/location|contact|visit|enquire|order|book|reserve|যোগাযোগ|অর্ডার/i,'#contact,#enquire,#order,#book,#visit,form'],
+ [/faq|question/i,'#faq,.faq'],
+ [/home|top|হোম/i,'#top,body']
+];
+function fittingTarget(text,href){
+  var hay=(text||'')+' '+(href||'');
+  for(var i=0;i<KEYMAP.length;i++){if(KEYMAP[i][0].test(hay)){var el=$(KEYMAP[i][1]);if(el)return el;}}
+  return $('form')||$('section')||document.body;
+}
+/* ---- state snapshots for verify-or-fallback ---- */
+function panelState(){
+  return $$('.ue-chatbox,.v6-chatbox,.chatbox,.chat-panel,.chat-box,#chatbox,#chatPanel,#v6ChatBox,.ue-menu,.mobile-menu,.mobilemenu,.mmenu,#menu,.menu,.ue-drawer,.drawer,#drawer,.ue-cartbtn b,.cartn,.cart-badge,#cartBadge')
+    .map(function(e){return e.className+'|'+(e.getAttribute('style')||'')+'|'+e.textContent.trim().slice(0,24)}).join('~');
+}
+var before=null;
+document.addEventListener('click',function(ev){
+  var t=ev.target;
+  before={state:panelState(),hash:location.hash};
+  /* dead anchor: handle in capture so the browser does not just jump to top */
+  var a=t.closest?t.closest('a[href]'):null;
+  if(a){
+    var href=(a.getAttribute('href')||'').trim();
+    if(href==='#'||href===''||(href.charAt(0)==='#'&&href.length>1&&!document.getElementById(href.slice(1))&&!a.hasAttribute('data-ue-legal'))){
+      ev.preventDefault();
+      var target=(href==='#'||href==='')&&/logo|home|হোম/i.test((a.className||'')+' '+a.textContent)?(document.getElementById('top')||document.body):fittingTarget(a.textContent,href);
+      if(target===document.body)window.scrollTo({top:0,behavior:'smooth'});else scrollToEl(target);
+      before.handled=true;
+    }
+  }
+},true);
+document.addEventListener('click',function(ev){
+  var t=ev.target,snap=before;before=null;
+  if(!t.closest)return;
+  /* let existing handlers + microtasks settle, then verify an effect happened */
+  setTimeout(function(){
+    var changed=!snap||snap.handled||panelState()!==snap.state||location.hash!==snap.hash;
+    var btn=t.closest('button,a,[onclick]');
+    if(!btn)return;
+    var label=(btn.textContent||btn.getAttribute('aria-label')||'').trim();
+    /* chat toggle that did nothing -> toggle the panel ourselves */
+    if(btn.matches('button.ue-chatb,button.chat-btn,button.chatbtn,button.chat-fab,button#chatBtn,button#chatFab,.v6-chat')){
+      if(!changed){var p=$('#v6ChatBox,.ue-chatbox,.chatbox,.chat-panel,.chat-box,#chatbox');if(p){p.classList.toggle('open');p.classList.toggle('show',p.classList.contains('open'));}}
+      return;
+    }
+    /* burger that did nothing -> toggle a menu ourselves */
+    if(btn.matches('.burger,.ue-burger,.hamburger,.menu-btn,.nav-toggle,#burger,[aria-label="Menu"],[aria-label="মেনু"]')){
+      if(!changed){var m=$('.mobile-menu,.mobilemenu,.mmenu,.ue-menu,#menu,#mobileMenu,nav');if(m)m.classList.toggle('open');}
+      return;
+    }
+    /* add-to-cart / booking card button that did nothing */
+    if(btn.matches('.ue-add,.uep-add')&&!/close/i.test(label)){
+      if(!changed){
+        if(/book|viewing|test drive|বুকিং|দেখার/i.test(label)){scrollToEl($('form'));toast(bn()?'বুকিং ফর্মে যাচ্ছি':'Taking you to the booking form');}
+        else{
+          $$('.ue-cartbtn b,.cartn,.cart-badge,#cartBadge').forEach(function(b){var n=parseInt(b.textContent,10);if(!isNaN(n))b.textContent=n+1;});
+          toast(bn()?'কার্টে যোগ হয়েছে ✓':'Added to cart ✓');
+        }
+      }
+      return;
+    }
+    /* search button with a sibling input */
+    if(/^(খুঁজুন|search)$/i.test(label)){
+      var wrap=btn.parentElement,inp=wrap?wrap.querySelector('input'):null;
+      if(inp&&typeof window.doSearch==='function'){window.doSearch(inp.value);scrollToEl($('#products,#shop,section'));}
+      else if(inp)toast((bn()?'খোঁজা হচ্ছে: ':'Searching: ')+inp.value);
+      return;
+    }
+    /* empty chat send / invalid form submit: give visible feedback */
+    var form=btn.closest('form');
+    if(form&&(btn.type==='submit'||btn.classList.contains('send'))){
+      var inp2=form.querySelector('input[type="text"],input:not([type]),textarea');
+      var isChat=/chat/i.test((form.className||'')+' '+(form.id||''))||btn.classList.contains('send');
+      if(isChat&&inp2&&!inp2.value.trim()){toast(bn()?'আগে একটি মেসেজ লিখুন':'Please write a message first');if(inp2.focus)inp2.focus();}
+      else if(!isChat&&form.checkValidity&&!form.checkValidity()){toast(bn()?'অনুগ্রহ করে প্রয়োজনীয় তথ্য পূরণ করুন':'Please fill in the required fields');}
+    }
+  },30);
+},false);
+/* ---- pointer-events repair, re-checked as scroll scenes animate ---- */
+function repairPointerEvents(){
+  /* interactive elements trapped under a pointer-events:none ancestor,
+     but only while that ancestor is actually visible */
+  $$('a,button,input,select,textarea,[onclick]').forEach(function(el){
+    var node=el.parentElement,trapped=false,visible=true;
+    while(node&&node!==document.body){
+      var cs=getComputedStyle(node);
+      if(cs.pointerEvents==='none')trapped=true;
+      if(parseFloat(cs.opacity)<0.05||cs.visibility==='hidden'||cs.display==='none')visible=false;
+      node=node.parentElement;
+    }
+    if(trapped&&visible&&getComputedStyle(el).pointerEvents==='none'){el.style.pointerEvents='auto';el.dataset.ueFixPE='1';}
+    else if(el.dataset.ueFixPE&&(!trapped||!visible)){el.style.pointerEvents='';delete el.dataset.ueFixPE;}
+  });
+  /* invisible full-screen layers must not intercept clicks (candidates cached) */
+  repairPointerEvents.n=(repairPointerEvents.n||0)+1;
+  if(!repairPointerEvents.layers||repairPointerEvents.n%6===0){
+    repairPointerEvents.layers=$$('div,section,span').filter(function(el){
+      if(!el.className&&!el.id)return false;
+      var cs=getComputedStyle(el);
+      return cs.position==='absolute'||cs.position==='fixed';
+    });
+  }
+  repairPointerEvents.layers.forEach(function(el){
+    if(!el.isConnected)return;
+    var cs=getComputedStyle(el);
+    var r=el.getBoundingClientRect();
+    if(r.width<innerWidth*0.5||r.height<innerHeight*0.5)return;
+    if(el.querySelector('a,button,input,select,textarea,form'))return;
+    if(parseFloat(cs.opacity)<0.05&&cs.pointerEvents!=='none'){el.style.pointerEvents='none';el.dataset.ueFixLayer='1';}
+    else if(el.dataset.ueFixLayer&&parseFloat(cs.opacity)>=0.05){el.style.pointerEvents='';delete el.dataset.ueFixLayer;}
+  });
+}
+function init(){
+  dedupeAll();
+  repairPointerEvents();
+  setInterval(repairPointerEvents,900);
+  var tick=false;
+  addEventListener('scroll',function(){if(!tick){tick=true;setTimeout(function(){tick=false;repairPointerEvents();},160);}},{passive:true});
+  /* loader failsafe */
+  setTimeout(function(){$$('#loader,.loader,.preloader').forEach(function(e){e.style.opacity='0';e.style.visibility='hidden';e.style.pointerEvents='none';});},4600);
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(init,60);});
+else setTimeout(init,60);
+})();
+</script>
+</body></html>
