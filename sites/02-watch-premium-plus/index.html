@@ -268,10 +268,10 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
 
     <div class="stage" id="stage" aria-label="Drag left or right to rotate the watch">
       <div class="watch3d" id="watch3d">
-        <img class="watch-img" data-model="0" data-frame="front" src="assets/watch-noir.webp" alt="Éclipse Noir black and gold tourbillon watch">
-        <img class="watch-img" data-model="0" data-frame="angle" src="assets/watch-noir-angle.webp" alt="Éclipse Noir side angle">
-        <img class="watch-img" data-model="1" data-frame="front" src="assets/watch-argent.webp" alt="Argent Lune silver tourbillon watch">
-        <img class="watch-img" data-model="2" data-frame="front" src="assets/watch-or.webp" alt="Or Royal gold tourbillon watch">
+        <img loading="lazy" decoding="async" class="watch-img" data-model="0" data-frame="front" src="assets/watch-noir.webp" alt="Éclipse Noir black and gold tourbillon watch">
+        <img loading="lazy" decoding="async" class="watch-img" data-model="0" data-frame="angle" src="assets/watch-noir-angle.webp" alt="Éclipse Noir side angle">
+        <img loading="lazy" decoding="async" class="watch-img" data-model="1" data-frame="front" src="assets/watch-argent.webp" alt="Argent Lune silver tourbillon watch">
+        <img loading="lazy" decoding="async" class="watch-img" data-model="2" data-frame="front" src="assets/watch-or.webp" alt="Or Royal gold tourbillon watch">
       </div>
     </div>
 
@@ -313,13 +313,13 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
     <p>প্রতিটি ZAMAN ঘড়ি সীমিত সংস্করণে তৈরি, সিরিয়াল নম্বরসহ। পছন্দের মডেলটি WhatsApp-এ জানান, আমরা প্রাইভেট ভিউয়িংয়ের ব্যবস্থা করবো।</p>
   </div>
   <div class="cards">
-    <article class="card reveal"><div class="ph"><img src="assets/watch-noir.webp" alt="Éclipse Noir"></div>
+    <article class="card reveal"><div class="ph"><img loading="lazy" decoding="async" src="assets/watch-noir.webp" alt="Éclipse Noir"></div>
       <div class="bd"><h3>Éclipse Noir 41</h3><p class="sub">Black dial · 18K gold case · tourbillon · black alligator strap</p>
       <div class="pr"><b>৳4,85,000</b><a class="wa-link" target="_blank" href="https://wa.me/8801620554838?text=আমি%20Éclipse%20Noir%2041%20সম্পর্কে%20জানতে%20চাই">WhatsApp →</a></div></div></article>
-    <article class="card reveal"><div class="ph"><img src="assets/watch-argent.webp" alt="Argent Lune"></div>
+    <article class="card reveal"><div class="ph"><img loading="lazy" decoding="async" src="assets/watch-argent.webp" alt="Argent Lune"></div>
       <div class="bd"><h3>Argent Lune 40</h3><p class="sub">Silver dial · polished steel · tourbillon · navy leather strap</p>
       <div class="pr"><b>৳3,65,000</b><a class="wa-link" target="_blank" href="https://wa.me/8801620554838?text=আমি%20Argent%20Lune%2040%20সম্পর্কে%20জানতে%20চাই">WhatsApp →</a></div></div></article>
-    <article class="card reveal"><div class="ph"><img src="assets/watch-or.webp" alt="Or Royal"></div>
+    <article class="card reveal"><div class="ph"><img loading="lazy" decoding="async" src="assets/watch-or.webp" alt="Or Royal"></div>
       <div class="bd"><h3>Or Royal 41</h3><p class="sub">Champagne dial · full 18K gold · tourbillon · tan alligator strap</p>
       <div class="pr"><b>৳6,25,000</b><a class="wa-link" target="_blank" href="https://wa.me/8801620554838?text=আমি%20Or%20Royal%2041%20সম্পর্কে%20জানতে%20চাই">WhatsApp →</a></div></div></article>
   </div>
@@ -1063,7 +1063,7 @@ function buildProduct(){
  var overlay=document.createElement('div');overlay.className='uep-overlay';overlay.hidden=true;
  overlay.innerHTML='<div class="uep-card" role="dialog" aria-modal="true">'
   +'<button type="button" class="uep-close" aria-label="Close">\u2715</button>'
-  +'<div class="uep-media"><img alt=""></div>'
+  +'<div class="uep-media"><img loading="lazy" decoding="async" alt=""></div>'
   +'<div class="uep-body"><button type="button" class="uep-back">\u2190 '+(bn?'ফিরে যান':'Back')+'</button>'
   +'<h2></h2><p class="uep-price"></p><p class="uep-desc"></p><ul class="uep-specs"></ul>'
   +'<div class="uep-optwrap"></div>'

@@ -203,7 +203,7 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
         <div class="hero-btns"><a class="cta" href="#models" data-i18n="hero_cta">See the machines</a>
         <a class="cta ghost" href="#craft" data-i18n="hero_cta2">Our craft</a></div>
       </div>
-      <figure class="hero-img"><img src="assets/hero.webp" alt="Ferro R9 Copperline cafe racer">
+      <figure class="hero-img"><img loading="lazy" decoding="async" src="assets/hero.webp" alt="Ferro R9 Copperline cafe racer">
         <figcaption>R9 COPPERLINE · No. 047</figcaption></figure>
     </section>
     <div class="marquee" aria-hidden="true"><div class="mq-track" data-mq><span>Hand-built in small batches ✦ Copper &amp; steel ✦ Test rides every Saturday ✦ </span><span>Hand-built in small batches ✦ Copper &amp; steel ✦ Test rides every Saturday ✦ </span></div></div>
@@ -222,7 +222,7 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
           <p data-i18n="m3_d">The long-distance build: taller bars, luggage rails and a tank that swallows the horizon.</p><ul class="spec"><li><span data-i18n="sp_engine">Engine</span><b data-i18n="m3_e">1,200 cc triple</b></li><li><span data-i18n="sp_power">Power</span><b data-i18n="m3_p">118 hp</b></li><li><span data-i18n="sp_weight">Weight</span><b data-i18n="m3_w">232 kg</b></li></ul>
           <div class="price">$21,750 <small data-i18n="demo_price">price</small></div>
         </div></article></div></section>
-    <section class="band"><img src="assets/card3.webp" alt="A Ferro motorcycle on a mountain road">
+    <section class="band"><img loading="lazy" decoding="async" src="assets/card3.webp" alt="A Ferro motorcycle on a mountain road">
       <div class="band-txt"><span class="kicker" data-i18n="craft_k">The craft</span>
       <h2 class="sec" data-i18n="craft_t">Built slowly, on purpose</h2></div></section>
     <section class="block" id="craft">
@@ -816,7 +816,7 @@ function buildProduct(){
  var overlay=document.createElement('div');overlay.className='uep-overlay';overlay.hidden=true;
  overlay.innerHTML='<div class="uep-card" role="dialog" aria-modal="true">'
   +'<button type="button" class="uep-close" aria-label="Close">\u2715</button>'
-  +'<div class="uep-media"><img alt=""></div>'
+  +'<div class="uep-media"><img loading="lazy" decoding="async" alt=""></div>'
   +'<div class="uep-body"><button type="button" class="uep-back">\u2190 '+(bn?'ফিরে যান':'Back')+'</button>'
   +'<h2></h2><p class="uep-price"></p><p class="uep-desc"></p><ul class="uep-specs"></ul>'
   +'<div class="uep-optwrap"></div>'

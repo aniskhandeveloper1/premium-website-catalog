@@ -178,7 +178,7 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
 <p class="lead" data-i18n="heroP"></p>
 <a class="btn" href="#book" data-i18n="cta"></a>
 <div class="chiprow"><span data-i18n="chip1"></span><span data-i18n="chip2"></span><span data-i18n="chip3"></span></div>
-</div><img src="assets/hero.webp" alt="Colourful modern chairs in a row"></section>
+</div><img loading="lazy" decoding="async" src="assets/hero.webp" alt="Colourful modern chairs in a row"></section>
 <div class="marquee" aria-hidden="true"><div class="track"><span data-i18n="marquee"></span><span data-i18n="marquee"></span><span data-i18n="marquee"></span><span data-i18n="marquee"></span></div></div>
 <section class="block" id="why"><div class="wrap">
 <div class="kicker" data-i18n="featK"></div>
@@ -778,7 +778,7 @@ function buildProduct(){
  var overlay=document.createElement('div');overlay.className='uep-overlay';overlay.hidden=true;
  overlay.innerHTML='<div class="uep-card" role="dialog" aria-modal="true">'
   +'<button type="button" class="uep-close" aria-label="Close">\u2715</button>'
-  +'<div class="uep-media"><img alt=""></div>'
+  +'<div class="uep-media"><img loading="lazy" decoding="async" alt=""></div>'
   +'<div class="uep-body"><button type="button" class="uep-back">\u2190 '+(bn?'ফিরে যান':'Back')+'</button>'
   +'<h2></h2><p class="uep-price"></p><p class="uep-desc"></p><ul class="uep-specs"></ul>'
   +'<div class="uep-optwrap"></div>'

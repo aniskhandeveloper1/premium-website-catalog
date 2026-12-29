@@ -289,7 +289,7 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
 
     <!-- chapter 00 : aerial night hero -->
     <div class="layer" id="heroLayer">
-      <img class="hero-img" id="heroImg" src="assets/night.webp" alt="Dhaka expressway at night with light trails">
+      <img loading="lazy" decoding="async" class="hero-img" id="heroImg" src="assets/night.webp" alt="Dhaka expressway at night with light trails">
       <div class="hero-shade"></div>
       <div class="y26"><b>Y26</b><span class="mono">Night Fleet<br>Est. Dhaka</span></div>
       <div class="hero-copy" id="heroCopy">
@@ -314,18 +314,18 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
       <div class="reflection" id="reflection"></div>
       <div class="stage" id="stage">
         <div class="car" data-car="0">
-          <img src="assets/coupe.webp" alt="Black sports coupe in dark neon showroom">
-          <img class="mirror" src="assets/coupe.webp" alt="">
+          <img loading="lazy" decoding="async" src="assets/coupe.webp" alt="Black sports coupe in dark neon showroom">
+          <img loading="lazy" decoding="async" class="mirror" src="assets/coupe.webp" alt="">
           <div class="sheen"></div><span class="tag mono">Nº 01 — <b>Sports Coupe</b></span>
         </div>
         <div class="car" data-car="1">
-          <img src="assets/suv.webp" alt="Midnight blue luxury SUV in dark showroom">
-          <img class="mirror" src="assets/suv.webp" alt="">
+          <img loading="lazy" decoding="async" src="assets/suv.webp" alt="Midnight blue luxury SUV in dark showroom">
+          <img loading="lazy" decoding="async" class="mirror" src="assets/suv.webp" alt="">
           <div class="sheen"></div><span class="tag mono">Nº 02 — <b>Luxury SUV</b></span>
         </div>
         <div class="car" data-car="2">
-          <img src="assets/sedan.webp" alt="Pearl white executive sedan in dark showroom">
-          <img class="mirror" src="assets/sedan.webp" alt="">
+          <img loading="lazy" decoding="async" src="assets/sedan.webp" alt="Pearl white executive sedan in dark showroom">
+          <img loading="lazy" decoding="async" class="mirror" src="assets/sedan.webp" alt="">
           <div class="sheen"></div><span class="tag mono">Nº 03 — <b>Executive Sedan</b></span>
         </div>
       </div>
@@ -360,7 +360,7 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
   </div>
   <div class="fleet">
     <article class="card reveal">
-      <div class="ph"><img src="assets/coupe.webp" alt="Velocity GT sports coupe"></div>
+      <div class="ph"><img loading="lazy" decoding="async" src="assets/coupe.webp" alt="Velocity GT sports coupe"></div>
       <div class="bd"><span class="mono">Nº 01 · Sports Coupe</span><h3>Velocity GT</h3>
         <div class="pr">৳45,000 <small>/ DAY</small></div>
         <div class="more"><p class="bn">বিয়ে, reception আর night photoshoot-এর জন্য সবচেয়ে চাহিদাসম্পন্ন গাড়ি।</p>
@@ -368,7 +368,7 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
           <a class="cta" href="#book">Book Velocity GT</a></div></div>
     </article>
     <article class="card reveal">
-      <div class="ph"><img src="assets/suv.webp" alt="Majesty X7 luxury SUV"></div>
+      <div class="ph"><img loading="lazy" decoding="async" src="assets/suv.webp" alt="Majesty X7 luxury SUV"></div>
       <div class="bd"><span class="mono">Nº 02 · Luxury SUV</span><h3>Majesty X7</h3>
         <div class="pr">৳38,000 <small>/ DAY</small></div>
         <div class="more"><p class="bn">পরিবার নিয়ে long drive, airport transfer কিংবা corporate tour — রাজকীয় আরাম।</p>
@@ -376,7 +376,7 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
           <a class="cta" href="#book">Book Majesty X7</a></div></div>
     </article>
     <article class="card reveal">
-      <div class="ph"><img src="assets/sedan.webp" alt="Serenity S executive sedan"></div>
+      <div class="ph"><img loading="lazy" decoding="async" src="assets/sedan.webp" alt="Serenity S executive sedan"></div>
       <div class="bd"><span class="mono">Nº 03 · Executive Sedan</span><h3>Serenity S</h3>
         <div class="pr">৳28,000 <small>/ DAY</small></div>
         <div class="more"><p class="bn">Business meeting, VIP guest আর শান্ত, মার্জিত যাত্রার জন্য perfect।</p>
@@ -402,7 +402,7 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
 <!-- ============ OFFER ============ -->
 <section style="padding-top:0">
   <div class="offer reveal">
-    <img src="assets/night.webp" alt="Dhaka at night">
+    <img loading="lazy" decoding="async" src="assets/night.webp" alt="Dhaka at night">
     <div class="in">
       <span class="mono" style="color:var(--gold)">Limited — Night Series Offer</span>
       <h2>Weekend night<br><span>20% off</span></h2>
@@ -1124,7 +1124,7 @@ function buildProduct(){
  var overlay=document.createElement('div');overlay.className='uep-overlay';overlay.hidden=true;
  overlay.innerHTML='<div class="uep-card" role="dialog" aria-modal="true">'
   +'<button type="button" class="uep-close" aria-label="Close">\u2715</button>'
-  +'<div class="uep-media"><img alt=""></div>'
+  +'<div class="uep-media"><img loading="lazy" decoding="async" alt=""></div>'
   +'<div class="uep-body"><button type="button" class="uep-back">\u2190 '+(bn?'ফিরে যান':'Back')+'</button>'
   +'<h2></h2><p class="uep-price"></p><p class="uep-desc"></p><ul class="uep-specs"></ul>'
   +'<div class="uep-optwrap"></div>'

@@ -194,7 +194,7 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
       <h1 data-i18n="hero_t">A home that<br>looks after <em>you.</em></h1>
       <p class="lead" data-i18n="hero_d">Lighting, climate, security and sound that quietly work together — installed in a day, controlled from one calm app.</p>
       <a class="cta" href="#kits" data-i18n="hero_cta">See the kits</a>
-      <img class="hero-wide" src="assets/hero.webp" alt="A calm smart living room">
+      <img loading="lazy" decoding="async" class="hero-wide" src="assets/hero.webp" alt="A calm smart living room">
     </section>
     <div class="marquee" aria-hidden="true"><div class="mq-track" data-mq><span>Lights that know the time ✦ Doors that lock themselves ✦ One app for everything ✦ </span><span>Lights that know the time ✦ Doors that lock themselves ✦ One app for everything ✦ </span></div></div>
     <section class="block" id="rooms">
@@ -831,7 +831,7 @@ function buildProduct(){
  var overlay=document.createElement('div');overlay.className='uep-overlay';overlay.hidden=true;
  overlay.innerHTML='<div class="uep-card" role="dialog" aria-modal="true">'
   +'<button type="button" class="uep-close" aria-label="Close">\u2715</button>'
-  +'<div class="uep-media"><img alt=""></div>'
+  +'<div class="uep-media"><img loading="lazy" decoding="async" alt=""></div>'
   +'<div class="uep-body"><button type="button" class="uep-back">\u2190 '+(bn?'ফিরে যান':'Back')+'</button>'
   +'<h2></h2><p class="uep-price"></p><p class="uep-desc"></p><ul class="uep-specs"></ul>'
   +'<div class="uep-optwrap"></div>'

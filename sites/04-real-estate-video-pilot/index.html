@@ -134,7 +134,7 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
   <p class="ok">✓ Thank you — we will call you back shortly. </p>
  </form>
 </section>
-<section class="ue-products"><h2>Our residences</h2><p class="ue-sub">বাসস্থানসমূহ · </p><div class="ue-pgrid"><article class="ue-pcard"><img src="assets/p1.webp" alt="Skyline Residence"><div class="ue-pbody"><h3>Skyline Residence</h3><p>3 bed · 1,850 sqft · city view</p><p class="ue-price">৳1,45,00,000</p><button class="ue-add" type="button">Book a viewing</button></div></article><article class="ue-pcard"><img src="assets/p2.webp" alt="Lakeview Apartment"><div class="ue-pbody"><h3>Lakeview Apartment</h3><p>2 bed · 1,240 sqft · lake facing</p><p class="ue-price">৳98,00,000</p><button class="ue-add" type="button">Book a viewing</button></div></article><article class="ue-pcard"><img src="assets/p3.webp" alt="Garden Villa"><div class="ue-pbody"><h3>Garden Villa</h3><p>4 bed · 2,600 sqft · private garden</p><p class="ue-price">৳2,20,00,000</p><button class="ue-add" type="button">Book a viewing</button></div></article><article class="ue-pcard"><img src="assets/p4.webp" alt="Penthouse Collection"><div class="ue-pbody"><h3>Penthouse Collection</h3><p>5 bed · 3,400 sqft · rooftop terrace</p><p class="ue-price">৳3,60,00,000</p><button class="ue-add" type="button">Book a viewing</button></div></article></div></section><footer><span>TERRA & FORM</span><a href="../../index.html">← All scroll-film pilots</a>
+<section class="ue-products"><h2>Our residences</h2><p class="ue-sub">বাসস্থানসমূহ · </p><div class="ue-pgrid"><article class="ue-pcard"><img loading="lazy" decoding="async" src="assets/p1.webp" alt="Skyline Residence"><div class="ue-pbody"><h3>Skyline Residence</h3><p>3 bed · 1,850 sqft · city view</p><p class="ue-price">৳1,45,00,000</p><button class="ue-add" type="button">Book a viewing</button></div></article><article class="ue-pcard"><img loading="lazy" decoding="async" src="assets/p2.webp" alt="Lakeview Apartment"><div class="ue-pbody"><h3>Lakeview Apartment</h3><p>2 bed · 1,240 sqft · lake facing</p><p class="ue-price">৳98,00,000</p><button class="ue-add" type="button">Book a viewing</button></div></article><article class="ue-pcard"><img loading="lazy" decoding="async" src="assets/p3.webp" alt="Garden Villa"><div class="ue-pbody"><h3>Garden Villa</h3><p>4 bed · 2,600 sqft · private garden</p><p class="ue-price">৳2,20,00,000</p><button class="ue-add" type="button">Book a viewing</button></div></article><article class="ue-pcard"><img loading="lazy" decoding="async" src="assets/p4.webp" alt="Penthouse Collection"><div class="ue-pbody"><h3>Penthouse Collection</h3><p>5 bed · 3,400 sqft · rooftop terrace</p><p class="ue-price">৳3,60,00,000</p><button class="ue-add" type="button">Book a viewing</button></div></article></div></section><footer><span>TERRA & FORM</span><a href="../../index.html">← All scroll-film pilots</a>
 <span>Video: Videezy & Pexels (see CREDITS.txt)</span></footer>
 <script>
 (function(){
@@ -512,7 +512,7 @@ if(!document.querySelector('a[href*="wa.me"]')){
 }
 /* product cards: details modal, Buy Now, Add to Cart fly */
 var modal=document.createElement('div');modal.className='noir-modal';
-modal.innerHTML='<div class="box"><img alt=""><h3 style="margin:16px 0 8px"></h3><p class="d"></p><p class="p" style="font-weight:800;font-size:20px"></p><button class="ue-buy" type="button">Buy Now</button> <button class="ue-add" type="button">Add to Cart</button> <button class="ue-add" type="button" data-x="1">Close</button></div>';
+modal.innerHTML='<div class="box"><img loading="lazy" decoding="async" alt=""><h3 style="margin:16px 0 8px"></h3><p class="d"></p><p class="p" style="font-weight:800;font-size:20px"></p><button class="ue-buy" type="button">Buy Now</button> <button class="ue-add" type="button">Add to Cart</button> <button class="ue-add" type="button" data-x="1">Close</button></div>';
 document.body.appendChild(modal);
 modal.addEventListener('click',function(e){if(e.target===modal||e.target.dataset.x)modal.classList.remove('open');});
 var count=0;
@@ -554,7 +554,7 @@ body form.enquiry input:not([type="radio"]):not([type="checkbox"]):not([type="hi
 @media (max-width:640px){body form.enquiry{width:100%;max-width:100%}}
 </style>
 <script id="video-scrub-fix-js">
-/* Scroll-video prime fix: a paused, never-played <video> shows only its poster
+/* Scroll-video prime fix: a paused, never-played <video preload="metadata"> shows only its poster
    (a still photo) on iOS/mobile browsers even while currentTime is scrubbed,
    and drivers that only listen for loadedmetadata miss it if metadata loaded
    before their script ran. Prime each scene video once (muted play -> pause),
@@ -837,7 +837,7 @@ function buildProduct(){
  var overlay=document.createElement('div');overlay.className='uep-overlay';overlay.hidden=true;
  overlay.innerHTML='<div class="uep-card" role="dialog" aria-modal="true">'
   +'<button type="button" class="uep-close" aria-label="Close">\u2715</button>'
-  +'<div class="uep-media"><img alt=""></div>'
+  +'<div class="uep-media"><img loading="lazy" decoding="async" alt=""></div>'
   +'<div class="uep-body"><button type="button" class="uep-back">\u2190 '+(bn?'ফিরে যান':'Back')+'</button>'
   +'<h2></h2><p class="uep-price"></p><p class="uep-desc"></p><ul class="uep-specs"></ul>'
   +'<div class="uep-optwrap"></div>'

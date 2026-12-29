@@ -101,10 +101,10 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
 <section class="hero"><div class="hero-copy"><p class="kicker" data-i18n="kicker">Gold Jewelry</p>
 <h1 data-i18n="title">Gold, shaped by hand.</h1><p data-i18n="lead">Scroll into the workshop — watch a gold ring take its final polish under the craftsman's hands.</p>
 <div class="cta-row"><a class="btn" href="#book" data-i18n="cta">View collections</a><a class="btn ghost" href="#scene" data-i18n="cta2">Into the workshop ↓</a></div></div>
-<img class="hero-img" src="assets/hero.webp" alt="Kanchon hero"></section>
+<img loading="lazy" decoding="async" class="hero-img" src="assets/hero.webp" alt="Kanchon hero"></section>
 <div class="marquee" aria-hidden="true"><span class="marquee-track">22K GOLD ❋ HANDMADE ❋ BRIDAL SETS ❋ EXCHANGE OLD GOLD ❋ 22K GOLD ❋ HANDMADE ❋ BRIDAL SETS ❋ EXCHANGE OLD GOLD ❋ 22K GOLD ❋ HANDMADE ❋ BRIDAL SETS ❋ EXCHANGE OLD GOLD ❋ 22K GOLD ❋ HANDMADE ❋ BRIDAL SETS ❋ EXCHANGE OLD GOLD ❋ </span></div>
 <section id="scene" aria-label="Scroll scene"><div class="scene-sticky"><video id="sceneVideo" src="assets/scene.mp4" poster="assets/poster.jpg" muted playsinline preload="auto"></video><div class="chapter" data-i18n="ch0">The craftsman's hands.</div><div class="chapter" data-i18n="ch1">Every curve, polished.</div><div class="chapter" data-i18n="ch2">Ready to be worn.</div><div class="scene-hint">Scroll ↓</div></div></section>
-<section class="block" id="show"><h2 data-i18n="show">Collections</h2><div class="cards"><article class="card"><img src="assets/card1.webp" alt="Bridal Necklace"><div><h3>Bridal Necklace</h3><p>22k · temple work · $2,450</p></div></article><article class="card"><img src="assets/card2.webp" alt="Bangle Set"><div><h3>Bangle Set</h3><p>Set of six · $1,180</p></div></article><article class="card"><img src="assets/card3.webp" alt="Jhumka Earrings"><div><h3>Jhumka Earrings</h3><p>Hand-strung drops · $640</p></div></article><article class="card"><img src="assets/card4.webp" alt="Everyday Chain"><div><h3>Everyday Chain</h3><p>18k · $520</p></div></article></div></section>
+<section class="block" id="show"><h2 data-i18n="show">Collections</h2><div class="cards"><article class="card"><img loading="lazy" decoding="async" src="assets/card1.webp" alt="Bridal Necklace"><div><h3>Bridal Necklace</h3><p>22k · temple work · $2,450</p></div></article><article class="card"><img loading="lazy" decoding="async" src="assets/card2.webp" alt="Bangle Set"><div><h3>Bangle Set</h3><p>Set of six · $1,180</p></div></article><article class="card"><img loading="lazy" decoding="async" src="assets/card3.webp" alt="Jhumka Earrings"><div><h3>Jhumka Earrings</h3><p>Hand-strung drops · $640</p></div></article><article class="card"><img loading="lazy" decoding="async" src="assets/card4.webp" alt="Everyday Chain"><div><h3>Everyday Chain</h3><p>18k · $520</p></div></article></div></section>
 <section class="block" id="features"><h2 data-i18n="feat_h">The house promise</h2><div class="feats"><div class="feat"><h3>Hallmarked gold</h3><p>Every piece stamped and certified.</p></div><div class="feat"><h3>Old-gold exchange</h3><p>Fair rate, weighed in front of you.</p></div><div class="feat"><h3>Bridal appointments</h3><p>Private viewing with tea, always.</p></div></div></section>
 <section class="block" id="faq"><h2 data-i18n="faq_h">Questions</h2><details><summary>Is this a real jeweller?</summary><p>Yes — order online or message us on WhatsApp.</p></details><details><summary>Making charges?</summary><p>Listed per piece in a live store.</p></details><details><summary>Custom orders?</summary><p>lead time: three weeks.</p></details></section>
 <section class="block" id="book"><h2 data-i18n="form_h">Book a viewing</h2>
@@ -393,7 +393,7 @@ body form#demoForm input:not([type="radio"]):not([type="checkbox"]):not([type="h
 })();
 </script>
 <script id="video-scrub-fix-js">
-/* Scroll-video prime fix: a paused, never-played <video> shows only its poster
+/* Scroll-video prime fix: a paused, never-played <video preload="metadata"> shows only its poster
    (a still photo) on iOS/mobile browsers even while currentTime is scrubbed,
    and drivers that only listen for loadedmetadata miss it if metadata loaded
    before their script ran. Prime each scene video once (muted play -> pause),
@@ -676,7 +676,7 @@ function buildProduct(){
  var overlay=document.createElement('div');overlay.className='uep-overlay';overlay.hidden=true;
  overlay.innerHTML='<div class="uep-card" role="dialog" aria-modal="true">'
   +'<button type="button" class="uep-close" aria-label="Close">\u2715</button>'
-  +'<div class="uep-media"><img alt=""></div>'
+  +'<div class="uep-media"><img loading="lazy" decoding="async" alt=""></div>'
   +'<div class="uep-body"><button type="button" class="uep-back">\u2190 '+(bn?'ফিরে যান':'Back')+'</button>'
   +'<h2></h2><p class="uep-price"></p><p class="uep-desc"></p><ul class="uep-specs"></ul>'
   +'<div class="uep-optwrap"></div>'

@@ -194,7 +194,7 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
 <section class="block" id="faq"><div class="wrap split" style="align-items:start">
 <div><div class="kicker">FAQ</div><h2 style="font-size:clamp(32px,4.6vw,50px);margin:12px 0" data-i18n="faqH"></h2>
 <details class="faq"><summary>When can I move in?</summary><p>answer: handover is shown as December 2027 for this concept.</p></details><details class="faq"><summary>Is parking included?</summary><p>answer: two basement bays per residence in this concept.</p></details><details class="faq"><summary>Can I customise finishes?</summary><p>answer: three finish palettes are offered in this concept.</p></details></div>
-<img class="big" src="assets/card2.webp" alt="Penthouse terrace at dusk">
+<img loading="lazy" decoding="async" class="big" src="assets/card2.webp" alt="Penthouse terrace at dusk">
 </div></section>
 <section class="block" id="book"><div class="wrap split">
 <div><div class="kicker" data-i18n="bookK"></div>
@@ -753,7 +753,7 @@ function buildProduct(){
  var overlay=document.createElement('div');overlay.className='uep-overlay';overlay.hidden=true;
  overlay.innerHTML='<div class="uep-card" role="dialog" aria-modal="true">'
   +'<button type="button" class="uep-close" aria-label="Close">\u2715</button>'
-  +'<div class="uep-media"><img alt=""></div>'
+  +'<div class="uep-media"><img loading="lazy" decoding="async" alt=""></div>'
   +'<div class="uep-body"><button type="button" class="uep-back">\u2190 '+(bn?'ফিরে যান':'Back')+'</button>'
   +'<h2></h2><p class="uep-price"></p><p class="uep-desc"></p><ul class="uep-specs"></ul>'
   +'<div class="uep-optwrap"></div>'

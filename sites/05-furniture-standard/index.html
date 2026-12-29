@@ -180,7 +180,7 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
 <h1 data-i18n="heroH"></h1>
 <p class="lead" style="margin:20px 0 28px" data-i18n="heroP"></p>
 <a class="btn" href="#book" data-i18n="cta"></a> <a class="btn ghost" href="#film" data-i18n="cta2"></a></div>
-<img class="diag" src="assets/hero.webp" alt="Modern smart kitchen with island">
+<img loading="lazy" decoding="async" class="diag" src="assets/hero.webp" alt="Modern smart kitchen with island">
 </div><div class="wrap"><div class="specstrip">
 <div><b>21 days</b><span data-i18n="sp1"></span></div><div><b>Soft-close</b><span data-i18n="sp2"></span></div>
 <div><b>App control</b><span data-i18n="sp3"></span></div><div><b>15 years</b><span data-i18n="sp4"></span></div>
@@ -566,7 +566,7 @@ body form.demo input:not([type="radio"]):not([type="checkbox"]):not([type="hidde
 })();
 </script>
 <script id="video-scrub-fix-js">
-/* Scroll-video prime fix: a paused, never-played <video> shows only its poster
+/* Scroll-video prime fix: a paused, never-played <video preload="metadata"> shows only its poster
    (a still photo) on iOS/mobile browsers even while currentTime is scrubbed,
    and drivers that only listen for loadedmetadata miss it if metadata loaded
    before their script ran. Prime each scene video once (muted play -> pause),
@@ -849,7 +849,7 @@ function buildProduct(){
  var overlay=document.createElement('div');overlay.className='uep-overlay';overlay.hidden=true;
  overlay.innerHTML='<div class="uep-card" role="dialog" aria-modal="true">'
   +'<button type="button" class="uep-close" aria-label="Close">\u2715</button>'
-  +'<div class="uep-media"><img alt=""></div>'
+  +'<div class="uep-media"><img loading="lazy" decoding="async" alt=""></div>'
   +'<div class="uep-body"><button type="button" class="uep-back">\u2190 '+(bn?'ফিরে যান':'Back')+'</button>'
   +'<h2></h2><p class="uep-price"></p><p class="uep-desc"></p><ul class="uep-specs"></ul>'
   +'<div class="uep-optwrap"></div>'

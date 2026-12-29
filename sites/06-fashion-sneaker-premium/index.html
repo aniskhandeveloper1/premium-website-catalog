@@ -258,11 +258,11 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
 
     <div class="stage" id="stage" title="টেনে ঘোরান">
       <div class="shoe-tilt" id="tilt">
-        <div class="shoe" data-shoe="0"><img src="assets/shoe-red.webp" alt="Velocity X1 Crimson"></div>
-        <div class="shoe" data-shoe="1"><img src="assets/shoe-blue.webp" alt="Velocity X1 Volt Blue"></div>
-        <div class="shoe" data-shoe="2"><img src="assets/shoe-black.webp" alt="Velocity X1 Eclipse"></div>
-        <div class="shoe flip" id="shoeflip"><img id="flipimg" src="assets/shoe-red.webp" alt=""></div>
-        <div class="shoe front" id="shoefront"><img id="frontimg" src="assets/shoe-front.webp" alt="Velocity X1 front view"></div>
+        <div class="shoe" data-shoe="0"><img loading="lazy" decoding="async" src="assets/shoe-red.webp" alt="Velocity X1 Crimson"></div>
+        <div class="shoe" data-shoe="1"><img loading="lazy" decoding="async" src="assets/shoe-blue.webp" alt="Velocity X1 Volt Blue"></div>
+        <div class="shoe" data-shoe="2"><img loading="lazy" decoding="async" src="assets/shoe-black.webp" alt="Velocity X1 Eclipse"></div>
+        <div class="shoe flip" id="shoeflip"><img loading="lazy" decoding="async" id="flipimg" src="assets/shoe-red.webp" alt=""></div>
+        <div class="shoe front" id="shoefront"><img loading="lazy" decoding="async" id="frontimg" src="assets/shoe-front.webp" alt="Velocity X1 front view"></div>
       </div>
     </div>
 
@@ -288,9 +288,9 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
     <div class="scrollhint">SCROLL TO EXPLORE ↓</div>
 
     <div class="thumbs">
-      <button class="thumb on" data-go="0"><img src="assets/shoe-red.webp" alt=""><span>01 — CRIMSON</span></button>
-      <button class="thumb" data-go="1"><img src="assets/shoe-blue.webp" alt=""><span>02 — VOLT</span></button>
-      <button class="thumb" data-go="2"><img src="assets/shoe-black.webp" alt=""><span>03 — ECLIPSE</span></button>
+      <button class="thumb on" data-go="0"><img loading="lazy" decoding="async" src="assets/shoe-red.webp" alt=""><span>01 — CRIMSON</span></button>
+      <button class="thumb" data-go="1"><img loading="lazy" decoding="async" src="assets/shoe-blue.webp" alt=""><span>02 — VOLT</span></button>
+      <button class="thumb" data-go="2"><img loading="lazy" decoding="async" src="assets/shoe-black.webp" alt=""><span>03 — ECLIPSE</span></button>
     </div>
     <div class="stats">
       <div><b>238g</b>ULTRA LIGHT</div>
@@ -306,15 +306,15 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
   <h2 class="reveal">Pick your <span class="out">weapon</span></h2>
   <p class="lead reveal">তিনটি কালারওয়ে, একই Velocity X1 প্ল্যাটফর্ম — Aero-Knit আপার, কার্বন প্লেট, 238 গ্রাম ওজন। সাইজ UK 6–11, সারা দেশে ক্যাশ অন ডেলিভারি।</p>
   <div class="rows">
-    <div class="row reveal"><img src="assets/shoe-red.webp" alt="Velocity X1 Crimson">
+    <div class="row reveal"><img loading="lazy" decoding="async" src="assets/shoe-red.webp" alt="Velocity X1 Crimson">
       <div><h3>Velocity X1 — Crimson</h3><p>লাল-সাদা সিগনেচার কালারওয়ে। রেস ডে আর ডেইলি রান, দুটোতেই।</p></div>
       <div class="pr">৳8,950<s>৳11,500</s></div>
       <button class="buy" data-order="Velocity X1 Crimson">ORDER →</button></div>
-    <div class="row reveal"><img src="assets/shoe-blue.webp" alt="Velocity X1 Volt Blue">
+    <div class="row reveal"><img loading="lazy" decoding="async" src="assets/shoe-blue.webp" alt="Velocity X1 Volt Blue">
       <div><h3>Velocity X1 — Volt Blue</h3><p>ইলেকট্রিক ব্লু অ্যাকসেন্ট, রাতের রানে চোখে পড়ার মতো লুক।</p></div>
       <div class="pr">৳8,450<s>৳10,900</s></div>
       <button class="buy" data-order="Velocity X1 Volt Blue">ORDER →</button></div>
-    <div class="row reveal"><img src="assets/shoe-black.webp" alt="Velocity X1 Eclipse">
+    <div class="row reveal"><img loading="lazy" decoding="async" src="assets/shoe-black.webp" alt="Velocity X1 Eclipse">
       <div><h3>Velocity X1 — Eclipse</h3><p>অল-ব্ল্যাক লিমিটেড এডিশন। স্ট্রিট লুকের সাথে রেসিং পারফরম্যান্স।</p></div>
       <div class="pr">৳9,450<s>৳12,500</s></div>
       <button class="buy" data-order="Velocity X1 Eclipse">ORDER →</button></div>
@@ -1065,7 +1065,7 @@ function buildProduct(){
  var overlay=document.createElement('div');overlay.className='uep-overlay';overlay.hidden=true;
  overlay.innerHTML='<div class="uep-card" role="dialog" aria-modal="true">'
   +'<button type="button" class="uep-close" aria-label="Close">\u2715</button>'
-  +'<div class="uep-media"><img alt=""></div>'
+  +'<div class="uep-media"><img loading="lazy" decoding="async" alt=""></div>'
   +'<div class="uep-body"><button type="button" class="uep-back">\u2190 '+(bn?'ফিরে যান':'Back')+'</button>'
   +'<h2></h2><p class="uep-price"></p><p class="uep-desc"></p><ul class="uep-specs"></ul>'
   +'<div class="uep-optwrap"></div>'

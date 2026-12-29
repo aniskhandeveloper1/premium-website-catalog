@@ -133,7 +133,7 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
   <p class="ok">✓ Thank you — we will call you back shortly. </p>
  </form>
 </section>
-<section class="ue-products"><h2>The models</h2><p class="ue-sub">মডেলসমূহ · </p><div class="ue-pgrid"><article class="ue-pcard"><img src="assets/p1.webp" alt="Veloce GT"><div class="ue-pbody"><h3>Veloce GT</h3><p>830 HP · 2.8s · 350 km/h</p><p class="ue-price">৳4,85,00,000</p><button class="ue-add" type="button">Book a test drive</button></div></article><article class="ue-pcard"><img src="assets/p2.webp" alt="Azzurro S"><div class="ue-pbody"><h3>Azzurro S</h3><p>720 HP · 3.1s · 330 km/h</p><p class="ue-price">৳3,95,00,000</p><button class="ue-add" type="button">Book a test drive</button></div></article><article class="ue-pcard"><img src="assets/p3.webp" alt="Rosso R"><div class="ue-pbody"><h3>Rosso R</h3><p>760 HP · 3.0s · 340 km/h</p><p class="ue-price">৳4,25,00,000</p><button class="ue-add" type="button">Book a test drive</button></div></article><article class="ue-pcard"><img src="assets/p4.webp" alt="Veloce Touring"><div class="ue-pbody"><h3>Veloce Touring</h3><p>650 HP · grand tourer</p><p class="ue-price">৳3,40,00,000</p><button class="ue-add" type="button">Book a test drive</button></div></article></div></section><footer><span>ROSSA VELOCE</span><a href="../../index.html">← All scroll-film pilots</a>
+<section class="ue-products"><h2>The models</h2><p class="ue-sub">মডেলসমূহ · </p><div class="ue-pgrid"><article class="ue-pcard"><img loading="lazy" decoding="async" src="assets/p1.webp" alt="Veloce GT"><div class="ue-pbody"><h3>Veloce GT</h3><p>830 HP · 2.8s · 350 km/h</p><p class="ue-price">৳4,85,00,000</p><button class="ue-add" type="button">Book a test drive</button></div></article><article class="ue-pcard"><img loading="lazy" decoding="async" src="assets/p2.webp" alt="Azzurro S"><div class="ue-pbody"><h3>Azzurro S</h3><p>720 HP · 3.1s · 330 km/h</p><p class="ue-price">৳3,95,00,000</p><button class="ue-add" type="button">Book a test drive</button></div></article><article class="ue-pcard"><img loading="lazy" decoding="async" src="assets/p3.webp" alt="Rosso R"><div class="ue-pbody"><h3>Rosso R</h3><p>760 HP · 3.0s · 340 km/h</p><p class="ue-price">৳4,25,00,000</p><button class="ue-add" type="button">Book a test drive</button></div></article><article class="ue-pcard"><img loading="lazy" decoding="async" src="assets/p4.webp" alt="Veloce Touring"><div class="ue-pbody"><h3>Veloce Touring</h3><p>650 HP · grand tourer</p><p class="ue-price">৳3,40,00,000</p><button class="ue-add" type="button">Book a test drive</button></div></article></div></section><footer><span>ROSSA VELOCE</span><a href="../../index.html">← All scroll-film pilots</a>
 <span>Video: Coverr library (see CREDITS.txt)</span></footer>
 <script>
 (function(){
@@ -511,7 +511,7 @@ if(!document.querySelector('a[href*="wa.me"]')){
 }
 /* product cards: details modal, Buy Now, Add to Cart fly */
 var modal=document.createElement('div');modal.className='noir-modal';
-modal.innerHTML='<div class="box"><img alt=""><h3 style="margin:16px 0 8px"></h3><p class="d"></p><p class="p" style="font-weight:800;font-size:20px"></p><button class="ue-buy" type="button">Buy Now</button> <button class="ue-add" type="button">Add to Cart</button> <button class="ue-add" type="button" data-x="1">Close</button></div>';
+modal.innerHTML='<div class="box"><img loading="lazy" decoding="async" alt=""><h3 style="margin:16px 0 8px"></h3><p class="d"></p><p class="p" style="font-weight:800;font-size:20px"></p><button class="ue-buy" type="button">Buy Now</button> <button class="ue-add" type="button">Add to Cart</button> <button class="ue-add" type="button" data-x="1">Close</button></div>';
 document.body.appendChild(modal);
 modal.addEventListener('click',function(e){if(e.target===modal||e.target.dataset.x)modal.classList.remove('open');});
 var count=0;
@@ -553,7 +553,7 @@ body form.enquiry input:not([type="radio"]):not([type="checkbox"]):not([type="hi
 @media (max-width:640px){body form.enquiry{width:100%;max-width:100%}}
 </style>
 <script id="video-scrub-fix-js">
-/* Scroll-video prime fix: a paused, never-played <video> shows only its poster
+/* Scroll-video prime fix: a paused, never-played <video preload="metadata"> shows only its poster
    (a still photo) on iOS/mobile browsers even while currentTime is scrubbed,
    and drivers that only listen for loadedmetadata miss it if metadata loaded
    before their script ran. Prime each scene video once (muted play -> pause),
@@ -836,7 +836,7 @@ function buildProduct(){
  var overlay=document.createElement('div');overlay.className='uep-overlay';overlay.hidden=true;
  overlay.innerHTML='<div class="uep-card" role="dialog" aria-modal="true">'
   +'<button type="button" class="uep-close" aria-label="Close">\u2715</button>'
-  +'<div class="uep-media"><img alt=""></div>'
+  +'<div class="uep-media"><img loading="lazy" decoding="async" alt=""></div>'
   +'<div class="uep-body"><button type="button" class="uep-back">\u2190 '+(bn?'ফিরে যান':'Back')+'</button>'
   +'<h2></h2><p class="uep-price"></p><p class="uep-desc"></p><ul class="uep-specs"></ul>'
   +'<div class="uep-optwrap"></div>'

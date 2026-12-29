@@ -286,9 +286,9 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
 <div id="sceneWrap">
   <div id="stage">
     <div id="tilt">
-      <div class="act" id="act1"><img src="assets/wireframe.webp" alt="Chalk wireframe figure in a tailored suit"></div>
-      <div class="act" id="act2"><img src="assets/jacket.webp" alt="Exploded bespoke jacket panels floating apart"></div>
-      <div class="act" id="act3"><img src="assets/worn.webp" alt="Man in a tailored dark suit against night city lights"></div>
+      <div class="act" id="act1"><img loading="lazy" decoding="async" src="assets/wireframe.webp" alt="Chalk wireframe figure in a tailored suit"></div>
+      <div class="act" id="act2"><img loading="lazy" decoding="async" src="assets/jacket.webp" alt="Exploded bespoke jacket panels floating apart"></div>
+      <div class="act" id="act3"><img loading="lazy" decoding="async" src="assets/worn.webp" alt="Man in a tailored dark suit against night city lights"></div>
       <div class="shade"></div>
 
       <div class="measure" id="m1"></div><div class="measure" id="m2"></div>
@@ -371,7 +371,7 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
   <!-- process -->
   <section class="blk" id="process">
     <div class="split">
-      <div class="ph reveal"><img src="assets/atelier.webp" alt="Inside the SUTRA atelier — mannequin, fabric rolls and cutting table"></div>
+      <div class="ph reveal"><img loading="lazy" decoding="async" src="assets/atelier.webp" alt="Inside the SUTRA atelier — mannequin, fabric rolls and cutting table"></div>
       <div>
         <div class="micro gold reveal">The Process — প্রক্রিয়া</div>
         <h2 class="reveal" style="font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(38px,5vw,64px);line-height:1.05;margin:14px 0 34px">Four Sittings,<br>One <em style="color:var(--gold)">Silhouette</em></h2>
@@ -1133,7 +1133,7 @@ function buildProduct(){
  var overlay=document.createElement('div');overlay.className='uep-overlay';overlay.hidden=true;
  overlay.innerHTML='<div class="uep-card" role="dialog" aria-modal="true">'
   +'<button type="button" class="uep-close" aria-label="Close">\u2715</button>'
-  +'<div class="uep-media"><img alt=""></div>'
+  +'<div class="uep-media"><img loading="lazy" decoding="async" alt=""></div>'
   +'<div class="uep-body"><button type="button" class="uep-back">\u2190 '+(bn?'ফিরে যান':'Back')+'</button>'
   +'<h2></h2><p class="uep-price"></p><p class="uep-desc"></p><ul class="uep-specs"></ul>'
   +'<div class="uep-optwrap"></div>'

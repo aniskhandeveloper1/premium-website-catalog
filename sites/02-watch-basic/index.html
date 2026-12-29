@@ -161,7 +161,7 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
 </div></header>
 <div class="mobile-menu"><a href="#collection" data-i18n="k4">Watches</a><a href="#story" data-i18n="k5">Design</a><a href="#faq" data-i18n="k6">FAQ</a><a href="#contact" data-i18n="k7">Buy</a></div>
 <div class="hero-basic" id="top">
-<div class="hero-img"><img src="assets/hero.webp" alt="Minimalist watch with pale strap"></div>
+<div class="hero-img"><img loading="lazy" decoding="async" src="assets/hero.webp" alt="Minimalist watch with pale strap"></div>
 <div class="hero-copy" >
 <div class="eyebrow" data-i18n="k8" >Minimalist watches</div>
 <h1 data-i18n="k9" >Less,<br>but <em>exact.</em></h1>
@@ -752,7 +752,7 @@ function buildProduct(){
  var overlay=document.createElement('div');overlay.className='uep-overlay';overlay.hidden=true;
  overlay.innerHTML='<div class="uep-card" role="dialog" aria-modal="true">'
   +'<button type="button" class="uep-close" aria-label="Close">\u2715</button>'
-  +'<div class="uep-media"><img alt=""></div>'
+  +'<div class="uep-media"><img loading="lazy" decoding="async" alt=""></div>'
   +'<div class="uep-body"><button type="button" class="uep-back">\u2190 '+(bn?'ফিরে যান':'Back')+'</button>'
   +'<h2></h2><p class="uep-price"></p><p class="uep-desc"></p><ul class="uep-specs"></ul>'
   +'<div class="uep-optwrap"></div>'

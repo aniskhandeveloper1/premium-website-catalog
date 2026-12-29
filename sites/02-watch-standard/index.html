@@ -555,7 +555,7 @@ body form.demo-form input:not([type="radio"]):not([type="checkbox"]):not([type="
 })();
 </script>
 <script id="video-scrub-fix-js">
-/* Scroll-video prime fix: a paused, never-played <video> shows only its poster
+/* Scroll-video prime fix: a paused, never-played <video preload="metadata"> shows only its poster
    (a still photo) on iOS/mobile browsers even while currentTime is scrubbed,
    and drivers that only listen for loadedmetadata miss it if metadata loaded
    before their script ran. Prime each scene video once (muted play -> pause),
@@ -838,7 +838,7 @@ function buildProduct(){
  var overlay=document.createElement('div');overlay.className='uep-overlay';overlay.hidden=true;
  overlay.innerHTML='<div class="uep-card" role="dialog" aria-modal="true">'
   +'<button type="button" class="uep-close" aria-label="Close">\u2715</button>'
-  +'<div class="uep-media"><img alt=""></div>'
+  +'<div class="uep-media"><img loading="lazy" decoding="async" alt=""></div>'
   +'<div class="uep-body"><button type="button" class="uep-back">\u2190 '+(bn?'ফিরে যান':'Back')+'</button>'
   +'<h2></h2><p class="uep-price"></p><p class="uep-desc"></p><ul class="uep-specs"></ul>'
   +'<div class="uep-optwrap"></div>'

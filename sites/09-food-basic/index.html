@@ -195,9 +195,9 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
 
     <section class="hero-arch">
       <div class="arch-imgs">
-        <img class="a1" src="assets/card1.webp" alt="Country sourdough loaf">
-        <img class="a2" src="assets/hero.webp" alt="Shelves of fresh bread in the bakery">
-        <img class="a3" src="assets/card3.webp" alt="Braided sweet bread">
+        <img loading="lazy" decoding="async" class="a1" src="assets/card1.webp" alt="Country sourdough loaf">
+        <img loading="lazy" decoding="async" class="a2" src="assets/hero.webp" alt="Shelves of fresh bread in the bakery">
+        <img loading="lazy" decoding="async" class="a3" src="assets/card3.webp" alt="Braided sweet bread">
       </div>
       <div class="arch-txt">
         <span class="kicker" data-i18n="hero_k">Crumb & Co · Bakery</span>
@@ -841,7 +841,7 @@ function buildProduct(){
  var overlay=document.createElement('div');overlay.className='uep-overlay';overlay.hidden=true;
  overlay.innerHTML='<div class="uep-card" role="dialog" aria-modal="true">'
   +'<button type="button" class="uep-close" aria-label="Close">\u2715</button>'
-  +'<div class="uep-media"><img alt=""></div>'
+  +'<div class="uep-media"><img loading="lazy" decoding="async" alt=""></div>'
   +'<div class="uep-body"><button type="button" class="uep-back">\u2190 '+(bn?'ফিরে যান':'Back')+'</button>'
   +'<h2></h2><p class="uep-price"></p><p class="uep-desc"></p><ul class="uep-specs"></ul>'
   +'<div class="uep-optwrap"></div>'

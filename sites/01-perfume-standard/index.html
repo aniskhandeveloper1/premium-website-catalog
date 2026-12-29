@@ -156,7 +156,7 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
 </div></header>
 <div class="mobile-menu"><a href="#top" data-i18n="k4">The film</a><a href="#collection" data-i18n="k5">Attars</a><a href="#story" data-i18n="k6">Ritual</a><a href="#contact" data-i18n="k7">Reserve</a></div>
 <div id="scene" class=""><div class="sticky" id="top">
-<img class="hero-ambient" src="assets/poster.jpg" alt="" aria-hidden="true"><div class="video-frame"><video id="sceneVideo" src="assets/scene.mp4" poster="assets/poster.jpg" muted playsinline preload="auto"></video></div><div class="scene-shade"></div><div class="hero-copy" id="heroCopy">
+<img loading="lazy" decoding="async" class="hero-ambient" src="assets/poster.jpg" alt="" aria-hidden="true"><div class="video-frame"><video id="sceneVideo" src="assets/scene.mp4" poster="assets/poster.jpg" muted playsinline preload="auto"></video></div><div class="scene-shade"></div><div class="hero-copy" id="heroCopy">
 <div class="eyebrow" data-i18n="k8" >Arabian oud · pure attar</div>
 <h1 data-i18n="k9" >Smoke that<br><em>remembers.</em></h1>
 <p data-i18n="k10" >Scroll — the oud chip smoulders, the smoke rises, and the scent finds you.</p>
@@ -552,7 +552,7 @@ body form.demo-form input:not([type="radio"]):not([type="checkbox"]):not([type="
 })();
 </script>
 <script id="video-scrub-fix-js">
-/* Scroll-video prime fix: a paused, never-played <video> shows only its poster
+/* Scroll-video prime fix: a paused, never-played <video preload="metadata"> shows only its poster
    (a still photo) on iOS/mobile browsers even while currentTime is scrubbed,
    and drivers that only listen for loadedmetadata miss it if metadata loaded
    before their script ran. Prime each scene video once (muted play -> pause),
@@ -835,7 +835,7 @@ function buildProduct(){
  var overlay=document.createElement('div');overlay.className='uep-overlay';overlay.hidden=true;
  overlay.innerHTML='<div class="uep-card" role="dialog" aria-modal="true">'
   +'<button type="button" class="uep-close" aria-label="Close">\u2715</button>'
-  +'<div class="uep-media"><img alt=""></div>'
+  +'<div class="uep-media"><img loading="lazy" decoding="async" alt=""></div>'
   +'<div class="uep-body"><button type="button" class="uep-back">\u2190 '+(bn?'ফিরে যান':'Back')+'</button>'
   +'<h2></h2><p class="uep-price"></p><p class="uep-desc"></p><ul class="uep-specs"></ul>'
   +'<div class="uep-optwrap"></div>'

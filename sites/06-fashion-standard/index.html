@@ -178,7 +178,7 @@ header.ue-sticky,nav.ue-sticky{position:sticky!important;top:0!important;z-index
 <h1 style="margin-top:20px"><span data-i18n="heroH1"></span><br><em data-i18n="heroH2"></em> <span class="out" data-i18n="heroH3"></span></h1>
 <div class="row"><p class="lead" style="max-width:46ch" data-i18n="heroP"></p>
 <a class="btn" href="#book" data-i18n="cta"></a></div>
-</div><img src="assets/hero.webp" alt="Streetwear model in yellow hoodie"></section>
+</div><img loading="lazy" decoding="async" src="assets/hero.webp" alt="Streetwear model in yellow hoodie"></section>
 <div class="marquee" aria-hidden="true"><div class="track"><span data-i18n="marquee"></span><span data-i18n="marquee"></span><span data-i18n="marquee"></span><span data-i18n="marquee"></span></div></div>
 <div id="film"><section class="journey" id="scene"><div class="stage">
 <video id="sceneVideo" src="assets/scene.mp4" poster="assets/poster.jpg" preload="auto" muted playsinline></video>
@@ -560,7 +560,7 @@ body form.demo input:not([type="radio"]):not([type="checkbox"]):not([type="hidde
 })();
 </script>
 <script id="video-scrub-fix-js">
-/* Scroll-video prime fix: a paused, never-played <video> shows only its poster
+/* Scroll-video prime fix: a paused, never-played <video preload="metadata"> shows only its poster
    (a still photo) on iOS/mobile browsers even while currentTime is scrubbed,
    and drivers that only listen for loadedmetadata miss it if metadata loaded
    before their script ran. Prime each scene video once (muted play -> pause),
@@ -843,7 +843,7 @@ function buildProduct(){
  var overlay=document.createElement('div');overlay.className='uep-overlay';overlay.hidden=true;
  overlay.innerHTML='<div class="uep-card" role="dialog" aria-modal="true">'
   +'<button type="button" class="uep-close" aria-label="Close">\u2715</button>'
-  +'<div class="uep-media"><img alt=""></div>'
+  +'<div class="uep-media"><img loading="lazy" decoding="async" alt=""></div>'
   +'<div class="uep-body"><button type="button" class="uep-back">\u2190 '+(bn?'ফিরে যান':'Back')+'</button>'
   +'<h2></h2><p class="uep-price"></p><p class="uep-desc"></p><ul class="uep-specs"></ul>'
   +'<div class="uep-optwrap"></div>'
