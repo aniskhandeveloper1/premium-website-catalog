@@ -1157,4 +1157,13 @@ header.site .burger{background:linear-gradient(135deg,var(--brand),#111827)!impo
  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&window.closeModal)closeModal()});
 })();
 </script>
+<style id="boutique-fix10-css">
+#nokshiChatBtn,#moslinChatBtn,#demo-chat-btn{width:58px!important;height:58px!important;border-radius:50%!important;background:#111827!important;color:#fff!important;right:16px!important;bottom:92px!important;display:grid!important;place-items:center!important;box-shadow:0 12px 30px rgba(0,0,0,.3)!important}
+#nokshiChatBtn svg,#moslinChatBtn svg,#demo-chat-btn svg{width:28px!important;height:28px!important;fill:#fff!important}
+</style>
+<script id="boutique-fix10-js">
+(function(){var s='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg>';
+function a(){['nokshiChatBtn','moslinChatBtn'].forEach(function(id){var b=document.getElementById(id);if(b&&b.innerHTML!==s)b.innerHTML=s});}
+a();setInterval(a,800)})();
+</script>
 </body></html>
