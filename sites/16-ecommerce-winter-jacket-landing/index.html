@@ -1104,4 +1104,19 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 else setTimeout(init,60);
 })();
 </script>
+
+<style id="nocatalog-fix-css">
+#ncCartFloat{position:fixed;left:16px;bottom:20px;z-index:9699;width:58px;height:58px;border-radius:50%;border:0;background:#111827;color:#fff;font-size:24px;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.3);cursor:pointer}
+</style>
+<script id="nocatalog-fix-js">
+(function(){
+ document.querySelectorAll('a').forEach(function(a){if(/ক্যাটালগে ফিরুন|Back to catalog/.test(a.textContent))a.remove();});
+ var hasCart=document.querySelector('#cartBtn,.cartbtn,#cartCount,.cartn')||/Add to Cart|কার্টে যোগ/.test(document.body.innerHTML);
+ if(hasCart&&!document.getElementById('bf6Cart')&&!document.getElementById('ncCartFloat')){
+  var c=document.createElement('button');c.id='ncCartFloat';c.setAttribute('aria-label','Cart');c.textContent='🛒';
+  c.onclick=function(){var t=document.querySelector('#cartBtn,.cartbtn');if(t)t.click();else if(window.openCart)openCart();else if(window.toggleCart)toggleCart();};
+  document.body.appendChild(c);
+ }
+})();
+</script>
 </body></html>
