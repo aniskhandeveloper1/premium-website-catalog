@@ -1191,4 +1191,67 @@ a();setInterval(a,800)})();
 .card .swatches{min-height:30px!important;align-content:flex-start!important}
 .card .acts{margin-top:auto!important}
 @media(max-width:640px){.card h3{font-size:.98rem!important;min-height:2.7em!important}.card .bd{gap:7px!important}}
-</style></body></html>
+</style>
+<!-- pp-fullpage-v1 -->
+<style>
+.uep-overlay,.rw-detail,#modalBg,#qv,#shade{display:none!important}
+#ppPage{position:fixed;inset:0;z-index:20000;background:#fff;color:#191919;overflow-y:auto;display:none;font-family:inherit}
+#ppPage.open{display:block}
+#ppPage .pp-top{position:sticky;top:0;background:#fff;padding:12px 16px;display:flex;align-items:center;gap:12px;border-bottom:1px solid #eee;z-index:2}
+#ppPage .pp-back{border:0;background:#191919;color:#fff;border-radius:999px;padding:10px 18px;font:inherit;font-weight:700;cursor:pointer}
+#ppPage .pp-wrap{max-width:900px;margin:0 auto;padding:16px 16px 110px}
+#ppPage img.pp-img{width:100%;max-height:55dvh;object-fit:cover;border-radius:18px;display:block}
+#ppPage h1{font-size:clamp(1.4rem,5vw,2.2rem);margin:16px 0 6px;line-height:1.3}
+#ppPage .pp-price{font-size:1.35rem;font-weight:800;margin:8px 0}
+#ppPage .pp-desc{line-height:1.8;color:#444}
+#ppPage .pp-opts{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+#ppPage .pp-opts button{border:1px solid #ccc;background:#fff;border-radius:999px;padding:8px 16px;font:inherit;cursor:pointer}
+#ppPage .pp-opts button.on{background:#191919;color:#fff}
+#ppPage .pp-bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #eee;padding:12px;display:flex;gap:10px;z-index:3}
+#ppPage .pp-bar button{flex:1;border:0;border-radius:14px;padding:16px 8px;font:inherit;font-weight:800;font-size:1rem;cursor:pointer}
+#ppPage .pp-add{background:#f1e7d7;color:#191919}
+#ppPage .pp-buy{background:#191919;color:#fff}
+</style>
+<script>
+(function(){
+ var page=document.createElement('div');page.id='ppPage';document.body.appendChild(page);
+ var cur=null;
+ function txt(el){return el?el.textContent.trim().replace(/\s+/g,' '):''}
+ function findBtn(card,words){var bs=card.querySelectorAll('button,a');for(var i=0;i<bs.length;i++){var t=txt(bs[i]);for(var j=0;j<words.length;j++)if(t.indexOf(words[j])>-1)return bs[i];}return null}
+ function open(card){
+  cur=card;
+  var img=card.querySelector('img'),h=card.querySelector('h3,h2,h4');
+  var name=txt(h)||(img?img.alt:'প্রোডাক্ট');
+  var m=(card.textContent||'').replace(/,/g,'').match(/৳\s*[0-9]+/);
+  var descEl=card.querySelector('p');var desc=txt(descEl);
+  if(desc.length<20)desc=name+' — যত্নে বাছাই করা মানসম্মত পণ্য। সাইজ ও রঙ বেছে কার্টে যোগ করুন, অথবা এখনই কিনুন চাপ দিয়ে সরাসরি অর্ডার করুন। সারাদেশে ক্যাশ অন ডেলিভারি, পণ্য হাতে পেয়ে মূল্য পরিশোধ করুন। সাইজ না মিললে সহজে বদলে নেওয়া যাবে।';
+  var sizes=[];card.querySelectorAll('button').forEach(function(b){var t=txt(b);if(/^(S|M|L|XL|XXL|Free Size|[0-9]{2})$/.test(t)&&sizes.indexOf(t)<0)sizes.push(t)});
+  page.innerHTML='<div class="pp-top"><button class="pp-back" type="button">← ফিরে যান</button><b>'+name+'</b></div><div class="pp-wrap">'
+   +(img?'<img class="pp-img" src="'+img.src+'" alt="">':'')
+   +'<h1>'+name+'</h1>'+(m?'<div class="pp-price">'+m[0]+'</div>':'')
+   +(sizes.length?'<div>সাইজ বেছে নিন</div><div class="pp-opts">'+sizes.map(function(s,i){return '<button type="button" class="'+(i==0?'on':'')+'">'+s+'</button>'}).join('')+'</div>':'')
+   +'<p class="pp-desc">'+desc+'</p></div>'
+   +'<div class="pp-bar"><button type="button" class="pp-add">কার্টে যোগ করুন</button><button type="button" class="pp-buy">এখনই কিনুন</button></div>';
+  page.classList.add('open');page.scrollTop=0;document.body.style.overflow='hidden';
+  page.querySelector('.pp-back').onclick=close;
+  page.querySelectorAll('.pp-opts button').forEach(function(b){b.onclick=function(){page.querySelectorAll('.pp-opts button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+    var sb=findBtn(cur,[b.textContent.trim()]);if(sb&&sb.textContent.trim()===b.textContent.trim())sb.click();}});
+  page.querySelector('.pp-add').onclick=function(){var b=findBtn(cur,['কার্টে যোগ করুন','Add to Cart','কার্টে যুক্ত']);if(b)b.click();close();};
+  page.querySelector('.pp-buy').onclick=function(){var b=findBtn(cur,['এখনই কিনুন','অর্ডার করুন','Buy Now']);close();if(b)b.click();};
+ }
+ function close(){page.classList.remove('open');document.body.style.overflow='';}
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+ document.addEventListener('click',function(e){
+  if(page.contains(e.target))return;
+  var t=e.target;
+  if(t.closest('button,a,input,select,textarea,label'))return;
+  var card=t.closest('article.card,.card5,.card');
+  if(!card||!card.querySelector('img')||card.closest('footer,header'))return;
+  if(!(t.closest('img,h3,h2,h4,.ph,.im5')))return;
+  e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();open(card);
+ },true);
+ function clean(){document.querySelectorAll('button,a').forEach(function(b){var t=txt(b);if(t==='দ্রুত যোগ'||t==='দ্রুত দেখুন'||t==='Quick add'||t==='Quick view')b.style.display='none';});}
+ clean();setInterval(clean,800);
+})();
+</script>
+</body></html>
