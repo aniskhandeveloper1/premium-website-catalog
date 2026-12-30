@@ -360,3 +360,75 @@ h1,h2{line-height:1.2}
 #quickViewModal .quick-info{padding:42px 44px}
 #quickViewModal .quick-info h2{font-size:32px;line-height:1.25}
 }
+
+
+/* naksha-mobile-v2: thorough mobile responsive */
+html,body{overflow-x:clip}
+.hero-slider::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,248,241,.92) 0%,rgba(255,248,241,.72) 38%,rgba(255,248,241,0) 68%);z-index:1;pointer-events:none}
+.hero-copy{text-shadow:0 1px 0 rgba(255,255,255,.6)}
+.side-banner span,.promo-grid span{background:linear-gradient(transparent,rgba(45,8,15,.92) 62%)}
+.category-tile strong{background:linear-gradient(transparent,rgba(45,8,15,.92) 60%)}
+@media(max-width:700px){
+ body{padding-bottom:88px}
+ .topbar-inner{justify-content:center;text-align:center;flex-wrap:wrap}
+ .header-inner{display:flex;align-items:center;gap:8px;padding:10px 0}
+ .header-inner .logo{order:1;margin-right:auto;min-width:0}
+ .logo-text strong{white-space:nowrap}
+ .header-actions{display:none!important}
+ #menuBtn{order:2;margin-left:auto;width:46px;height:46px;flex:0 0 46px;display:grid;place-items:center;font-size:27px;color:#5d1621;background:#fdf0e9;border:1.5px solid #f0d9c8;border-radius:13px}
+ .mobile-search{padding:0 0 12px}
+ .mobile-search .search-box{width:100%}
+ .hero{gap:12px}
+ .hero-slider{min-height:0;display:flex;flex-direction:column;background:#fff}
+ .hero-slider::after{display:none}
+ .hero-slider picture{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:4/3.1;overflow:hidden;flex:none}
+ .hero-slider picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 18%}
+ .hero-copy{position:relative;padding:20px 20px 24px;background:linear-gradient(180deg,#fff8f1,#fdf0e9);text-shadow:none}
+ .hero-badge{font-size:13px}
+ .hero-copy h1{font-size:32px;margin:12px 0 8px;color:#5d1621}
+ .hero-copy h1 span{color:#9a6b1f}
+ .hero-copy p{font-size:15.5px;max-width:none;color:#4c3d39;text-shadow:none}
+ .hero-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+ .hero-btns .btn{padding:12px 8px;font-size:15px;white-space:nowrap}
+ .hero-dots{left:auto;right:16px;bottom:auto;top:calc(77.5vw - 28px)}
+ .hero-side{grid-template-columns:1fr 1fr;gap:12px}
+ .side-banner{aspect-ratio:1/1.08;border-radius:16px}
+ .side-banner span{padding:44px 12px 12px}
+ .side-banner strong{font-size:17px;line-height:1.25}
+ .trust-row>div{align-items:flex-start}
+ .section-head{flex-wrap:wrap;align-items:center}
+ .countdown{font-size:14px;padding:7px 14px}
+ .category-tiles{margin-inline:-12px;padding-inline:12px}
+ .product-card{height:100%}
+ .card-media img{aspect-ratio:3/3.4}
+ .card-body{padding:10px 11px 12px}
+ .card-price b{font-size:17px}
+ .card-actions button{min-height:42px}
+ .quick-view-btn{display:none}
+ .promo-grid a{aspect-ratio:16/9.5}
+ .promo-grid strong{font-size:20px}
+ .filter-chips{flex-wrap:nowrap;overflow-x:auto;max-width:100%;padding-bottom:6px;scrollbar-width:none}
+ .filter-chips::-webkit-scrollbar{display:none}
+ .chip{white-space:nowrap;flex:none}
+ .shop-tools{gap:8px}
+ .about-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 20%}
+ .footer-grid{gap:24px}
+ .newsletter{max-width:100%}
+ .modal{padding:10px}
+ .modal-card{padding:22px 18px}
+ #quickViewModal{padding:0}
+ .quick-actions{grid-template-columns:1fr 1fr;position:sticky;bottom:0;background:#fff;padding:12px 0 4px}
+ .quick-actions .btn{padding:12px 6px;font-size:15px;white-space:nowrap}
+ .cart-drawer,.mobile-drawer{width:min(360px,92vw)}
+ .nk-wa,.nk-chat,.nk-cart{width:56px;height:56px}
+ .back-top{display:none!important}
+ .toast{bottom:96px}
+}
+@media(max-width:380px){
+ .logo-text small{display:none}
+ .logo-text strong{font-size:18px}
+ .hero-btns{grid-template-columns:1fr}
+ .card-actions button{font-size:13px}
+}
+
+@media(max-width:700px){body{font-size:16px}.container{width:calc(100% - 20px)}.section-head h2{font-size:26px}.mobile-drawer{z-index:120}.drawer-overlay{z-index:110}#mobileNav a{font-size:17px;padding:16px 20px;color:#3a1420;background:#fff}}

@@ -138,13 +138,13 @@ function addToCart(id, size, qty = 1, silent = false) {
 function renderCart() {
   const count = cartCount(), subtotal = cartSubtotal();
   $("#cartCount").textContent = count;
-  $("#bottomCartCount").textContent = count;
+  const bcc=$("#bottomCartCount"); if(bcc) bcc.textContent = count;
   $("#cartTotalMini").textContent = taka(subtotal);
   $("#cartDrawerCount").textContent = count ? "(" + count + "টি পণ্য)" : "";
   $("#cartSubtotal").textContent = taka(subtotal);
   const sticky = $("#stickyCart");
-  sticky.hidden = count === 0;
-  $("#stickyCartText").textContent = count + "টি পণ্য — " + taka(subtotal) + " • কার্ট দেখুন";
+  if(sticky) sticky.hidden = count === 0;
+  const sct=$("#stickyCartText"); if(sct) sct.textContent = count + "টি পণ্য — " + taka(subtotal) + " • কার্ট দেখুন";
 
   const remaining = SETTINGS.freeDeliveryAbove - subtotal;
   $("#freeShipProgress").innerHTML = subtotal === 0
@@ -356,8 +356,8 @@ document.addEventListener("click", e => {
 
 $("#menuBtn").onclick = () => openDrawer("#mobileDrawer");
 $("#cartBtn").onclick = () => openDrawer("#cartDrawer");
-$("#bottomCartBtn").onclick = () => openDrawer("#cartDrawer");
-$("#stickyCart").onclick = () => openDrawer("#cartDrawer");
+const bcb=$("#bottomCartBtn"); if(bcb) bcb.onclick = () => openDrawer("#cartDrawer");
+const scb=$("#stickyCart"); if(scb) scb.onclick = () => openDrawer("#cartDrawer");
 $("#overlay").onclick = closeDrawers;
 $("#checkoutBtn").onclick = openCheckout;
 $("#deliveryInfoLink").onclick = e => { e.preventDefault(); openModal("#infoModal"); };
