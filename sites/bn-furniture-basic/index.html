@@ -753,5 +753,9 @@ a[href*="wa.me"]:not(.wa-float-std):not(.ue-wa) span{white-space:nowrap!importan
   var add=e.target.closest('button,a'); if(add&&/কার্টে যোগ|Add to Cart/.test(add.textContent)&&!add.classList.contains('fb-cart')){n++;if(b){b.textContent=n;b.hidden=false;}}
   var c=e.target.closest('.fb-cart'); if(c){e.preventDefault();var t=document.querySelector('#cartBtn,.cartbtn');if(t)t.click();else if(window.openCart)openCart();else if(window.toggleCart)toggleCart();else{var el=document.querySelector('#products,#collection,#shop,section');if(el)el.scrollIntoView({behavior:'smooth'});}}
  });})();
-</script></body>
+</script><style id="wa-oneline-1230">
+a[href*="wa.me"]:not(.wa-float-std):not(.ue-wa):not(.v6-wa):not(.wa-float):not(.wa-btn):not(.wabtn):not(.fab){white-space:nowrap!important;font-weight:600!important;line-height:1.25!important}
+a[href*="wa.me"]:not(.wa-float-std):not(.ue-wa):not(.v6-wa):not(.wa-float):not(.wa-btn) *{white-space:nowrap!important}
+@media(max-width:640px){a[href*="wa.me"]:not(.wa-float-std):not(.ue-wa):not(.v6-wa):not(.wa-float):not(.wa-btn):not(.wabtn):not(.fab){font-size:13px!important;padding-top:11px!important;padding-bottom:11px!important;padding-left:14px!important;padding-right:14px!important;max-width:100%!important;letter-spacing:-.2px!important}}
+</style></body>
 </html>
