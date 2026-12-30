@@ -350,3 +350,13 @@ h1,h2{line-height:1.2}
 #quickViewModal{padding:0;background:#fff}
 #quickViewModal .quick-card{width:100%;height:100dvh;max-height:100dvh;border-radius:0;overflow-y:auto}
 @media(max-width:700px){.nk-wa{right:14px;bottom:16px}.nk-chat{right:14px;bottom:86px}.nk-cart{left:14px;bottom:16px}.nk-chatbox{right:14px;bottom:156px}}
+
+/* woo-desktop-v1: desktop product page like WooCommerce, mobile full-screen unchanged */
+@media(min-width:901px){
+#quickViewModal{padding:36px 24px;background:rgba(30,18,16,.55);align-items:start;overflow-y:auto}
+#quickViewModal .quick-card{width:min(1140px,100%);height:auto;max-height:none;margin:0 auto;border-radius:16px;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.28)}
+#quickViewModal .quick-grid{grid-template-columns:1fr 1fr}
+#quickViewModal .quick-grid>img{aspect-ratio:4/5;max-height:78dvh}
+#quickViewModal .quick-info{padding:42px 44px}
+#quickViewModal .quick-info h2{font-size:32px;line-height:1.25}
+}
