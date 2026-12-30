@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>নকশা বুটিক | শাড়ি, থ্রি-পিস, কুর্তি ও গিফট কালেকশন</title>
+<meta name="description" content="নকশা বুটিক — প্রিমিয়াম শাড়ি, থ্রি-পিস, কুর্তি, হিজাব ও গিফট কম্বো। সারাদেশে ক্যাশ অন ডেলিভারি।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%237a1f2b'/><text x='50' y='66' font-size='52' text-anchor='middle' fill='%23f3d9a4' font-family='serif'>ন</text></svg>">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span>🚚 সারাদেশে ক্যাশ অন ডেলিভারি</span>
+    <span class="topbar-mid">৳২,০০০+ অর্ডারে ডেলিভারি চার্জ ফ্রি</span>
+    <a href="#" data-call>📞 <span data-phone-text>01811-227735</span></a>
+  </div>
+</div>
+
+<header class="header">
+  <div class="container header-inner">
+    <button class="icon-btn only-mobile" id="menuBtn" aria-label="মেনু">☰</button>
+    <a class="logo" href="#home">
+      <span class="logo-mark">ন</span>
+      <span class="logo-text"><strong data-shop-name>নকশা বুটিক</strong><small>NAKSHA BOUTIQUE</small></span>
+    </a>
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="শাড়ি, থ্রি-পিস, কুর্তি খুঁজুন...">
+      <button id="searchBtn" aria-label="খুঁজুন">🔍</button>
+    </div>
+    <div class="header-actions">
+      <a class="flash-btn hide-mobile" href="#offer">⚡ Flash Sale</a>
+      <a class="header-action hide-mobile" href="#" data-call><span>📞</span><small>কল করুন<br><b data-phone-text>01811-227735</b></small></a>
+      <button class="header-action cart-action" id="cartBtn"><span class="cart-icon">🛍️<em id="cartCount">0</em></span><small class="hide-mobile">কার্ট<br><b id="cartTotalMini">৳0</b></small></button>
+    </div>
+  </div>
+  <div class="container mobile-search">
+    <div class="search-box">
+      <input type="search" id="searchInputMobile" placeholder="পণ্য খুঁজুন...">
+      <button id="searchBtnMobile" aria-label="খুঁজুন">🔍</button>
+    </div>
+  </div>
+  <nav class="main-nav">
+    <div class="container nav-inner" id="mainNav"></div>
+  </nav>
+</header>
+
+<div class="drawer-overlay" id="overlay"></div>
+<aside class="mobile-drawer" id="mobileDrawer" aria-label="মেনু">
+  <div class="drawer-head"><strong data-shop-name>নকশা বুটিক</strong><button class="icon-btn" data-close-drawers>✕</button></div>
+  <div id="mobileNav"></div>
+  <a class="drawer-call" href="#" data-call>📞 কল করুন: <span data-phone-text>01811-227735</span></a>
+</aside>
+
+<main id="home">
+  <!-- HERO -->
+  <section class="hero container">
+    <div class="hero-slider" id="heroSlider">
+      <picture>
+        <source media="(max-width: 700px)" srcset="images/hero-mobile.jpg">
+        <img src="images/hero.jpg" alt="নকশা বুটিকের নতুন কালেকশন">
+      </picture>
+      <div class="hero-copy">
+        <span class="hero-badge" id="heroBadge">✨ নতুন কালেকশন এসেছে</span>
+        <h1 id="heroTitle">উৎসবের সাজে<br><span>নকশার ছোঁয়া</span></h1>
+        <p id="heroText">প্রিমিয়াম শাড়ি, থ্রি-পিস ও কুর্তি — বাছাই করা কাপড়, যত্নে তৈরি ডিজাইন, সারাদেশে ক্যাশ অন ডেলিভারি।</p>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#shop">এখনই কিনুন</a>
+          <a class="btn btn-light" href="#categories">কালেকশন দেখুন</a>
+        </div>
+      </div>
+      <button class="hero-arrow hero-prev" id="heroPrev" aria-label="আগের স্লাইড">‹</button>
+      <button class="hero-arrow hero-next" id="heroNext" aria-label="পরের স্লাইড">›</button>
+      <div class="hero-dots" id="heroDots"></div>
+    </div>
+    <div class="hero-side">
+      <a class="side-banner" href="#shop" data-goto-category="saree"><img src="images/products/saree-maroon.jpg" alt="শাড়ি কালেকশন"><span><small>শাড়ি কালেকশন</small><strong>৳৫০০ পর্যন্ত ছাড়</strong></span></a>
+      <a class="side-banner" href="#shop" data-goto-category="three-piece"><img src="images/products/three-piece-pink.jpg" alt="থ্রি-পিস কালেকশন"><span><small>থ্রি-পিস</small><strong>নতুন ডিজাইন</strong></span></a>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <section class="container trust-row">
+    <div>💵<span><b>ক্যাশ অন ডেলিভারি</b><small>পণ্য হাতে পেয়ে টাকা দিন</small></span></div>
+    <div>🚚<span><b>দ্রুত ডেলিভারি</b><small>ঢাকায় ২৪–৪৮ ঘণ্টা</small></span></div>
+    <div>🔄<span><b>সহজ এক্সচেঞ্জ</b><small>ত্রুটি থাকলে বদলে নিন</small></span></div>
+    <div>✅<span><b>কোয়ালিটি চেক</b><small>পাঠানোর আগে যাচাই করা</small></span></div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="container section" id="categories">
+    <div class="section-head"><div><h2>ক্যাটাগরি অনুযায়ী কিনুন</h2><p>আপনার পছন্দের কালেকশন বেছে নিন</p></div></div>
+    <div class="category-tiles" id="categoryTiles"></div>
+  </section>
+
+  <!-- OFFER -->
+  <section class="container section" id="offer">
+    <div class="section-head">
+      <div><h2>🔥 আজকের অফার</h2><p>সবচেয়ে বেশি বিক্রিত পণ্যে বিশেষ ছাড়</p></div>
+      <div class="countdown" id="countdown" title="অফার শেষ হতে বাকি">--:--:--</div>
+    </div>
+    <div class="product-row" id="offerRow"></div>
+  </section>
+
+  <!-- CATEGORY SECTIONS (JS) -->
+  <div id="categorySections"></div>
+
+  <!-- PROMO BANNERS -->
+  <section class="container promo-grid">
+    <a href="#shop" data-goto-category="kurti"><img src="images/products/kurti-mustard.jpg" alt="কুর্তি"><span><small>প্রতিদিনের আরাম</small><strong>কুর্তি কালেকশন</strong><em>দেখুন →</em></span></a>
+    <a href="#shop" data-goto-category="combo"><img src="images/products/gift-combo.jpg" alt="গিফট কম্বো"><span><small>প্রিয়জনের জন্য</small><strong>গিফট কম্বো</strong><em>দেখুন →</em></span></a>
+    <a href="#shop" data-goto-category="accessories"><img src="images/products/hijab-beige.jpg" alt="হিজাব"><span><small>নরম ও আরামদায়ক</small><strong>হিজাব ও ব্লাউজ</strong><em>দেখুন →</em></span></a>
+  </section>
+
+  <!-- ALL PRODUCTS -->
+  <section class="container section" id="shop">
+    <div class="section-head"><div><h2>সব পণ্য</h2><p>Explore All Products — আমাদের পুরো কালেকশন</p></div></div>
+    <div class="shop-tools">
+      <div class="filter-chips" id="filterChips"></div>
+      <select id="sortSelect" aria-label="সাজান">
+        <option value="popular">জনপ্রিয় আগে</option>
+        <option value="price-low">দাম: কম থেকে বেশি</option>
+        <option value="price-high">দাম: বেশি থেকে কম</option>
+        <option value="discount">ছাড় বেশি আগে</option>
+      </select>
+    </div>
+    <p class="result-count" id="resultCount"></p>
+    <div class="product-grid" id="allProducts"></div>
+    <div class="empty-state" id="emptyState" hidden>😔 এই নামে কোনো পণ্য পাওয়া যায়নি। অন্য নামে খুঁজে দেখুন।</div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews-band">
+    <div class="container section">
+      <div class="section-head center"><div><h2>কাস্টমার রিভিউ</h2><p>Customer Reviews — যাঁরা কিনেছেন, তাঁদের কথা</p></div></div>
+      <div class="review-grid" id="reviewGrid"></div>
+    </div>
+  </section>
+
+  <!-- WHY / ABOUT -->
+  <section class="container section about-grid" id="about">
+    <img src="images/hero.jpg" alt="নকশা বুটিক">
+    <div>
+      <span class="eyebrow">আমাদের সম্পর্কে</span>
+      <h2>যত্নে বাছাই করা প্রতিটি পোশাক</h2>
+      <p>নকশা বুটিকে প্রতিটি শাড়ি, থ্রি-পিস আর কুর্তি বাছাই করা হয় কাপড়ের মান, সেলাই আর রঙের স্থায়িত্ব দেখে। ছবিতে যা দেখছেন, হাতে পাবেন ঠিক তাই — পাঠানোর আগে প্রতিটি পণ্য যাচাই করা হয়।</p>
+      <ul class="check-list">
+        <li>✔ সারাদেশে ক্যাশ অন ডেলিভারি</li>
+        <li>✔ ৳২,০০০+ অর্ডারে ডেলিভারি ফ্রি</li>
+        <li>✔ ত্রুটিপূর্ণ পণ্যে সহজ এক্সচেঞ্জ</li>
+        <li>✔ WhatsApp-এ সরাসরি অর্ডার ও সাইজ পরামর্শ</li>
+      </ul>
+      <a class="btn btn-primary" href="#shop">কালেকশন দেখুন</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="contact">
+  <div class="container footer-grid">
+    <div>
+      <a class="logo logo-light" href="#home"><span class="logo-mark">ন</span><span class="logo-text"><strong data-shop-name>নকশা বুটিক</strong><small>NAKSHA BOUTIQUE</small></span></a>
+      <p>প্রিমিয়াম শাড়ি, থ্রি-পিস, কুর্তি ও গিফট কালেকশন — সারাদেশে ক্যাশ অন ডেলিভারিতে পৌঁছে দিচ্ছি আপনার দরজায়।</p>
+      <div class="social-row"><a href="https://www.facebook.com/anismarketer" target="_blank" rel="noopener" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">◎</a><a href="#" data-whatsapp aria-label="WhatsApp">💬</a></div>
+      <p class="call-us">CALL US<br><a href="#" data-call><span data-phone-text>01811-227735</span></a></p>
+    </div>
+    <div><h3>ক্যাটাগরি</h3><div id="footerCategories"></div></div>
+    <div><h3>সাহায্য</h3>
+      <a href="#shop">সব পণ্য</a><a href="#offer">আজকের অফার</a><a href="#about">আমাদের সম্পর্কে</a>
+      <a href="#" id="deliveryInfoLink">ডেলিভারি ও এক্সচেঞ্জ</a>
+    </div>
+    <div><h3>যোগাযোগ</h3>
+      <p>📞 <a href="#" data-call><span data-phone-text>01811-227735</span></a><br><small>সকাল ৯টা – রাত ১০টা</small></p>
+      <p>📍 <span data-address>ঢাকা, বাংলাদেশ</span></p>
+      <p>💳 ক্যাশ অন ডেলিভারি / বিকাশ / নগদ</p>
+      <form class="newsletter" id="newsletterForm">
+        <input type="email" required placeholder="অফার পেতে ইমেইল দিন" aria-label="ইমেইল">
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-bottom">© <span id="year"></span> <span data-shop-name>নকশা বুটিক</span> — সর্বস্বত্ব সংরক্ষিত</div>
+</footer>
+
+<!-- Floating buttons -->
+<a class="nk-wa" href="https://wa.me/8801811227735" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32" width="30" height="30" fill="#fff" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4.6 28l6.3-1.6c1.5.8 3.3 1.3 5.1 1.3 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.8c-1.6 0-3.2-.4-4.6-1.3l-.3-.2-3.7 1 1-3.6-.2-.4c-1-1.5-1.5-3.2-1.5-5C6.7 9.6 10.9 5.5 16 5.5s9.3 4.1 9.3 9.3-4.1 10-9.3 10zm5.1-7.4c-.3-.1-1.6-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-2.9-1.4-4.7-4.2-5-4.4-.2-.2.2-.3.5-.9.1-.2.1-.4 0-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.6-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4z"/></svg></a>
+<button class="nk-chat" id="nkChatBtn" aria-label="চ্যাট"><svg viewBox="0 0 24 24" width="28" height="28" fill="#fff" aria-hidden="true"><path d="M12 3C6.5 3 2 6.9 2 11.7c0 2.7 1.5 5.1 3.8 6.6-.2 1.1-.8 2.6-1.8 3.7 2.2-.2 4.3-1.2 5.6-2.2.8.2 1.6.3 2.4.3 5.5 0 10-3.9 10-8.7S17.5 3 12 3z"/></svg></button>
+<button class="nk-cart" id="nkCartBtn" aria-label="কার্ট"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/><path d="M3 3h2l2.4 12.4a1 1 0 0 0 1 .6h8.9a1 1 0 0 0 1-.8L20 7H6"/></svg><em id="nkCartCount">0</em></button>
+<div class="nk-chatbox" id="nkChatBox" hidden>
+  <div class="nk-chat-head"><strong>নকশা বুটিক</strong><button id="nkChatClose" aria-label="বন্ধ করুন">✕</button></div>
+  <div class="nk-chat-body" id="nkChatBody"><div class="nk-msg bot">নকশা বুটিকে আপনাকে স্বাগতম। আপনাকে কিভাবে সাহায্য করতে পারি?</div></div>
+  <div class="nk-chat-input"><input id="nkChatText" type="text" placeholder="মেসেজ লিখুন..."><button id="nkChatSend">পাঠান</button></div>
+</div>
+<script>
+(function(){
+ var box=document.getElementById('nkChatBox'),body=document.getElementById('nkChatBody'),inp=document.getElementById('nkChatText');
+ document.getElementById('nkChatBtn').onclick=function(){box.hidden=!box.hidden; if(!box.hidden)inp.focus();};
+ document.getElementById('nkChatClose').onclick=function(){box.hidden=true;};
+ function send(){var v=inp.value.trim(); if(!v)return; var d=document.createElement('div'); d.className='nk-msg me'; d.textContent=v; body.appendChild(d); inp.value='';
+  setTimeout(function(){var r=document.createElement('div'); r.className='nk-msg bot'; r.textContent='এই সাইটটি বর্তমানে লাইভ নেই। লাইভ হলে এই চ্যাটে কথা বলতে পারবেন।'; body.appendChild(r); body.scrollTop=body.scrollHeight;},500); body.scrollTop=body.scrollHeight;}
+ document.getElementById('nkChatSend').onclick=send;
+ inp.addEventListener('keydown',function(e){if(e.key==='Enter')send();});
+ document.getElementById('nkCartBtn').onclick=function(){var b=document.getElementById('cartBtn')||document.querySelector('[data-open-cart]'); if(b)b.click();};
+ setInterval(function(){var c=document.getElementById('bottomCartCount'); var n=0; try{n=JSON.parse(localStorage.getItem('naksha-cart')||'[]').reduce(function(a,i){return a+i.qty;},0);}catch(e){} var el=document.getElementById('nkCartCount'); el.textContent=n; el.style.display=n?'grid':'none';},800);
+})();
+</script>
+<!-- CART DRAWER -->
+<aside class="cart-drawer" id="cartDrawer" aria-label="কার্ট">
+  <div class="drawer-head"><strong>🛍️ আপনার কার্ট <span id="cartDrawerCount"></span></strong><button class="icon-btn" data-close-drawers>✕</button></div>
+  <div class="free-ship-progress" id="freeShipProgress"></div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-foot" id="cartFoot">
+    <div class="cart-line"><span>সাবটোটাল</span><b id="cartSubtotal">৳0</b></div>
+    <p class="cart-note">ডেলিভারি চার্জ অর্ডারের সময় হিসাব হবে।</p>
+    <button class="btn btn-primary btn-block" id="checkoutBtn">অর্ডার করুন →</button>
+    <button class="btn btn-ghost btn-block" data-close-drawers>আরও কেনাকাটা করুন</button>
+  </div>
+</aside>
+
+<!-- QUICK VIEW MODAL -->
+<div class="modal" id="quickViewModal" hidden>
+  <div class="modal-card quick-card">
+    <button class="icon-btn modal-close" data-close-modal>✕</button>
+    <div id="quickViewContent"></div>
+  </div>
+</div>
+
+<!-- CHECKOUT MODAL -->
+<div class="modal" id="checkoutModal" hidden>
+  <div class="modal-card checkout-card">
+    <button class="icon-btn modal-close" data-close-modal>✕</button>
+    <h2>অর্ডার সম্পন্ন করুন</h2>
+    <p class="modal-sub">তথ্য দিন — পণ্য হাতে পেয়ে টাকা পরিশোধ করুন (ক্যাশ অন ডেলিভারি)।</p>
+    <form id="checkoutForm">
+      <label>আপনার নাম *<input name="name" required placeholder="যেমন: ফাতেমা বেগম"></label>
+      <label>মোবাইল নম্বর *<input name="phone" required inputmode="tel" placeholder="01XXXXXXXXX" pattern="01[3-9][0-9]{8}" title="সঠিক ১১ ডিজিটের মোবাইল নম্বর দিন"></label>
+      <label>সম্পূর্ণ ঠিকানা *<textarea name="address" required rows="2" placeholder="বাসা/হোল্ডিং, রোড, এলাকা, জেলা"></textarea></label>
+      <fieldset>
+        <legend>ডেলিভারি এলাকা</legend>
+        <label class="radio-line"><input type="radio" name="area" value="inside" checked> ঢাকার ভিতরে — <span data-delivery-inside></span></label>
+        <label class="radio-line"><input type="radio" name="area" value="outside"> ঢাকার বাইরে — <span data-delivery-outside></span></label>
+      </fieldset>
+      <fieldset>
+        <legend>পেমেন্ট মাধ্যম</legend>
+        <label class="radio-line"><input type="radio" name="payment" value="ক্যাশ অন ডেলিভারি" checked> 💵 ক্যাশ অন ডেলিভারি</label>
+        <label class="radio-line"><input type="radio" name="payment" value="বিকাশ"> 📱 বিকাশ (bKash)</label>
+        <label class="radio-line"><input type="radio" name="payment" value="নগদ"> 📱 নগদ (Nagad)</label>
+      </fieldset>
+      <div class="order-summary" id="orderSummary"></div>
+      <button class="btn btn-primary btn-block" type="submit">✅ অর্ডার নিশ্চিত করুন</button>
+      <button class="btn btn-whatsapp btn-block" type="button" id="whatsappOrderBtn">💬 WhatsApp-এ অর্ডার পাঠান</button>
+    </form>
+  </div>
+</div>
+
+<!-- SUCCESS MODAL -->
+<div class="modal" id="successModal" hidden>
+  <div class="modal-card success-card">
+    <div class="success-icon">🎉</div>
+    <h2>অর্ডার সফল হয়েছে!</h2>
+    <p id="successText"></p>
+    <p class="modal-sub">আমাদের টিম শীঘ্রই কল করে অর্ডারটি নিশ্চিত করবে।</p>
+    <button class="btn btn-primary btn-block" data-close-modal>ঠিক আছে</button>
+  </div>
+</div>
+
+<!-- INFO MODAL -->
+<div class="modal" id="infoModal" hidden>
+  <div class="modal-card">
+    <button class="icon-btn modal-close" data-close-modal>✕</button>
+    <h2>ডেলিভারি ও এক্সচেঞ্জ</h2>
+    <ul class="check-list">
+      <li>✔ ঢাকার ভিতরে ডেলিভারি ২৪–৪৮ ঘণ্টা, চার্জ <span data-delivery-inside></span></li>
+      <li>✔ ঢাকার বাইরে ডেলিভারি ২–৪ দিন, চার্জ <span data-delivery-outside></span></li>
+      <li>✔ ৳২,০০০ বা তার বেশি অর্ডারে ডেলিভারি সম্পূর্ণ ফ্রি</li>
+      <li>✔ পণ্যে ত্রুটি থাকলে ডেলিভারি ম্যানের সামনে জানিয়ে এক্সচেঞ্জ করুন</li>
+      <li>✔ ক্যাশ অন ডেলিভারি — পণ্য হাতে পেয়ে মূল্য পরিশোধ করুন</li>
+    </ul>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="উপরে যান" hidden>↑</button>
+
+<div class="modal" id="promoModal" hidden>
+  <div class="modal-card promo-card">
+    <button class="icon-btn modal-close" data-close-modal>✕</button>
+    <img src="images/products/gift-combo.jpg" alt="উৎসব গিফট কম্বো">
+    <div class="promo-copy">
+      <span class="hero-badge">🎁 বিশেষ অফার</span>
+      <h2>গিফট কম্বোতে ৳৭৫০ ছাড়!</h2>
+      <p>কুপন কোড <b>BOUTIQUE100</b> ব্যবহারে আরও ৳১০০ ছাড়।</p>
+      <button class="btn btn-primary" id="promoShopBtn">এখনই দেখুন</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
